@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-08 · Authorization sheet — Varenne</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .behind { position: absolute; top: 59px; left: 0; right: 0; padding: 12px 20px 0; }
+  .card-art {
+    width: 42px; height: 28px; border-radius: 6px; background: var(--ink);
+    color: var(--white); display: flex; align-items: center; justify-content: center;
+    font-size: 8.5px; font-weight: 640; letter-spacing: 0.06em; flex: none;
+  }
+  .protect {
+    display: flex; align-items: center; gap: 8px; margin-top: 16px;
+    padding: 13px 16px; border: var(--hairline); border-radius: var(--r-md);
+  }
+</style>
+</head>
+<body>
+<main class="page">
+  <section class="device" aria-label="Authorization sheet over the grocery recommendation">
+    <div class="screen">
+      <!-- Dimmed context behind: tail of S-07 recommendation -->
+      <div class="behind">
+        <p class="section-label">Tuesday, September 8 · 6:04 PM</p>
+        <div class="h1 mt8" style="font-size:30px;">Four balanced dinners</div>
+        <div class="card mt16" style="padding:18px 20px;">
+          <div class="row between"><span class="h3">Whole Foods</span><span class="chip completed"><span class="dot"></span>Connected</span></div>
+          <p class="body-s mt8">Standard prep · delivery Wednesday before 6:30 PM · budget around $120</p>
+        </div>
+      </div>
+
+      <svg class="sprite" viewBox="0 0 24 24"><symbol id="i-card" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3"/><path d="M2.5 10h19"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></symbol><symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v5"/><path d="M12 16.4h.01"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 2.7v5.5c0 4.4-2.9 7.7-7 9.8-4.1-2.1-7-5.4-7-9.8V5.7z"/><path d="M9 12l2.2 2.2L15.4 10"/></symbol><symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol></svg>
+
+      <div class="statusbar"><span class="sb-time">6:05</span><span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.7" y="5" width="3" height="7" rx="1"/><rect x="9.4" y="2.5" width="3" height="9.5" rx="1"/><rect x="14.1" y="0" width="3" height="12" rx="1"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0113 0"/><path d="M4 7a6 6 0 018 0"/><path d="M6.6 9.6a2.6 2.6 0 012.8 0"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="currentColor" opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="2" fill="currentColor"/><rect x="22.7" y="3.5" width="2" height="5" rx="1" fill="currentColor" opacity="0.4"/></svg>
+      </span></div>
+      <div class="island"></div>
+
+      <div class="scrim"></div>
+
+      <!-- C-05 authorization sheet: nine blocks, PRD §7.5, on White -->
+      <section class="sheet" role="dialog" aria-label="Authorize this grocery order">
+        <div class="grabber"></div>
+
+        <!-- 1 Title · 2 Outcome line -->
+        <h1 class="sh-title">Authorize this grocery order</h1>
+        <p class="sh-outcome">Four balanced dinners from Whole Foods, delivered Wednesday, September 9, before 6:30 PM.</p>
+
+        <!-- 3 Total exposure (cap, not a charge) -->
+        <div class="sh-total">
+          <p class="sh-block-label" style="margin-bottom:2px;">Maximum total</p>
+          <div class="row between">
+            <span class="cap tnum">$120</span>
+            <span class="micro">A cap, not a charge</span>
+          </div>
+        </div>
+
+        <!-- 4 Payment -->
+        <div class="row gap12 mt16" style="align-items:center;">
+          <div class="card-art">AMEX</div>
+          <div class="flex1">
+            <p class="row-title">Amex Platinum ending 1005</p>
+            <p class="micro mt4">Tokenized for Varenne · password never shared</p>
+          </div>
+        </div>
+
+        <!-- 5 Allowed without asking · 6 Will ask before (visually separated) -->
+        <div class="mt16">
+          <div class="sh-lines">
+            <p class="sh-block-label">Allowed without asking</p>
+            <div class="sh-line"><svg class="use ic-sm" style="color:var(--moss)"><use href="#i-check"/></svg><span>Equivalent produce and brand substitutions are allowed.</span></div>
+          </div>
+          <div class="sh-lines">
+            <p class="sh-block-label">Will ask before</p>
+            <div class="sh-line"><svg class="use ic-sm" style="color:var(--amber)"><use href="#i-alert"/></svg><span>Approval is required before changing primary proteins or exceeding the limit.</span></div>
+          </div>
+        </div>
+
+        <!-- 7 Duration -->
+        <div class="row gap8 mt16" style="align-items:flex-start;">
+          <svg class="use ic-sm" style="color:var(--text-secondary); margin-top:2px;"><use href="#i-clock"/></svg>
+          <p class="body-s" style="color:var(--text-primary);">One-time authorization. Expires tonight.</p>
+        </div>
+
+        <!-- 8 Protection line + disclosure -->
+        <div class="protect">
+          <svg class="use ic-sm" style="color:var(--action);"><use href="#i-shield"/></svg>
+          <div class="flex1">
+            <p style="font-size:12.5px; font-weight:560; line-height:1.35;">Protected purchase — covered up to the authorized total</p>
+            <span class="pending-tag mt4">pending partner/legal</span>
+          </div>
+          <svg class="use ic-sm chev" style="width:15px;height:15px;"><use href="#i-chev"/></svg>
+        </div>
+
+        <!-- 9 Actions -->
+        <div class="sh-actions">
+          <button class="btn btn-secondary" style="flex:0 0 108px;">Edit</button>
+          <button class="btn btn-primary flex1" aria-label="Delegate: authorize up to one hundred twenty dollars, expires tonight">Delegate</button>
+        </div>
+        <p class="sh-note">Delegate is confirmed with Face ID</p>
+      </section>
+
+      <div class="home-indicator" style="background:var(--white);"></div>
+    </div>
+  </section>
+  <p class="page-caption">S-08 · Authorization sheet (C-05) · default state · scenario A · Tuesday, September 8, 6:05 PM</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-02 · Amex connection — Varenne</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .card-art { width:46px; height:30px; border-radius:6px; background:var(--ink); color:var(--white); display:flex; align-items:center; justify-content:center; font-size:9px; font-weight:640; letter-spacing:0.06em; flex:none; }
+  .faceid { width:64px; height:64px; border-radius:18px; border:1.5px solid var(--grove); display:flex; align-items:center; justify-content:center; color:var(--grove); margin:0 auto; }
+  .partner-head { display:flex; align-items:center; justify-content:center; gap:10px; padding:6px 0 2px; }
+  .partner-head .p { font-size:14px; font-weight:620; letter-spacing:0.02em; border:1px solid var(--border); border-radius:6px; padding:4px 9px; }
+</style>
+</head>
+<body>
+<main class="page">
+<div class="page-row">
+
+  <!-- Panel 1: simulated Amex sheet with Face ID -->
+  <section style="display:flex; flex-direction:column; gap:14px; align-items:center;">
+  <div class="device" aria-label="Simulated American Express sheet">
+    <div class="screen">
+      <svg class="sprite" viewBox="0 0 24 24"><symbol id="i-faceid" viewBox="0 0 24 24"><path d="M4 8V6a2 2 0 012-2h2"/><path d="M16 4h2a2 2 0 012 2v2"/><path d="M20 16v2a2 2 0 01-2 2h-2"/><path d="M8 20H6a2 2 0 01-2-2v-2"/><path d="M9 9.5v1.2"/><path d="M15 9.5v1.2"/><path d="M9.5 14.7c.7.7 1.6 1 2.5 1s1.8-.3 2.5-1"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 2.7v5.5c0 4.4-2.9 7.7-7 9.8-4.1-2.1-7-5.4-7-9.8V5.7z"/><path d="M9 12l2.2 2.2L15.4 10"/></symbol></svg>
+
+      <div class="statusbar"><span class="sb-time">9:42</span><span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.7" y="5" width="3" height="7" rx="1"/><rect x="9.4" y="2.5" width="3" height="9.5" rx="1"/><rect x="14.1" y="0" width="3" height="12" rx="1"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0113 0"/><path d="M4 7a6 6 0 018 0"/><path d="M6.6 9.6a2.6 2.6 0 012.8 0"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="currentColor" opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="2" fill="currentColor"/><rect x="22.7" y="3.5" width="2" height="5" rx="1" fill="currentColor" opacity="0.4"/></svg>
+      </span></div>
+      <div class="island"></div>
+
+      <!-- Dimmed onboarding 4 behind -->
+      <div style="position:absolute; top:120px; left:20px; right:20px; opacity:1;">
+        <p class="section-label">Step 4 of 5</p>
+        <h1 class="d2 mt8" style="font-size:30px;">Continue with American&nbsp;Express</h1>
+      </div>
+
+      <div class="scrim"></div>
+
+      <!-- Approved partner sheet mock (BB §10.5). True modal layer. -->
+      <section class="sheet" role="dialog" aria-label="American Express sign-in">
+        <div class="grabber"></div>
+        <div class="partner-head">
+          <span class="wordmark" style="font-size:15px;">Varenne</span>
+          <span class="amp" style="color:var(--text-secondary);">×</span>
+          <span class="p">American Express</span>
+        </div>
+
+        <div class="faceid mt16"><svg class="use" style="width:36px;height:36px;"><use href="#i-faceid"/></svg></div>
+        <h1 class="sh-title mt16" style="text-align:center;">Confirm with Face ID</h1>
+        <p class="sh-outcome" style="text-align:center;">Sign in to American Express and choose what Varenne may use.</p>
+
+        <div class="sh-lines mt16">
+          <p class="sh-block-label">Varenne requests</p>
+          <div class="sh-line"><svg class="use ic-sm" style="color:var(--grove);"><use href="#i-shield"/></svg><span>Name, email, eligible cards, and billing address</span></div>
+          <div class="sh-line"><svg class="use ic-sm" style="color:var(--text-secondary);"><use href="#i-shield"/></svg><span>Your password stays with American Express. Varenne never receives it.</span></div>
+        </div>
+
+        <div class="sh-actions mt16">
+          <button class="btn btn-secondary" style="flex:0 0 96px;">Cancel</button>
+          <button class="btn btn-primary flex1">Continue</button>
+        </div>
+        <p class="sh-note">Simulated partner sheet · final lockup art pending Amex guidelines</p>
+      </section>
+
+      <div class="home-indicator" style="background:var(--white);"></div>
+    </div>
+  </div>
+  <p class="page-caption">S-02 · Amex OAuth mock, partner sheet + Face ID · equal-confidence presentation (BB §10.5)</p>
+  </section>
+
+  <!-- Panel 2: confirmation state back in Varenne -->
+  <section style="display:flex; flex-direction:column; gap:14px; align-items:center;">
+  <div class="device" aria-label="Connection confirmation">
+    <div class="screen">
+      <svg class="sprite" viewBox="0 0 24 24"><symbol id="i-card" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3"/><path d="M2.5 10h19"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 2.7v5.5c0 4.4-2.9 7.7-7 9.8-4.1-2.1-7-5.4-7-9.8V5.7z"/><path d="M9 12l2.2 2.2L15.4 10"/></symbol><symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol></svg>
+
+      <div class="statusbar"><span class="sb-time">9:44</span><span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.7" y="5" width="3" height="7" rx="1"/><rect x="9.4" y="2.5" width="3" height="9.5" rx="1"/><rect x="14.1" y="0" width="3" height="12" rx="1"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0113 0"/><path d="M4 7a6 6 0 018 0"/><path d="M6.6 9.6a2.6 2.6 0 012.8 0"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="currentColor" opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="2" fill="currentColor"/><rect x="22.7" y="3.5" width="2" height="5" rx="1" fill="currentColor" opacity="0.4"/></svg>
+      </span></div>
+      <div class="island"></div>
+
+      <div class="content" style="top:59px; bottom:34px; padding:24px 20px 0; overflow:hidden;">
+        <span class="chip completed"><span class="dot"></span>Connected</span>
+        <h1 class="d2 mt12" style="font-size:34px;">Ready, Alex.</h1>
+        <p class="body-s mt8">Identity prefilled from American Express. One card added, tokenized for Varenne.</p>
+
+        <!-- C-12 instrument card, default -->
+        <div class="card mt24">
+          <div class="row gap12">
+            <div class="card-art">AMEX</div>
+            <div class="flex1">
+              <p class="row-title">Amex Platinum ending 1005</p>
+              <p class="micro mt4">Tokenized · password never shared</p>
+            </div>
+            <svg class="use ic-sm" style="color:var(--moss);"><use href="#i-check"/></svg>
+          </div>
+        </div>
+
+        <!-- C-11 connection card, exact three-line copy BB §10.7 -->
+        <div class="card-flat mt12" style="padding:18px 20px;">
+          <p class="h3">American Express</p>
+          <div class="mt12" style="display:flex; flex-direction:column; gap:8px;">
+            <div class="row gap8" style="align-items:flex-start;"><svg class="use ic-sm" style="color:var(--grove); margin-top:1px;"><use href="#i-check"/></svg><p class="body-s" style="color:var(--text-primary);">Can use selected card for approved purchases</p></div>
+            <div class="row gap8" style="align-items:flex-start;"><svg class="use ic-sm" style="color:var(--text-secondary); margin-top:1px;"><use href="#i-shield"/></svg><p class="body-s" style="color:var(--text-primary);">Cannot access your password</p></div>
+            <div class="row gap8" style="align-items:flex-start;"><svg class="use ic-sm" style="color:var(--text-secondary); margin-top:1px;"><use href="#i-card"/></svg><p class="body-s" style="color:var(--text-primary);">Payment authority follows the limits you set</p></div>
+          </div>
+          <p class="micro mt12 tnum">Connected just now · only connection at onboarding</p>
+        </div>
+
+        <!-- Likely address, suggested for confirmation (BB §10.2) -->
+        <div class="list mt12">
+          <div class="list-row">
+            <div class="grow">
+              <p class="row-title">128 Perry Street, Apt 4</p>
+              <p class="row-sub">New York, NY 10014 · suggested from your card</p>
+            </div>
+            <span class="section-link">Confirm</span>
+          </div>
+        </div>
+
+        <div class="mt16" style="position:absolute; left:0; right:0; bottom:24px;">
+          <button class="btn btn-primary">Confirm and continue</button>
+        </div>
+      </div>
+
+      <div class="home-indicator"></div>
+    </div>
+  </div>
+  <p class="page-caption">S-02 · Confirmation: identity prefilled, card added, address suggested · no other connection requested (T5)</p>
+  </section>
+
+</div>
+</main>
+</body>
+</html>

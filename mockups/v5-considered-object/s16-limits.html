@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-16 · Limits & approvals — Varenne v5</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .stepper{display:flex;flex-direction:column;gap:0;border:1px solid var(--border);border-radius:var(--radius-control);overflow:hidden;background:var(--white)}
+  .step{display:flex;align-items:center;gap:12px;padding:11px 14px;min-height:46px}
+  .step + .step{border-top:1px solid var(--border)}
+  .st-dot{width:22px;height:22px;flex:none;border-radius:50%;border:1.5px solid var(--border);display:grid;place-items:center;color:var(--white);font-size:11px;font-weight:600}
+  .step.on{background:var(--porcelain)}
+  .step.on .st-dot{border-color:var(--grove);background:var(--grove)}
+  .step.done .st-dot{border-color:var(--moss);background:var(--moss)}
+  .st-t{font-size:13.5px;font-weight:600}
+  .st-s{font-size:11.5px;color:var(--graphite);line-height:1.3}
+  .pairs{display:flex;flex-direction:column;gap:8px}
+  .pair{display:flex;gap:9px;align-items:flex-start;font-size:13px;line-height:1.4}
+</style>
+</head>
+<body>
+<main class="page">
+  <figure class="frame">
+    <div class="device" role="img" aria-label="Limits and approvals. Groceries: standing routine, level 4 of 5, weekly groceries under 120 dollars, ask only about protein changes. Travel, subscriptions, bills at level 2, one-time authorization.">
+      <div class="island"></div>
+      <div class="statusbar">
+        <span class="num">4:41 PM</span>
+        <span class="sb-icons" aria-hidden="true">
+          <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1.5 10.5v-2M5.5 10.5v-4M9.5 10.5v-6M13.5 10.5v-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M2 4.6a9.4 9.4 0 0 1 12 0M4.4 7a5.8 5.8 0 0 1 7.2 0M6.8 9.4a2.2 2.2 0 0 1 2.4 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="8" cy="10.6" r="1" fill="currentColor"/></svg>
+          <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="0.75" width="20.5" height="10.5" rx="3" stroke="currentColor" stroke-width="1.2" opacity="0.45"/><rect x="2.5" y="2.5" width="13" height="7" rx="1.6" fill="currentColor"/><path d="M23 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" opacity="0.45"/></svg>
+        </span>
+      </div>
+
+      <div class="nav">
+        <button class="nav-btn" aria-label="Back to Wallet">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg>
+          <span>Wallet</span>
+        </button>
+        <span class="nav-title-c">Limits &amp; approvals</span>
+        <span style="width:44px"></span>
+      </div>
+
+      <div class="content scroll" style="top:102px;bottom:0">
+        <!-- Groceries · expanded -->
+        <section style="margin-top:8px">
+          <div class="flex items gap10" style="padding:0 4px 10px">
+            <span class="row-ic" style="width:34px;height:34px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9.5h15L18 20H6L4.5 9.5z"/><path d="M8.5 9.5 12 4l3.5 5.5"/></svg></span>
+            <h1 style="font-size:22px;font-weight:700;flex:1">Groceries</h1>
+            <span class="level-chip num">Level 4 · Standing routine</span>
+          </div>
+
+          <!-- C-14 stepper, levels 1–5 per BB §9.6 -->
+          <div class="stepper" role="img" aria-label="Permission level 4 of 5, standing routine">
+            <div class="step done"><span class="st-dot"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg></span><span class="st-t muted">1 · Prepare</span></div>
+            <div class="step done"><span class="st-dot"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg></span><span class="st-t muted">2 · One-time authorization</span></div>
+            <div class="step done"><span class="st-dot"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg></span><span class="st-t muted">3 · Domain authorization</span></div>
+            <div class="step on">
+              <span class="st-dot num">4</span>
+              <span style="flex:1"><span class="st-t">4 · Standing routine</span><span class="st-s" style="display:block">Repeats a known task, subject to exception rules</span></span>
+            </div>
+            <div class="step"><span class="st-dot"></span><span style="flex:1"><span class="st-t muted">5 · Proactive handling</span><span class="st-s" style="display:block">Identifies and resolves agreed problems</span></span></div>
+          </div>
+
+          <!-- C-13 cap, view state -->
+          <div class="card tight" style="margin-top:16px">
+            <div class="row" style="padding:8px 0">
+              <div class="row-main">
+                <div class="row-title">Current cap</div>
+                <div class="row-sub num">Weekly groceries under $120</div>
+              </div>
+              <button class="btn btn-secondary" style="min-height:44px;padding:9px 16px;font-size:13.5px" aria-label="Edit the weekly cap. Opens the authorization ceremony.">Edit</button>
+            </div>
+            <div class="pairs" style="margin-top:8px;padding-top:12px;border-top:1px solid var(--border)">
+              <div class="pair">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px;color:var(--moss)"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg>
+                <span><b style="font-weight:600">Can handle without asking:</b> the weekly order, equivalent substitutions, your usual delivery window.</span>
+              </div>
+              <div class="pair">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px;color:var(--amber)"><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3"/><circle cx="12" cy="12" r="4.5"/></svg>
+                <span><b style="font-weight:600">Will ask before:</b> protein changes, totals above $120, a different merchant.</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="muted" style="font-size:11.5px;margin-top:10px;padding:0 4px">Raising a level or a cap goes through the authorization sheet — it expands authority.</p>
+        </section>
+
+        <!-- Other domains · collapsed -->
+        <section style="margin-top:28px;margin-bottom:24px">
+          <p class="r-label" style="font-size:12px;font-weight:600;color:var(--graphite);padding:0 4px 8px">Other domains</p>
+          <div class="card tight" style="padding:4px 16px">
+            <div class="row" style="padding:10px 0">
+              <span class="row-ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5l18-7.5-7.5 18-2.4-8.1L3 11.5z"/></svg></span>
+              <div class="row-main"><div class="row-title">Travel</div><div class="row-sub">Level 2 · one clearly defined action up to a fixed amount</div></div>
+              <svg class="chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg>
+            </div>
+            <div class="row" style="padding:10px 0">
+              <span class="row-ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8.5a6.5 6.5 0 0 1 11-1.5l1.8 2"/><path d="M18.8 9V5.8M18.8 9H15.8"/><path d="M18 15.5a6.5 6.5 0 0 1-11 1.5l-1.8-2"/><path d="M5.2 15v3.2M5.2 15h3"/></svg></span>
+              <div class="row-main"><div class="row-title">Subscriptions</div><div class="row-sub">Level 2 · cancels and pauses, each authorized once</div></div>
+              <svg class="chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg>
+            </div>
+            <div class="row" style="padding:10px 0">
+              <span class="row-ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h12V21l-2-1.4-2 1.4-2-1.4L10 21l-2-1.4L6 21V3.5z"/><path d="M9.5 8.5h5M9.5 12.5h5"/></svg></span>
+              <div class="row-main"><div class="row-title">Bills</div><div class="row-sub">Level 2 · pays only what you have approved</div></div>
+              <svg class="chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+    <figcaption class="plate"><b>S-16 · Limits &amp; approvals (C-13 view, C-14)</b> · levels 1–5 per BB §9.6 · changing a level or cap chains to C-05 — authority never expands silently</figcaption>
+  </figure>
+</main>
+</body>
+</html>

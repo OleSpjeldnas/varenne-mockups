@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varenne — S-17b · Travel workspace and flow (v4 The document)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--parchment);color:var(--ink);font-family:'Instrument Sans',-apple-system,'SF Pro Text','Helvetica Neue',Arial,sans-serif;display:flex;flex-direction:column;align-items:center;padding:32px 16px 72px;gap:14px}
+.page-caption{width:393px;font-size:12px;color:var(--graphite);line-height:1.5}
+.page-caption b{color:var(--ink);font-weight:600}
+.num{font-variant-numeric:tabular-nums}
+.phone{position:relative;width:393px;height:852px;background:var(--bg);border:1px solid var(--stone);border-radius:28px;overflow:hidden;flex:none}
+.island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:125px;height:36px;border-radius:18px;background:var(--ink);z-index:60}
+.statusbar{position:relative;height:54px;padding:17px 28px 0;display:flex;justify-content:space-between;align-items:flex-start;z-index:50}
+.statusbar .tm{font-family:-apple-system,'SF Pro Text','Helvetica Neue',Arial,sans-serif;font-size:15px;font-weight:600}
+.sic{display:flex;align-items:center;gap:6px}
+.homebar{position:absolute;bottom:9px;left:50%;transform:translateX(-50%);width:135px;height:5px;border-radius:3px;background:rgba(23,23,20,.32);z-index:80}
+.screen{position:absolute;top:54px;left:0;right:0;bottom:0;overflow:hidden}
+.content{height:100%;padding:4px 20px 24px;display:flex;flex-direction:column}
+.navrow{height:42px;display:flex;align-items:center;justify-content:space-between}
+.back{display:flex;align-items:center;gap:8px;color:var(--graphite);font-size:14px;font-weight:500}
+.lvl{display:inline-flex;align-items:center;height:24px;padding:0 10px;border-radius:12px;border:1px solid var(--stone);color:var(--graphite);font-size:11px;font-weight:600;background:var(--white)}
+.h1{margin-top:2px;font-size:29px;font-weight:600;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+.h1 svg{color:var(--graphite)}
+.seclabel{font-size:11px;font-weight:600;color:var(--graphite);margin:22px 0 8px}
+.card{background:var(--parchment);border:1px solid var(--stone);border-radius:16px;padding:18px}
+/* itinerary */
+.itin h2{font-size:18px;font-weight:600}
+.iflap{margin-top:10px;border-top:1px solid var(--stone)}
+.leg{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--stone)}
+.leg:last-child{border-bottom:none}
+.leg .when{flex:none;width:104px;font-size:11px;color:var(--graphite);padding-top:2px;line-height:1.4}
+.leg .what{font-size:14px;font-weight:600;line-height:1.35}
+.leg .what small{display:block;font-size:11px;color:var(--graphite);font-weight:400;margin-top:2px}
+.watch{margin-top:12px;display:flex;gap:9px;align-items:flex-start;font-size:11px;color:var(--graphite);line-height:1.45}
+.watch svg{flex:none;margin-top:1px}
+/* profile + loyalty + fare watches */
+.prow{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--stone);font-size:14px}
+.prow:last-child{border-bottom:none}
+.prow .k{color:var(--graphite);flex:1}
+.prow .v{font-weight:600;text-align:right}
+.chip{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 10px;border-radius:12px;border:1px solid var(--stone);background:var(--white);font-size:11px;font-weight:600;color:var(--graphite)}
+.chip .dot{width:6px;height:6px;border-radius:50%;background:var(--graphite)}
+.chip.ok{color:var(--moss);border-color:var(--moss)}
+.chip.ok .dot{background:var(--moss)}
+/* ledger */
+.rows{border-top:1px solid var(--stone)}
+.row{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--stone)}
+.row .t{flex:1;font-size:14px;font-weight:500}
+.row .d{display:block;font-size:11px;color:var(--graphite);margin-top:3px}
+.row .a{font-size:14px;font-weight:600}
+/* ===== canvas 2 · recommendation ===== */
+.state{font-size:14px;font-weight:600;color:var(--grove)}
+.interp{margin-top:8px;font-size:23px;font-weight:600;line-height:1.2}
+.lead{margin-top:10px;font-size:14px;line-height:1.5;color:var(--graphite)}
+.opts{margin-top:20px;display:flex;flex-direction:column;gap:12px}
+.opt{border:1px solid var(--stone);border-radius:16px;background:var(--parchment);padding:16px 18px}
+.opt.rec{border-color:var(--grove)}
+.opt .top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.opt .t{font-size:14px;font-weight:600}
+.opt .p{font-size:18px;font-weight:600}
+.opt .times{margin-top:8px;font-size:14px;line-height:1.45}
+.opt .times small{color:var(--graphite)}
+.opt .terms{margin-top:8px;display:flex;gap:8px;flex-wrap:wrap}
+.reason{margin-top:10px;padding-top:10px;border-top:1px solid var(--stone);font-size:11px;color:var(--graphite);line-height:1.45}
+.reason b{color:var(--grove);font-weight:600}
+.assure{font-size:11px;color:var(--graphite);text-align:center;margin-top:14px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;height:50px;border-radius:14px;font-size:14px;font-weight:600;border:1px solid transparent}
+.btn.primary{background:var(--grove);color:var(--white);margin-top:16px}
+.btn.text{height:44px;background:none;color:var(--graphite);font-weight:500}
+/* ===== canvas 3 · C-05 travel sheet ===== */
+.sheetbg{position:absolute;inset:0;background:var(--scrim)}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:var(--white);border-radius:20px 20px 0 0;box-shadow:var(--sheet-shadow);padding:8px 24px 24px}
+.grab{width:36px;height:5px;border-radius:3px;background:var(--stone);margin:4px auto 8px}
+.stitle{font-size:23px;font-weight:600;line-height:1.2}
+.sout{font-size:14px;line-height:1.5;color:var(--graphite);margin-top:5px}
+.sblock{border-top:1px solid var(--stone);margin-top:14px;padding-top:13px}
+.slabel{font-size:11px;font-weight:600;color:var(--graphite);margin-bottom:6px}
+.sline{font-size:14px;line-height:1.5}
+.cap{font-size:37px;font-weight:600;letter-spacing:-.01em;line-height:1.05}
+.capnote{font-size:11px;line-height:1.4;color:var(--graphite);margin-top:6px}
+.payrow{display:flex;align-items:center;gap:12px}
+.cardart{width:44px;height:30px;border-radius:5px;background:var(--parchment);border:1px solid var(--stone);display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:600;color:var(--graphite);letter-spacing:.04em;flex:none}
+.payname{font-size:14px;font-weight:600}
+.paynote{font-size:11px;color:var(--graphite);margin-top:2px;display:block}
+.lineitem{display:flex;gap:9px;align-items:flex-start;font-size:14px;line-height:1.5}
+.mk{flex:none;margin-top:5px}
+.protline{display:flex;align-items:flex-start;gap:9px}
+.protline .sline{flex:1}
+.chev{flex:none;margin-top:1px;color:var(--graphite)}
+.pending{font-size:11px;color:var(--graphite)}
+.actions{display:flex;gap:12px;margin-top:18px}
+.btn.secondary{flex:1;background:var(--parchment);border-color:var(--stone);color:var(--ink)}
+.btn.primary2{flex:2;background:var(--grove);color:var(--white)}
+.faceidnote{font-size:11px;color:var(--graphite);text-align:center;margin-top:10px}
+.under{position:absolute;inset:0;background:var(--bg);padding:8px 20px}
+.under .state3{font-size:14px;font-weight:600;color:var(--grove)}
+.under .interp2{font-size:23px;font-weight:600;line-height:1.2;margin-top:6px}
+.under .dimcard{margin-top:14px;height:120px;background:var(--parchment);border:1px solid var(--stone);border-radius:16px}
+/* ===== canvas 4 · C-08 travel completion ===== */
+.done{margin-top:40px;display:flex;align-items:center;gap:14px}
+.done .seal{flex:none;width:48px;height:48px;border-radius:24px;border:1px solid var(--moss);display:flex;align-items:center;justify-content:center;color:var(--moss)}
+.done h1{font-size:37px;font-weight:600;color:var(--moss);line-height:1.05}
+.booked{margin-top:14px;font-size:14px;line-height:1.5;color:var(--graphite)}
+.sum{margin-top:24px;border-top:1px solid var(--stone)}
+.srow{display:flex;justify-content:space-between;gap:18px;padding:12px 0;border-bottom:1px solid var(--stone);font-size:14px}
+.srow .k{color:var(--graphite)}
+.srow .v{font-weight:600;text-align:right}
+.srow .v.big{font-size:18px}
+.compliance{margin-top:22px;background:var(--parchment);border:1px solid var(--stone);border-radius:16px;padding:16px 20px}
+.compliance .cl{font-size:11px;font-weight:600;color:var(--graphite)}
+.compliance p{margin-top:6px;font-size:14px;line-height:1.5}
+.compliance p b{font-weight:600;color:var(--moss)}
+.receipt{margin-top:20px;display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--grove)}
+.receipt svg{color:var(--grove)}
+.spacer{flex:1}
+.btn.done2{background:var(--grove);color:var(--white);margin-top:24px}
+</style>
+</head>
+<body>
+<p class="page-caption"><b>S-17b · Travel — workspace (1 of 4)</b> · itinerary, traveler profile, loyalty, fare watches, disruption status, filtered ledger</p>
+
+<div class="phone">
+  <div class="island"></div>
+  <div class="statusbar">
+    <span class="tm num">9:41</span>
+    <span class="sic">
+      <svg width="18" height="12" viewBox="0 0 18 12" fill="var(--ink)"><rect x="0" y="7.5" width="3" height="4.5" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0.5" width="3" height="11.5" rx="1"/></svg>
+      <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="var(--ink)" stroke-width="1.7" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0 1 13 0"/><path d="M4 6.9a5.8 5.8 0 0 1 8 0"/><path d="M6.6 9.5a2.4 2.4 0 0 1 2.8 0"/></svg>
+      <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="var(--ink)"/><rect x="2" y="2" width="14" height="8" rx="2" fill="var(--ink)"/><path d="M23.5 4v4" stroke="var(--ink)" stroke-width="1.7" stroke-linecap="round"/></svg>
+    </span>
+  </div>
+  <div class="screen">
+    <div class="content">
+      <div class="navrow">
+        <span class="back">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6 8.5 12l6 6"/></svg>
+          Home
+        </span>
+        <span class="lvl">Level 2 · One-time authorization</span>
+      </div>
+
+      <h1 class="h1">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3.5 3.8 10.8l6.1 2.3 2.3 6.1L21 3.5Z"/><path d="M9.9 13.1 21 3.5"/></svg>
+        Travel
+      </h1>
+
+      <p class="seclabel" style="margin-top:18px">Upcoming</p>
+      <section class="card itin">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+          <h2>Zurich</h2>
+          <span class="chip ok"><i class="dot"></i>No disruptions</span>
+        </div>
+        <div class="iflap">
+          <div class="leg">
+            <span class="when num">Thu, Sep 17<br>6:10 PM</span>
+            <span class="what">JFK → ZRH · Swiss 16<small>Nonstop · Business · arrives 8:35 AM Fri</small></span>
+          </div>
+          <div class="leg">
+            <span class="when num">Sun, Sep 20<br>12:05 PM</span>
+            <span class="what">ZRH → JFK · Swiss 17<small>Nonstop · Business · arrives 3:10 PM</small></span>
+          </div>
+        </div>
+        <p class="watch num">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5 9 17 19.5 6.5"/></svg>
+          Watching for schedule changes. I will alert you only if something needs a decision.
+        </p>
+      </section>
+
+      <p class="seclabel">Traveler and loyalty</p>
+      <div class="card" style="padding:6px 18px">
+        <div class="prow"><span class="k">Traveler</span><span class="v">Alex Morgan</span></div>
+        <div class="prow"><span class="k">Seat</span><span class="v">Aisle preferred</span></div>
+        <div class="prow"><span class="k">MileagePlus</span><span class="v" style="color:var(--graphite);font-weight:500">Not connected · declined Sep 12</span></div>
+      </div>
+
+      <p class="seclabel">Fare watches</p>
+      <div class="card" style="padding:6px 18px">
+        <div class="prow"><span class="k">Zurich hotel, Sep 17–20</span><span class="v num">$180 lower · refundable</span></div>
+        <div class="prow"><span class="k">Return flight, Sep 20</span><span class="v" style="font-weight:500;color:var(--graphite)">Stable</span></div>
+      </div>
+
+      <p class="seclabel">Travel records</p>
+      <div class="rows">
+        <div class="row">
+          <span class="t num">Zurich, September 17–20<span class="d" style="display:block">September 12 · Business, nonstop both ways</span></span>
+          <span class="a num">$4,418</span>
+        </div>
+        <div class="row" style="border-bottom:none">
+          <span class="t num">San Francisco, June 18–21<span class="d" style="display:block">June 15 · rebooked once, saved $212</span></span>
+          <span class="a num">$1,084</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="homebar"></div>
+</div>
+
+<p class="page-caption"><b>S-17b · Travel — recommendation (2 of 4)</b> · exactly three options (C-03), recommended first with its reason · copy verbatim BB §11.5 · primary action continues to the sheet</p>
+
+<div class="phone">
+  <div class="island"></div>
+  <div class="statusbar">
+    <span class="tm num">9:41</span>
+    <span class="sic">
+      <svg width="18" height="12" viewBox="0 0 18 12" fill="var(--ink)"><rect x="0" y="7.5" width="3" height="4.5" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0.5" width="3" height="11.5" rx="1"/></svg>
+      <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="var(--ink)" stroke-width="1.7" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0 1 13 0"/><path d="M4 6.9a5.8 5.8 0 0 1 8 0"/><path d="M6.6 9.5a2.4 2.4 0 0 1 2.8 0"/></svg>
+      <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="var(--ink)"/><rect x="2" y="2" width="14" height="8" rx="2" fill="var(--ink)"/><path d="M23.5 4v4" stroke="var(--ink)" stroke-width="1.7" stroke-linecap="round"/></svg>
+    </span>
+  </div>
+  <div class="screen">
+    <div class="content">
+      <p class="state">Ready for your approval</p>
+      <h1 class="interp">New York to Zurich, Thursday to Sunday</h1>
+      <p class="lead">“Get me to Zurich next Thursday evening and back Sunday. Business class, preferably Swiss.”</p>
+      <p class="lead" style="color:var(--ink);margin-top:14px">I found three nonstop options. I recommend the 6:10 PM departure: it is the best schedule and remains changeable.</p>
+
+      <div class="opts">
+        <div class="opt rec">
+          <div class="top"><span class="t">Swiss 16 · Business</span><span class="p num">$4,418</span></div>
+          <p class="times num">Thu, Sep 17, 6:10 PM → Fri, 8:35 AM <small>· nonstop, JFK → ZRH</small></p>
+          <div class="terms"><span class="chip">Changeable</span><span class="chip">Aisle available</span></div>
+          <p class="reason"><b>Recommended</b>: best schedule, arrives in time for your Friday morning, remains changeable.</p>
+        </div>
+        <div class="opt">
+          <div class="top"><span class="t">Swiss 18 · Business</span><span class="p num">$4,298</span></div>
+          <p class="times num">Thu, Sep 17, 9:35 PM → Fri, 11:50 AM <small>· nonstop, JFK → ZRH</small></p>
+          <div class="terms"><span class="chip">Change fee $400</span></div>
+          <p class="reason">Late arrival Friday; cheaper by $120.</p>
+        </div>
+        <div class="opt">
+          <div class="top"><span class="t">United 940 · Business</span><span class="p num">$4,672</span></div>
+          <p class="times num">Thu, Sep 17, 5:45 PM → Fri, 7:58 AM <small>· nonstop, EWR → ZRH</small></p>
+          <div class="terms"><span class="chip">Changeable</span><span class="chip">Not Swiss</span></div>
+          <p class="reason">Earlier arrival; $254 above the recommendation and not your preferred carrier.</p>
+        </div>
+      </div>
+
+      <p class="assure">Nothing is booked until you approve the limits.</p>
+      <button class="btn primary">Continue</button>
+      <button class="btn text">Keep looking</button>
+    </div>
+  </div>
+  <div class="homebar"></div>
+</div>
+
+<p class="page-caption"><b>S-17b · Travel — authorization sheet (3 of 4)</b> · the same C-05 anatomy as groceries, mandate copy from BB §11.5 · “Allowed without asking” line written to BB §6 voice where §11.5 is silent (see NOTES)</p>
+
+<div class="phone">
+  <div class="island"></div>
+  <div class="statusbar">
+    <span class="tm num">9:41</span>
+    <span class="sic">
+      <svg width="18" height="12" viewBox="0 0 18 12" fill="var(--ink)"><rect x="0" y="7.5" width="3" height="4.5" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0.5" width="3" height="11.5" rx="1"/></svg>
+      <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="var(--ink)" stroke-width="1.7" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0 1 13 0"/><path d="M4 6.9a5.8 5.8 0 0 1 8 0"/><path d="M6.6 9.5a2.4 2.4 0 0 1 2.8 0"/></svg>
+      <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="var(--ink)"/><rect x="2" y="2" width="14" height="8" rx="2" fill="var(--ink)"/><path d="M23.5 4v4" stroke="var(--ink)" stroke-width="1.7" stroke-linecap="round"/></svg>
+    </span>
+  </div>
+  <div class="screen">
+    <div class="under">
+      <p class="state3">Ready for your approval</p>
+      <p class="interp2">New York to Zurich, Thursday to Sunday</p>
+      <div class="dimcard"></div>
+    </div>
+
+    <div class="sheetbg"></div>
+
+    <section class="sheet" aria-label="Authorization sheet">
+      <div class="grab"></div>
+      <h1 class="stitle">Ready to book</h1>
+      <p class="sout num">New York to Zurich, Thursday, September 17, returning Sunday, September 20. Swiss Business, nonstop.</p>
+
+      <div class="sblock">
+        <p class="slabel">Maximum total</p>
+        <p class="cap num">$4,800</p>
+        <p class="capnote">A limit, not a charge. Nothing above this amount will be spent.</p>
+      </div>
+
+      <div class="sblock">
+        <p class="slabel">Payment</p>
+        <div class="payrow">
+          <span class="cardart num">1005</span>
+          <span>
+            <span class="payname">Amex Platinum ending 1005</span>
+            <span class="paynote">Tokenized credential. Varenne never receives your password.</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="sblock">
+        <p class="slabel">Allowed without asking</p>
+        <div class="lineitem">
+          <svg class="mk" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--moss)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+          <span>Book the recommended itinerary exactly as shown.</span>
+        </div>
+      </div>
+
+      <div class="sblock" style="border-top-color:var(--ink)">
+        <p class="slabel">Will ask before</p>
+        <div class="lineitem">
+          <svg class="mk" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.8"><circle cx="12" cy="12" r="8.4"/><circle cx="12" cy="12" r="1.6" fill="var(--graphite)" stroke="none"/></svg>
+          <span>Changing airline, cabin, dates, or total.</span>
+        </div>
+      </div>
+
+      <div class="sblock">
+        <p class="slabel">Duration</p>
+        <p class="sline">One-time authorization. Expires tonight.</p>
+      </div>
+
+      <div class="sblock">
+        <p class="slabel">Protection</p>
+        <div class="protline">
+          <svg class="mk" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><path d="m8.6 12.4 2.3 2.3 4.5-5"/></svg>
+          <span class="sline">Protected purchase — covered up to the authorized total <span class="pending">[pending partner/legal]</span></span>
+          <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9.5 6 6 6-6 6"/></svg>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn secondary" aria-label="Edit the booking authorization before delegating">Edit</button>
+        <button class="btn primary2" aria-label="Delegate: book New York to Zurich up to $4,800, expires tonight">Delegate</button>
+      </div>
+      <p class="faceidnote">Delegate confirms with Face ID</p>
+    </section>
+  </div>
+  <div class="homebar"></div>
+</div>
+
+<p class="page-caption"><b>S-17b · Travel — completion (4 of 4)</b> · C-08 travel variant · BB §11.5 completion copy verbatim · compliance line per PRD §9.3 step 5 · quiet transition, no celebration</p>
+
+<div class="phone">
+  <div class="island"></div>
+  <div class="statusbar">
+    <span class="tm num">9:41</span>
+    <span class="sic">
+      <svg width="18" height="12" viewBox="0 0 18 12" fill="var(--ink)"><rect x="0" y="7.5" width="3" height="4.5" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0.5" width="3" height="11.5" rx="1"/></svg>
+      <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="var(--ink)" stroke-width="1.7" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0 1 13 0"/><path d="M4 6.9a5.8 5.8 0 0 1 8 0"/><path d="M6.6 9.5a2.4 2.4 0 0 1 2.8 0"/></svg>
+      <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="var(--ink)"/><rect x="2" y="2" width="14" height="8" rx="2" fill="var(--ink)"/><path d="M23.5 4v4" stroke="var(--ink)" stroke-width="1.7" stroke-linecap="round"/></svg>
+    </span>
+  </div>
+  <div class="screen">
+    <div class="content">
+      <div class="navrow">
+        <span class="back">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6 8.5 12l6 6"/></svg>
+          Home
+        </span>
+      </div>
+
+      <!-- Ritual 5, travel: quiet state transition, no celebration -->
+      <div class="done">
+        <span class="seal">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+        </span>
+        <h1>Booked.</h1>
+      </div>
+
+      <!-- BB §11.5 completion, verbatim -->
+      <p class="booked">Your itinerary, seats, fare terms, and receipt are in Activity. I will watch for schedule changes.</p>
+
+      <div class="sum">
+        <div class="srow"><span class="k">Trip</span><span class="v num">New York to Zurich, Sep 17–20</span></div>
+        <div class="srow"><span class="k">Flights</span><span class="v">Swiss 16 out · Swiss 17 back · Business</span></div>
+        <div class="srow"><span class="k">Total</span><span class="v big num">$4,418</span></div>
+        <div class="srow"><span class="k">Paid with</span><span class="v">Amex Platinum ending 1005</span></div>
+      </div>
+
+      <!-- outcome rendered against mandate -->
+      <section class="compliance" aria-label="Compliance with your mandate">
+        <p class="cl">Against your mandate</p>
+        <p class="num"><b>$382 under your maximum.</b> Authorized up to $4,800; the fare came in below it.</p>
+      </section>
+
+      <p class="receipt">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h12v17l-2-1.2-2 1.2-2-1.2-2 1.2-2-1.2-2 1.2Z"/><path d="M9 8.5h6M9 12h6"/></svg>
+        Receipt saved in Activity
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9.5 6 6 6-6 6"/></svg>
+      </p>
+
+      <div class="spacer"></div>
+      <button class="btn done2">Done</button>
+    </div>
+  </div>
+
+  <div class="homebar"></div>
+</div>
+</body>
+</html>

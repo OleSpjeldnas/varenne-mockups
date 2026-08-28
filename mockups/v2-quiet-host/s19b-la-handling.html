@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-19b · Live Activity, handling · Varenne v2</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .la-top{display:flex;align-items:center;gap:10px}
+  .la-next{font-size:15px;font-weight:600}
+  .la-cap{display:flex;justify-content:space-between;align-items:center}
+</style>
+</head>
+<body>
+<div class="device"><div class="screen lock">
+
+  <div class="statusbar on-dark">
+    <span class="sb-time tn">9:41</span>
+    <span class="sb-icons">
+      <span class="sb-sig"><i></i><i></i><i></i><i></i></span>
+      <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 6.8a6.4 6.4 0 0 1 9 0"/><path d="M6.5 9.4a2.8 2.8 0 0 1 4 0"/></svg>
+      <span class="sb-batt"><i></i></span>
+    </span>
+  </div>
+
+  <div class="content" style="padding:0 14px">
+    <div style="text-align:center;margin-top:22px">
+      <div class="lock-date" style="font-family:var(--native)">Wednesday, September 30</div>
+      <div class="lock-time tn" style="font-family:var(--native)">9:41</div>
+    </div>
+
+    <!-- Dynamic Island, compact -->
+    <div class="island" style="margin-top:26px">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+      <span style="font-size:12px;font-weight:600;color:var(--porcelain)">Handling</span>
+    </div>
+
+    <!-- lock-screen Live Activity -->
+    <div class="la-card" style="margin-top:22px">
+      <div class="la-top">
+        <span class="glyph"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></span>
+        <span class="chip chip-graphite"><span class="dot"></span>Being handled</span>
+      </div>
+      <div class="la-next">Groceries this week</div>
+      <p class="small" style="color:var(--text-secondary)">Confirming with Whole Foods. I’ll update you by 10:30 AM.</p>
+      <div class="hairline"></div>
+      <div class="la-cap">
+        <span class="small">Maximum total</span>
+        <span class="tn" style="font-weight:600">$120</span>
+      </div>
+    </div>
+
+    <!-- One compact surface per active request. State changes only; no animation loops. -->
+  </div>
+
+  <div class="home-indicator on-dark"><i></i></div>
+
+</div></div>
+<p class="frame-caption"><b>S-19b</b> · Live Activity · Handling (Graphite label) · one compact surface per active request; state changes only, no animation loops · Varenne v2 quiet host</p>
+</body>
+</html>

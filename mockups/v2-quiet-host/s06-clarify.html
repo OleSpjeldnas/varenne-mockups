@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-06 · Clarification · Varenne v2</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .pref-opt{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;
+    background:var(--surface);border-radius:14px;padding:14px 16px;
+    font-size:16px;font-weight:500;
+  }
+  .q-line{font-size:19px;font-weight:600;letter-spacing:-.01em}
+</style>
+</head>
+<body>
+<div class="device"><div class="screen">
+
+  <div class="statusbar">
+    <span class="sb-time tn">9:41</span>
+    <span class="sb-icons">
+      <span class="sb-sig"><i></i><i></i><i></i><i></i></span>
+      <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 6.8a6.4 6.4 0 0 1 9 0"/><path d="M6.5 9.4a2.8 2.8 0 0 1 4 0"/></svg>
+      <span class="sb-batt"><i></i></span>
+    </span>
+  </div>
+
+  <div class="appbar">
+    <span class="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span>
+    <h1>Groceries</h1>
+    <span class="chip chip-ink">One choice before I continue</span>
+  </div>
+
+  <div class="content">
+
+    <!-- ============ C-02 preference card · default ============ -->
+    <div class="section" style="margin-top:16px">
+      <div class="pad">
+        <div class="card">
+          <div class="q-line">I can take care of that. Which direction feels right?</div>
+          <p class="small">Four healthy dinners this week, around $120. The plan follows from this one choice.</p>
+
+          <div style="display:grid;gap:10px;margin-top:6px">
+            <div class="pref-opt" role="button" aria-label="Fish-forward meals">
+              <span>Fish-forward</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/></svg>
+            </div>
+            <div class="pref-opt" style="border:1.5px solid var(--grove)" role="button" aria-label="Balanced meals, currently selected">
+              <span>Balanced</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--grove)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4" fill="var(--grove)" stroke="none"/></svg>
+            </div>
+            <div class="pref-opt" role="button" aria-label="Mostly vegetarian meals">
+              <span>Mostly vegetarian</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/></svg>
+            </div>
+          </div>
+
+          <div class="hairline"></div>
+          <button class="btn-quiet btn" style="width:100%">You decide · use what you know about me</button>
+        </div>
+
+        <!-- Options are buttons, not chat replies; selecting one advances immediately.
+             Maximum one question like this per request. -->
+      </div>
+    </div>
+
+    <!-- steady-state chip form (skipped state), shown once learned -->
+    <div class="section tight" style="margin-bottom:32px">
+      <div class="pad">
+        <div class="blk-label">Once learned</div>
+        <div class="cell">
+          <span class="grow small" style="color:var(--text-primary)">Using your usual: balanced, Wednesday delivery, under $120 — change</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="home-indicator"><i></i></div>
+
+</div></div>
+<p class="frame-caption"><b>S-06</b> · Clarification (C-02 preference card, default + selected + escape) · options are buttons, not chat replies; one such question per request at most · Varenne v2 quiet host</p>
+</body>
+</html>

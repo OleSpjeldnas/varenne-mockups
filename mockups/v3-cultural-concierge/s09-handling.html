@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-09 · Handling — Varenne</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .status-card { background: var(--white); border: var(--hairline); border-radius: var(--r-lg); padding: 20px; }
+  .leave-line { display: flex; gap: 8px; align-items: flex-start; margin-top: 14px; padding: 0 4px; }
+</style>
+</head>
+<body>
+<main class="page">
+  <section class="device" aria-label="Handling status after delegation">
+    <div class="screen">
+      <svg class="sprite" viewBox="0 0 24 24"><symbol id="i-bag" viewBox="0 0 24 24"><path d="M5.5 8h13l-1.1 12.5H6.6z"/><path d="M9 8a3 3 0 016 0"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M3.5 10.8L12 3.5l8.5 7.3"/><path d="M5.8 9.8V20.5h12.4V9.8"/></symbol><symbol id="i-activity" viewBox="0 0 24 24"><path d="M4 6.5h16"/><path d="M4 12h11"/><path d="M4 17.5h14"/></symbol><symbol id="i-wallet" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="13.5" rx="3"/><path d="M2.5 10.5h19"/><path d="M16.5 14.8h2"/></symbol><symbol id="i-mic" viewBox="0 0 24 24"><rect x="9.3" y="3" width="5.4" height="11" rx="2.7"/><path d="M5.8 11.5a6.2 6.2 0 0012.4 0"/><path d="M12 17.7V21"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol></svg>
+
+      <div class="statusbar"><span class="sb-time">6:13</span><span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.7" y="5" width="3" height="7" rx="1"/><rect x="9.4" y="2.5" width="3" height="9.5" rx="1"/><rect x="14.1" y="0" width="3" height="12" rx="1"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0113 0"/><path d="M4 7a6 6 0 018 0"/><path d="M6.6 9.6a2.6 2.6 0 012.8 0"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="currentColor" opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="2" fill="currentColor"/><rect x="22.7" y="3.5" width="2" height="5" rx="1" fill="currentColor" opacity="0.4"/></svg>
+      </span></div>
+      <div class="island"></div>
+
+      <!-- Home, just after delegation. No attention slot renders when empty. -->
+      <div class="content" style="top:59px; bottom:196px; padding: 14px 20px 0; overflow:hidden;">
+        <p class="section-label">Tuesday, September 8 · evening</p>
+        <h1 class="d2 mt8">Evening, Alex.</h1>
+        <div class="ink-rule"></div>
+
+        <div class="section mt32" style="margin-bottom:32px;">
+          <div class="section-head"><h2 class="section-title">Being handled</h2><a class="section-link">Activity</a></div>
+
+          <!-- C-06 status card, handling state -->
+          <article class="status-card" aria-label="Grocery order being handled">
+            <div class="row gap12" style="align-items:flex-start;">
+              <span class="glyph"><svg class="use ic"><use href="#i-bag"/></svg></span>
+              <div class="flex1">
+                <p class="row-title" style="font-size:15.5px;">Four balanced dinners, under $120</p>
+                <div class="row gap8 mt8 wrap">
+                  <span class="chip handling"><span class="dot"></span>Being handled</span>
+                  <span class="chip"><span class="dot" style="background:var(--grove);"></span>Cap $120</span>
+                </div>
+              </div>
+            </div>
+            <hr class="divider">
+            <div class="row between">
+              <div class="row gap8">
+                <svg class="use ic-sm" style="color:var(--text-secondary);"><use href="#i-clock"/></svg>
+                <span class="body-s" style="color:var(--text-primary);">Ordering at Whole Foods now</span>
+              </div>
+              <span class="micro tnum">Delivery Wed 5:00–6:00 PM</span>
+            </div>
+            <p class="micro mt12">Next: I'll confirm the order by 8:00 PM.</p>
+          </article>
+
+          <!-- T6: the member may leave. One quiet line, no narration, no progress bar. -->
+          <div class="leave-line">
+            <p class="body-s" style="font-style:italic;">You can leave — I'll notify you when it's done.</p>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-head"><h2 class="section-title">Coming up</h2></div>
+          <div class="list">
+            <div class="list-row">
+              <span class="glyph on-card"><svg class="use ic-sm" style="width:17px;height:17px;"><use href="#i-bag"/></svg></span>
+              <div class="grow"><p class="row-title">Whole Foods delivery</p><p class="row-sub">Four balanced dinners</p></div>
+              <span class="row-value" style="font-weight:520; color:var(--text-secondary);">Wed, Sep 9</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Concierge entry, docked (C-01 idle) -->
+      <div class="input-dock">
+        <span class="placeholder">Get me to Zurich by Friday morning</span>
+        <span class="mic"><svg class="use ic"><use href="#i-mic"/></svg></span>
+      </div>
+
+      <nav class="tabbar">
+        <div class="tab active"><svg class="use ic"><use href="#i-home"/></svg><span class="tab-label">Home</span></div>
+        <div class="tab"><svg class="use ic"><use href="#i-activity"/></svg><span class="tab-label">Activity</span></div>
+        <div class="tab"><svg class="use ic"><use href="#i-wallet"/></svg><span class="tab-label">Wallet</span></div>
+      </nav>
+      <div class="home-indicator"></div>
+    </div>
+  </section>
+  <p class="page-caption">S-09 · Handling status (C-06) · state changes only, no progress theater · Tuesday, September 8, 6:13 PM</p>
+</main>
+</body>
+</html>

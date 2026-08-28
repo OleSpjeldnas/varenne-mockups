@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-11 · Completion and proof — Varenne</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .outcome { font-size: 52px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; color: var(--success); }
+  .proof-amount { font-size: 30px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+  .change-row { display: flex; gap: 10px; align-items: flex-start; padding: 12px 0; border-top: 1px solid color-mix(in srgb, var(--border) 60%, var(--white)); }
+</style>
+</head>
+<body>
+<main class="page">
+  <section class="device" aria-label="Completion and proof">
+    <div class="screen">
+      <svg class="sprite" viewBox="0 0 24 24"><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></symbol><symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 3h12v18l-2-1.6L14 21l-2-1.6L10 21l-2-1.6L6 21z"/><path d="M9.5 8.5h5"/><path d="M9.5 12.5h5"/></symbol><symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol></svg>
+
+      <div class="statusbar"><span class="sb-time">5:41</span><span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.7" y="5" width="3" height="7" rx="1"/><rect x="9.4" y="2.5" width="3" height="9.5" rx="1"/><rect x="14.1" y="0" width="3" height="12" rx="1"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0113 0"/><path d="M4 7a6 6 0 018 0"/><path d="M6.6 9.6a2.6 2.6 0 012.8 0"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="currentColor" opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="2" fill="currentColor"/><rect x="22.7" y="3.5" width="2" height="5" rx="1" fill="currentColor" opacity="0.4"/></svg>
+      </span></div>
+      <div class="island"></div>
+
+      <div class="content" style="top:59px; bottom:34px; padding:22px 20px 0; overflow:hidden;">
+        <p class="section-label">Wednesday, September 9 · 5:41 PM</p>
+
+        <!-- C-08 completion card: quiet state transition, Moss accent, no celebration -->
+        <div class="mt12">
+          <span class="chip verified"><span class="dot"></span>Confirmed</span>
+          <h1 class="outcome mt12">Handled.</h1>
+          <p class="body mt12" style="font-size:16px;">Whole Foods · $114.82 · delivery Wednesday, 5:00–6:00 PM</p>
+        </div>
+
+        <!-- Proof against mandate (T7) -->
+        <div class="card mt24">
+          <div class="row between">
+            <span class="sh-block-label" style="margin:0;">Against your mandate</span>
+            <span class="chip completed"><span class="dot"></span>Within budget</span>
+          </div>
+          <div class="row between mt12">
+            <span class="body-s" style="color:var(--text-primary);">Authorized maximum</span>
+            <span class="money" style="color:var(--text-secondary);">$120.00</span>
+          </div>
+          <div class="row between mt8">
+            <span class="body-s" style="color:var(--text-primary);">Final amount</span>
+            <span class="proof-amount">$114.82</span>
+          </div>
+          <div class="row between mt8">
+            <span class="body-s" style="color:var(--text-primary);">Under your maximum</span>
+            <span class="money" style="color:var(--success);">$5.18</span>
+          </div>
+          <hr class="divider">
+          <p class="body-s" style="color:var(--text-primary); font-weight:560;">Within budget. No protein changes. Receipt saved.</p>
+
+          <div class="change-row">
+            <svg class="use ic-sm" style="color:var(--text-secondary); margin-top:2px;"><use href="#i-receipt"/></svg>
+            <div class="flex1">
+              <p class="row-title">One substitution, approved by you</p>
+              <p class="row-sub mt4">Cod replaced salmon at 3:02 PM. Same price.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row gap12 mt16">
+          <a class="btn btn-secondary flex1" style="min-height:48px;" aria-label="Receipt saved in Activity"><svg class="use ic-sm"><use href="#i-receipt"/></svg>Receipt saved in Activity</a>
+          <a class="btn btn-quiet" style="flex:0 0 96px;">Recourse</a>
+        </div>
+
+        <!-- Ritual 6: quiet follow-through, already verified -->
+        <div class="row gap8 mt16" style="padding:0 4px;">
+          <svg class="use ic-sm" style="color:var(--success);"><use href="#i-check"/></svg>
+          <p class="body-s">Delivered Wednesday, 5:38 PM. Nothing further is needed.</p>
+        </div>
+      </div>
+
+      <div class="home-indicator"></div>
+    </div>
+  </section>
+  <p class="page-caption">S-11 · Completion and proof (C-08, verified) · copy verbatim BB §11.4 · Wednesday, September 9, 5:41 PM</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-03 · Home, populated · Varenne v2</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  /* v2 signature: a quiet Deep Grove evening band — Aman calm, flat tonal field */
+  .host-band{
+    background:var(--grove);color:var(--porcelain);
+    padding:8px 20px 20px;border-radius:0 0 20px 20px;
+    display:flex;gap:16px;align-items:flex-end;
+  }
+  .host-band .hb-date{font-size:13px;color:var(--stone)}
+  .host-band .hb-hi{font-size:26px;font-weight:600;letter-spacing:-.01em;margin-top:4px}
+  .host-band .hb-sub{font-size:13px;color:var(--stone);margin-top:6px}
+  .hb-img{width:104px;height:104px;border-radius:14px;background:var(--moss);flex:0 0 auto;overflow:hidden}
+  .hb-cap{font-size:11px;line-height:1.45;color:var(--stone);margin-top:6px}
+  .up-row{display:flex;align-items:center;gap:12px;min-height:44px}
+  .up-date{width:56px;flex:0 0 auto;font-size:13px;font-weight:600;color:var(--text-primary)}
+  .up-main{flex:1;font-size:15px}
+  .up-when{font-size:13px;color:var(--text-secondary)}
+</style>
+</head>
+<body>
+<div class="device"><div class="screen">
+
+  <div class="statusbar on-dark" style="background:var(--grove)">
+    <span class="sb-time tn">9:41</span>
+    <span class="sb-icons">
+      <span class="sb-sig"><i></i><i></i><i></i><i></i></span>
+      <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 6.8a6.4 6.4 0 0 1 9 0"/><path d="M6.5 9.4a2.8 2.8 0 0 1 4 0"/></svg>
+      <span class="sb-batt"><i></i></span>
+    </span>
+  </div>
+
+  <div class="content">
+
+    <!-- greeting band with intimate residential imagery (tonal stand-in) -->
+    <div class="host-band">
+      <div style="flex:1">
+        <div class="hb-date tn">Wednesday, September 30</div>
+        <div class="hb-hi">Good morning, Alex</div>
+        <div class="hb-sub">1 request being handled · 1 needs attention</div>
+      </div>
+      <div>
+        <div class="hb-img"></div>
+        <div class="hb-cap">Entryway, morning: this week’s delivery list already set by the door. Warm wood, linen, soft daylight.</div>
+      </div>
+    </div>
+
+    <!-- 1 · Needs your attention (the only Amber on Home) -->
+    <div class="section" style="margin-top:28px">
+      <div class="sec-h"><h2>Needs your attention</h2></div>
+      <div class="pad">
+        <div class="card">
+          <div style="display:flex;align-items:center;gap:10px">
+            <span class="glyph"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5h10a1.5 1.5 0 0 1 1.5 1.5v13.8l-3-1.6-3 1.6-3-1.6-3 1.6V5A1.5 1.5 0 0 1 7 3.5Z"/><path d="M9.5 8h5M9.5 11.5h5"/></svg></span>
+            <span class="chip chip-brick"><span class="dot"></span>Needs attention</span>
+          </div>
+          <p class="body">Cancel my gym membership. The merchant requires a phone verification.</p>
+          <div style="display:flex;gap:10px;align-items:center">
+            <button class="btn btn-secondary btn-sm">Call with me now</button>
+            <span class="small">or I’ll remind you tomorrow</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2 · Being handled -->
+    <div class="section tight">
+      <div class="sec-h"><h2>Being handled</h2></div>
+      <div class="pad list">
+        <div class="cell">
+          <span class="glyph solid"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></span>
+          <span class="grow">
+            <span class="body" style="font-weight:500">Groceries this week</span>
+            <span class="small" style="display:block">Confirming with Whole Foods · cap <span class="tn">$120</span> · delivery <span class="tn">5:00–6:00 PM</span></span>
+          </span>
+          <span class="chip chip-graphite"><span class="dot"></span>Being handled</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 · Coming up -->
+    <div class="section tight">
+      <div class="sec-h"><h2>Coming up</h2></div>
+      <div class="pad">
+        <div class="card" style="gap:0;padding:16px 20px">
+          <div class="up-row" style="border-bottom:1px solid var(--border)">
+            <span class="up-date tn">Today</span>
+            <span class="up-main">Grocery delivery</span>
+            <span class="up-when tn">5:00–6:00 PM</span>
+          </div>
+          <div class="up-row" style="border-bottom:1px solid var(--border)">
+            <span class="up-date tn">Oct 5</span>
+            <span class="up-main">Equinox renews · cancellation in progress</span>
+            <span class="up-when tn">$240.00</span>
+          </div>
+          <div class="up-row">
+            <span class="up-date tn">Oct 6</span>
+            <span class="up-main">Verizon Fios, autopay</span>
+            <span class="up-when tn">$84.99</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 · One suggestion (C-16) -->
+    <div class="section tight">
+      <div class="sec-h"><h2>One suggestion</h2></div>
+      <div class="pad">
+        <div class="card">
+          <p class="body">The hotel rate for your Zurich booking dropped by $180 and remains refundable. Rebook?</p>
+          <div style="display:flex;gap:10px;align-items:center">
+            <button class="btn btn-secondary btn-sm">Rebook</button>
+            <button class="btn-quiet btn btn-sm">Not this time</button>
+          </div>
+          <p class="small">Any rebooking still goes through the authorization sheet.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5 · Recently handled -->
+    <div class="section tight" style="margin-bottom:24px">
+      <div class="sec-h"><h2>Recently handled</h2><a class="link" href="#">See all</a></div>
+      <div class="pad">
+        <div class="card" style="gap:0;padding:8px 20px">
+          <div class="up-row" style="border-bottom:1px solid var(--border)">
+            <span class="up-main">Groceries this week</span>
+            <span class="chip chip-moss" style="margin-left:auto">Confirmed</span>
+            <span class="up-when tn" style="width:64px;text-align:right">$109.44</span>
+          </div>
+          <div class="up-row" style="border-bottom:1px solid var(--border)">
+            <span class="up-main">Cancel Paramount+</span>
+            <span class="chip chip-moss" style="margin-left:auto">Confirmed</span>
+            <span class="up-when tn" style="width:64px;text-align:right">$0</span>
+          </div>
+          <div class="up-row">
+            <span class="up-main">Four healthy dinners this week</span>
+            <span class="chip chip-moss" style="margin-left:auto">Handled</span>
+            <span class="up-when tn" style="width:64px;text-align:right">$114.82</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="inputbar">
+    <span class="field"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Plan groceries for four dinners this week</span>
+    <span class="micbtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v2.5"/></svg></span>
+  </div>
+  <div class="tabbar">
+    <span class="tab active"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 12 4.5 20 11v8a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19v-8Z"/></svg>Home</span>
+    <span class="tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="18.5" cy="12" r="1.8"/><circle cx="15" cy="18" r="1.8"/></svg>Activity</span>
+    <span class="tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="6" width="17" height="13" rx="2.5"/><path d="M3.5 10h17"/></svg>Wallet</span>
+  </div>
+  <div class="home-indicator"><i></i></div>
+
+</div></div>
+<p class="frame-caption"><b>S-03</b> · Home, populated · §7.2 order 1–5, Deep Grove host band, seeded data · Varenne v2 quiet host</p>
+</body>
+</html>

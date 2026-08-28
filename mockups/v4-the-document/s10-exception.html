@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varenne — S-10 · Exception (v4 The document)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--parchment);color:var(--ink);font-family:'Instrument Sans',-apple-system,'SF Pro Text','Helvetica Neue',Arial,sans-serif;display:flex;flex-direction:column;align-items:center;padding:32px 16px 72px;gap:14px}
+.page-caption{width:393px;font-size:12px;color:var(--graphite);line-height:1.5}
+.page-caption b{color:var(--ink);font-weight:600}
+.num{font-variant-numeric:tabular-nums}
+.phone{position:relative;width:393px;height:852px;background:var(--bg);border:1px solid var(--stone);border-radius:28px;overflow:hidden;flex:none}
+.island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:125px;height:36px;border-radius:18px;background:var(--ink);z-index:60}
+.statusbar{position:relative;height:54px;padding:17px 28px 0;display:flex;justify-content:space-between;align-items:flex-start;z-index:50}
+.statusbar .tm{font-family:-apple-system,'SF Pro Text','Helvetica Neue',Arial,sans-serif;font-size:15px;font-weight:600}
+.sic{display:flex;align-items:center;gap:6px}
+.homebar{position:absolute;bottom:9px;left:50%;transform:translateX(-50%);width:135px;height:5px;border-radius:3px;background:rgba(23,23,20,.32);z-index:80}
+.screen{position:absolute;top:54px;left:0;right:0;bottom:0;overflow:hidden}
+/* dimmed handling screen behind */
+.under{position:absolute;inset:0;background:var(--bg);padding:14px 20px}
+.under .state{font-size:14px;font-weight:600;color:var(--graphite)}
+.under h2{margin-top:8px;font-size:29px;font-weight:600;line-height:1.15}
+.under .dimcard{margin-top:24px;height:180px;background:var(--parchment);border:1px solid var(--stone);border-radius:20px}
+.sheetbg{position:absolute;inset:0;background:var(--scrim)}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:var(--white);border-radius:20px 20px 0 0;box-shadow:var(--sheet-shadow);padding:8px 24px 28px}
+.grab{width:36px;height:5px;border-radius:3px;background:var(--stone);margin:4px auto 10px}
+/* C-07 exception sheet, within-mandate */
+.state-chip{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 10px;border-radius:12px;border:1px solid var(--amber);color:var(--amber);font-size:11px;font-weight:600;background:var(--white)}
+.state-chip .dot{width:6px;height:6px;border-radius:50%;background:var(--amber)}
+.sheet h1{margin-top:10px;font-size:23px;font-weight:600;line-height:1.25}
+.changed{margin-top:8px;font-size:14px;line-height:1.5;color:var(--graphite)}
+.changed b{color:var(--ink);font-weight:600}
+.opts{margin-top:18px;display:flex;flex-direction:column;gap:10px}
+.opt{min-height:58px;border:1px solid var(--stone);border-radius:14px;background:var(--porcelain);display:flex;align-items:center;gap:12px;padding:10px 16px}
+.opt .ot{font-size:14px;font-weight:600;line-height:1.3}
+.opt .od{font-size:11px;color:var(--graphite);margin-top:2px;display:block;line-height:1.35}
+.opt .price{margin-left:auto;font-size:14px;color:var(--graphite);text-align:right;white-space:nowrap}
+.opt .price b{color:var(--ink);font-weight:600;display:block}
+.opt.rec{border-color:var(--amber)}
+.recmark{font-size:11px;font-weight:600;color:var(--graphite);white-space:nowrap}
+.mandate{margin-top:16px;padding-top:14px;border-top:1px solid var(--stone);display:flex;gap:9px;align-items:flex-start;font-size:14px;line-height:1.5;color:var(--graphite)}
+.mandate svg{flex:none;margin-top:2px;color:var(--graphite)}
+</style>
+</head>
+<body>
+<p class="page-caption"><b>S-10 · Exception sheet (C-07) — within mandate</b> · scenario A step 6 · copy verbatim BB §11.4 · warning haptic on presentation (BB §7.15) · option rows ≥ 44 pt targets</p>
+
+<div class="phone">
+  <div class="island"></div>
+  <div class="statusbar">
+    <span class="tm num">9:41</span>
+    <span class="sic">
+      <svg width="18" height="12" viewBox="0 0 18 12" fill="var(--ink)"><rect x="0" y="7.5" width="3" height="4.5" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0.5" width="3" height="11.5" rx="1"/></svg>
+      <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="var(--ink)" stroke-width="1.7" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0 1 13 0"/><path d="M4 6.9a5.8 5.8 0 0 1 8 0"/><path d="M6.6 9.5a2.4 2.4 0 0 1 2.8 0"/></svg>
+      <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="var(--ink)"/><rect x="2" y="2" width="14" height="8" rx="2" fill="var(--ink)"/><path d="M23.5 4v4" stroke="var(--ink)" stroke-width="1.7" stroke-linecap="round"/></svg>
+    </span>
+  </div>
+
+  <div class="screen">
+    <!-- S-09 handling, dimmed -->
+    <div class="under">
+      <p class="state">Being handled</p>
+      <h2>Four balanced dinners</h2>
+      <div class="dimcard"></div>
+    </div>
+
+    <div class="sheetbg"></div>
+
+    <section class="sheet" aria-label="Exception sheet">
+      <div class="grab"></div>
+
+      <span class="state-chip"><i class="dot"></i>Needs your input</span>
+      <h1>I need your input on one change.</h1>
+      <p class="changed"><b>Salmon is unavailable.</b> The rest of the plan is unchanged and held.</p>
+
+      <div class="opts">
+        <div class="opt rec" role="button" aria-label="Cod, same price: substitute for salmon">
+          <span>
+            <span class="ot">Cod</span>
+            <span class="od">Closest to the plan; same preparation</span>
+          </span>
+          <span class="price num recmark" style="color:var(--ink)"><b>Same price</b><span class="recmark" style="display:block">Recommended</span></span>
+        </div>
+        <div class="opt" role="button" aria-label="Chicken, save $14: substitute for salmon">
+          <span>
+            <span class="ot">Chicken</span>
+            <span class="od">Two of the four dinners move to chicken</span>
+          </span>
+          <span class="price num"><b>Save $14</b><span style="display:block;color:var(--graphite);font-size:11px">New max $106</span></span>
+        </div>
+        <div class="opt" role="button" aria-label="Choose another option: two alternatives brought back to pick from">
+          <span>
+            <span class="ot">Choose another option</span>
+            <span class="od">I'll bring back two alternatives to pick from</span>
+          </span>
+        </div>
+      </div>
+
+      <p class="mandate">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><path d="m8.6 12.4 2.3 2.3 4.5-5"/></svg>
+        Either choice stays within your $120 limit. Handling resumes the moment you choose.
+      </p>
+    </section>
+  </div>
+
+  <div class="homebar"></div>
+</div>
+</body>
+</html>

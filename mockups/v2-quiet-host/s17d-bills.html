@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-17d · Bills workspace · Varenne v2</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .bill{background:var(--surface);border-radius:14px;padding:14px 16px;display:grid;gap:6px}
+  .b-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+  .b-n{font-size:16px;font-weight:600}
+  .b-a{font-size:16px;font-weight:700}
+  .b-meta{font-size:13px;color:var(--text-secondary)}
+  .autopay{display:inline-flex;align-items:center;gap:5px;font-size:12px;color:var(--text-secondary)}
+</style>
+</head>
+<body>
+<div class="device"><div class="screen">
+
+  <div class="statusbar">
+    <span class="sb-time tn">9:41</span>
+    <span class="sb-icons">
+      <span class="sb-sig"><i></i><i></i><i></i><i></i></span>
+      <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 6.8a6.4 6.4 0 0 1 9 0"/><path d="M6.5 9.4a2.8 2.8 0 0 1 4 0"/></svg>
+      <span class="sb-batt"><i></i></span>
+    </span>
+  </div>
+
+  <div class="appbar">
+    <span class="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span>
+    <h1>Bills</h1>
+    <span class="chip chip-quiet">One-time</span>
+  </div>
+
+  <div class="content">
+
+    <!-- due list -->
+    <div class="section" style="margin-top:12px">
+      <div class="sec-h"><h2>Due</h2><span class="small tn">$473.19 total</span></div>
+      <div class="pad" style="display:grid;gap:8px">
+
+        <div class="bill">
+          <div class="b-h"><span class="b-n">Verizon Fios</span><span class="b-a tn">$84.99</span></div>
+          <div class="b-meta tn">Due October 6 · Amex Platinum 1005
+            <span class="autopay"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--moss)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Autopay on</span>
+          </div>
+        </div>
+
+        <div class="bill">
+          <div class="b-h"><span class="b-n">Equinox</span><span class="b-a tn">$240.00</span></div>
+          <div class="b-meta tn">Due October 5 · Amex Platinum 1005 · tied to the cancellation in progress</div>
+        </div>
+
+        <div class="bill">
+          <div class="b-h"><span class="b-n">Con Edison</span><span class="b-a tn">$148.20</span></div>
+          <div class="b-meta tn">Due November 4 · estimate · Amex Platinum 1005</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- variance flag (resolved, scenario D) -->
+    <div class="section tight">
+      <div class="sec-h"><h2>Watched for you</h2></div>
+      <div class="pad">
+        <div class="card">
+          <div style="display:flex;align-items:center;gap:10px">
+            <span class="chip chip-moss">Resolved</span>
+            <span class="small tn">September 2</span>
+          </div>
+          <div class="body" style="font-weight:600;font-size:16px">Electricity was $164 above your recent average</div>
+          <div class="quote" style="font-size:14px">“The bill is $164 above your recent average. Most of the increase is a one-time adjustment. I can request an explanation before payment or pay it now and dispute the adjustment separately. I recommend requesting the explanation first.”</div>
+          <p class="small">You approved the resolution path without any spend: contest the adjustment, do not pay yet. The provider removed the $96 adjustment.</p>
+          <div class="hairline"></div>
+          <div class="kv"><span class="k">Outcome</span><span class="v small" style="text-align:right">Resolved. The provider removed the $96 adjustment. Your revised bill is $182 and is due September 4.</span></div>
+          <a class="link" href="#" style="font-size:15px;text-decoration:none;color:var(--action);font-weight:500">Proof of payment</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- chained payment authorization (scenario D, C-05 identical anatomy) -->
+    <div class="section tight" style="margin-bottom:32px">
+      <div class="sec-h"><h2>Pay the revised bill</h2></div>
+      <div class="pad">
+        <div style="background:var(--white);border-radius:20px;box-shadow:var(--shadow-modal);padding:6px 20px 18px">
+          <div class="grabber"></div>
+          <h3 class="c05-title" style="font-size:20px">Authorize this bill payment</h3>
+          <p class="c05-outcome">Pay $182 to Con Edison on September 4, from the bill revised after the adjustment was removed.</p>
+          <div class="c05-block first">
+            <div class="blk-label">Maximum total</div>
+            <div class="c05-max-amount tn">$182</div>
+            <div class="c05-max-sub">One payment. Nothing recurring is created.</div>
+          </div>
+          <div class="c05-block">
+            <div class="blk-label">Payment</div>
+            <div class="pay-row">
+              <span class="cardart">AMEX</span>
+              <div style="font-size:15px;font-weight:500">Amex Platinum ending 1005</div>
+            </div>
+          </div>
+          <div class="c05-block">
+            <div class="blk-label">Allowed without asking</div>
+            <div class="blk-list">
+              <div class="blk-li"><span class="mk"></span><span>Paying exactly the revised amount</span></div>
+            </div>
+          </div>
+          <div class="c05-block sep-strong">
+            <div class="blk-label" style="color:var(--grove)">Will ask before</div>
+            <div class="blk-list">
+              <div class="blk-li"><span class="mk"></span><span>Any amount above $182</span></div>
+            </div>
+          </div>
+          <div class="c05-block">
+            <div class="blk-label">Duration</div>
+            <div class="blk-val">One-time authorization. Expires September 4.</div>
+          </div>
+          <div class="c05-block">
+            <div class="protection">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--grove)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m8.6 12.2 2.3 2.3 4.5-4.7"/></svg>
+              <span class="p-txt">Protected purchase — covered up to the authorized total</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+            </div>
+            <div class="marker">[pending partner/legal]</div>
+          </div>
+          <div class="c05-actions">
+            <button class="btn btn-secondary">Edit</button>
+            <button class="btn btn-primary" aria-label="Delegate: pay one hundred eighty-two dollars to Con Edison on September 4">Delegate</button>
+          </div>
+          <div class="auth-note">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><circle cx="12" cy="10.5" r="2.2"/><path d="M8.4 15.6a4 4 0 0 1 7.2 0"/></svg>
+            Confirmed with Face ID
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="inputbar">
+    <span class="field"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Why is my electricity bill so high this month?</span>
+    <span class="micbtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v2.5"/></svg></span>
+  </div>
+  <div class="home-indicator"><i></i></div>
+
+</div></div>
+<p class="frame-caption"><b>S-17d</b> · Bills workspace · due list, variance proof, chained payment C-05 · Varenne v2 quiet host</p>
+</body>
+</html>

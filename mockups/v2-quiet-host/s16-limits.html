@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-16 · Limits &amp; approvals · Varenne v2</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .lvl{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:14px;background:var(--surface)}
+  .lvl.current{background:var(--bg);border:1.5px solid var(--grove)}
+  .lvl-n{width:26px;height:26px;border-radius:50%;border:1.5px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:var(--text-secondary);flex:0 0 auto;margin-top:1px}
+  .lvl.current .lvl-n{background:var(--grove);border-color:var(--grove);color:var(--porcelain)}
+  .lvl-t{font-size:15px;font-weight:600}
+  .lvl-d{font-size:13px;line-height:1.45;color:var(--text-secondary);margin-top:2px}
+  .pair{display:grid;gap:8px}
+  .cap-edit{display:flex;align-items:center;justify-content:space-between;gap:10px}
+</style>
+</head>
+<body>
+<div class="device"><div class="screen">
+
+  <div class="statusbar">
+    <span class="sb-time tn">9:41</span>
+    <span class="sb-icons">
+      <span class="sb-sig"><i></i><i></i><i></i><i></i></span>
+      <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 6.8a6.4 6.4 0 0 1 9 0"/><path d="M6.5 9.4a2.8 2.8 0 0 1 4 0"/></svg>
+      <span class="sb-batt"><i></i></span>
+    </span>
+  </div>
+
+  <div class="appbar">
+    <span class="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span>
+    <h1>Limits &amp; approvals</h1>
+  </div>
+
+  <div class="content">
+    <div class="pad" style="padding-top:12px">
+
+      <div class="list">
+        <div class="cell"><span class="grow body">Groceries</span><span class="chip chip-grove">Standing routine</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="margin-left:6px"><path d="m9 5 7 7-7 7"/></svg></div>
+        <div class="cell"><span class="grow body">Travel</span><span class="chip chip-quiet">One-time</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="margin-left:6px"><path d="m9 5 7 7-7 7"/></svg></div>
+        <div class="cell"><span class="grow body">Subscriptions</span><span class="chip chip-quiet">One-time</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="margin-left:6px"><path d="m9 5 7 7-7 7"/></svg></div>
+        <div class="cell"><span class="grow body">Bills</span><span class="chip chip-quiet">One-time</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="margin-left:6px"><path d="m9 5 7 7-7 7"/></svg></div>
+      </div>
+    </div>
+
+    <!-- Groceries · C-14 permission stepper (BB §9.6 levels) -->
+    <div class="section tight">
+      <div class="sec-h"><h2 style="font-size:17px">Groceries</h2><span class="small">Level 4 of 5</span></div>
+      <div class="pad" style="display:grid;gap:8px">
+        <div class="lvl">
+          <span class="lvl-n tn">1</span>
+          <div><div class="lvl-t">Prepare</div><div class="lvl-d">The concierge researches and prepares. You complete checkout.</div></div>
+        </div>
+        <div class="lvl">
+          <span class="lvl-n tn">2</span>
+          <div><div class="lvl-t">One-time authorization</div><div class="lvl-d">One clearly defined action, up to a fixed amount.</div></div>
+        </div>
+        <div class="lvl">
+          <span class="lvl-n tn">3</span>
+          <div><div class="lvl-t">Domain authorization</div><div class="lvl-d">A familiar category within set limits, such as weekly groceries under $150.</div></div>
+        </div>
+        <div class="lvl current">
+          <span class="lvl-n tn">4</span>
+          <div><div class="lvl-t">Standing routine</div><div class="lvl-d">Repeats a known task, subject to exception rules.</div><span class="chip chip-grove" style="margin-top:8px">Current level</span></div>
+        </div>
+        <div class="lvl">
+          <span class="lvl-n tn">5</span>
+          <div><div class="lvl-t">Proactive handling</div><div class="lvl-d">Identifies and resolves agreed problems, such as cancelling a price increase.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- C-13 cap -->
+    <div class="section tight">
+      <div class="sec-h"><h2 style="font-size:17px">Weekly cap</h2><button class="btn btn-secondary btn-sm">Edit cap</button></div>
+      <div class="pad">
+        <div class="card">
+          <div class="cap-edit">
+            <div>
+              <div class="blk-label">Weekly routine</div>
+              <div style="font-size:22px;font-weight:700" class="tn">Under $120</div>
+            </div>
+            <div style="text-align:right">
+              <div class="small">Wednesdays</div>
+              <div class="small">Delivery 5:00–6:00 PM</div>
+            </div>
+          </div>
+          <div class="hairline"></div>
+          <p class="small">Editing the cap is an expansion of authority: it opens the authorization sheet.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- can / will ask pairs (BB §6.5 vocabulary) -->
+    <div class="section tight">
+      <div class="sec-h"><h2 style="font-size:17px">At this level</h2></div>
+      <div class="pad">
+        <div class="card">
+          <div class="blk-label">Can handle without asking</div>
+          <div class="blk-list">
+            <div class="blk-li"><span class="mk" style="color:var(--moss)">✓</span><span>The weekly grocery order under $120</span></div>
+            <div class="blk-li"><span class="mk" style="color:var(--moss)">✓</span><span>Equivalent produce and brand substitutions</span></div>
+          </div>
+          <div class="hairline"></div>
+          <div class="blk-label" style="color:var(--grove)">Will ask before</div>
+          <div class="blk-list">
+            <div class="blk-li"><span class="mk"></span><span>Changing primary proteins</span></div>
+            <div class="blk-li"><span class="mk"></span><span>Any week above $120</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- C-05 · standing variant: the routine authorization (scenario F) -->
+    <div class="section tight" style="margin-bottom:32px">
+      <div class="sec-h"><h2 style="font-size:17px">Changing a level</h2></div>
+      <div class="pad">
+        <div style="background:var(--white);border-radius:20px;box-shadow:var(--shadow-modal);padding:6px 20px 18px">
+          <div class="grabber"></div>
+          <h3 class="c05-title" style="font-size:20px">Authorize the weekly routine</h3>
+          <p class="c05-outcome">Groceries every Wednesday, around $120, delivered 5:00–6:00 PM.</p>
+          <div class="c05-block first">
+            <div class="blk-label">Maximum total</div>
+            <div class="c05-max-amount tn">$120 <span style="font-size:15px;font-weight:500;color:var(--text-secondary)">per week</span></div>
+          </div>
+          <div class="c05-block">
+            <div class="blk-label">Payment</div>
+            <div class="pay-row">
+              <span class="cardart">AMEX</span>
+              <div style="font-size:15px;font-weight:500">Amex Platinum ending 1005</div>
+            </div>
+          </div>
+          <div class="c05-block">
+            <div class="blk-label">Allowed without asking</div>
+            <div class="blk-list">
+              <div class="blk-li"><span class="mk"></span><span>Equivalent produce and brand substitutions</span></div>
+            </div>
+          </div>
+          <div class="c05-block sep-strong">
+            <div class="blk-label" style="color:var(--grove)">Will ask before</div>
+            <div class="blk-list">
+              <div class="blk-li"><span class="mk"></span><span>Changing primary proteins</span></div>
+              <div class="blk-li"><span class="mk"></span><span>Any week above $120</span></div>
+            </div>
+          </div>
+          <div class="c05-block">
+            <div class="blk-label">Duration</div>
+            <div class="blk-val">Standing routine. You can pause or stop it at any time.</div>
+          </div>
+          <div class="c05-block">
+            <div class="protection">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--grove)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m8.6 12.2 2.3 2.3 4.5-4.7"/></svg>
+              <span class="p-txt">Protected purchase — covered up to the authorized total</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+            </div>
+            <div class="marker">[pending partner/legal]</div>
+          </div>
+          <div class="c05-actions">
+            <button class="btn btn-secondary">Not now</button>
+            <button class="btn btn-primary" aria-label="Authorize routine: weekly groceries up to one hundred twenty dollars, Wednesdays, ask before protein changes">Authorize routine</button>
+          </div>
+          <div class="auth-note">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><circle cx="12" cy="10.5" r="2.2"/><path d="M8.4 15.6a4 4 0 0 1 7.2 0"/></svg>
+            Confirmed with Face ID
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="inputbar">
+    <span class="field"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Plan groceries for four dinners this week</span>
+    <span class="micbtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v2.5"/></svg></span>
+  </div>
+  <div class="home-indicator"><i></i></div>
+
+</div></div>
+<p class="frame-caption"><b>S-16</b> · Limits &amp; approvals (C-13/C-14) · level changes chain to C-05 · Varenne v2 quiet host</p>
+</body>
+</html>

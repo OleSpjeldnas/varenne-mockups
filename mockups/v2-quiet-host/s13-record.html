@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-13 · Record detail · Varenne v2</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .mini{border:1px solid var(--border);border-radius:14px;background:var(--white);padding:16px;display:grid;gap:0}
+  .mini .m-block{border-top:1px solid var(--border);padding:10px 0}
+  .mini .m-block:first-child{border-top:none;padding-top:0}
+  .mini .m-l{font-size:11px;font-weight:600;color:var(--text-secondary);margin-bottom:2px}
+  .mini .m-v{font-size:14px;line-height:1.4}
+  .mini .m-amt{font-size:26px;font-weight:700}
+  .recourse{display:grid;gap:8px}
+</style>
+</head>
+<body>
+<div class="device"><div class="screen">
+
+  <div class="statusbar">
+    <span class="sb-time tn">9:41</span>
+    <span class="sb-icons">
+      <span class="sb-sig"><i></i><i></i><i></i><i></i></span>
+      <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 6.8a6.4 6.4 0 0 1 9 0"/><path d="M6.5 9.4a2.8 2.8 0 0 1 4 0"/></svg>
+      <span class="sb-batt"><i></i></span>
+    </span>
+  </div>
+
+  <div class="appbar">
+    <span class="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span>
+    <h1>Record</h1>
+    <span class="chip chip-moss">Confirmed</span>
+  </div>
+
+  <div class="content">
+
+    <!-- 1 · original request, verbatim -->
+    <div class="section">
+      <div class="blk-label" style="padding:0 4px 8px">You asked</div>
+      <div class="quote">“Buy groceries for four healthy dinners this week. Keep it around $120.”</div>
+      <p class="small" style="margin-top:10px;padding:0 4px">Saturday, September 12 · 9:38 PM · text</p>
+    </div>
+
+    <!-- 2 · interpretation -->
+    <div class="section tight">
+      <div class="blk-label" style="padding:0 4px 8px">Interpreted as</div>
+      <p class="body" style="padding:0 4px">Four healthy dinners this week, around $120.</p>
+    </div>
+
+    <!-- 3 · mandate as authorized (read-only miniature of C-05) -->
+    <div class="section tight">
+      <div class="blk-label" style="padding:0 4px 8px">Authorized</div>
+      <div class="mini">
+        <div class="m-block">
+          <div class="m-l">Authorize this grocery order</div>
+          <div class="m-v">Maximum total <span class="m-amt tn">$120</span></div>
+        </div>
+        <div class="m-block"><div class="m-l">Payment</div><div class="m-v">Amex Platinum ending 1005</div></div>
+        <div class="m-block"><div class="m-l">Allowed without asking</div><div class="m-v">Equivalent produce and brand substitutions</div></div>
+        <div class="m-block"><div class="m-l">Will ask before</div><div class="m-v">Changing primary proteins · exceeding the limit</div></div>
+        <div class="m-block"><div class="m-l">Duration</div><div class="m-v">One-time authorization. Expired Saturday, 11:59 PM.</div></div>
+        <div class="m-block"><div class="m-l">Protection</div><div class="m-v">Protected purchase — covered up to the authorized total <span class="marker">[pending partner/legal]</span></div></div>
+      </div>
+      <p class="small tn" style="margin-top:10px;padding:0 4px">Approved Sep 12, 9:41 PM, Face ID</p>
+    </div>
+
+    <!-- 4 · timeline -->
+    <div class="section tight">
+      <div class="blk-label" style="padding:0 4px 12px">Timeline</div>
+      <div class="tl" style="padding:0 4px">
+        <div class="tl-item"><span class="tl-dot"></span><div><div class="tl-time tn">Sep 12 · 9:39 PM</div><div class="tl-txt">You chose balanced meals.</div></div></div>
+        <div class="tl-item"><span class="tl-dot"></span><div><div class="tl-time tn">Sep 12 · 9:40 PM</div><div class="tl-txt">Whole Foods connected for this order.</div></div></div>
+        <div class="tl-item"><span class="tl-dot done"></span><div><div class="tl-time tn">Sep 12 · 9:41 PM</div><div class="tl-txt">Authorized up to $120. Handling began.</div></div></div>
+        <div class="tl-item"><span class="tl-dot warn"></span><div><div class="tl-time tn">Sep 12 · 9:52 PM</div><div class="tl-txt">Salmon was unavailable. You chose cod, same price.</div></div></div>
+        <div class="tl-item"><span class="tl-dot done"></span><div><div class="tl-time tn">Sep 12 · 10:04 PM</div><div class="tl-txt">Order placed with Whole Foods, $114.82.</div></div></div>
+        <div class="tl-item"><span class="tl-dot done"></span><div><div class="tl-time tn">Sep 16 · 5:41 PM</div><div class="tl-txt">Delivered.</div></div></div>
+        <div class="tl-item"><span class="tl-dot done"></span><div><div class="tl-time tn">Sep 16 · 5:45 PM</div><div class="tl-txt">Delivery confirmed. Receipt verified against the mandate.</div></div></div>
+      </div>
+    </div>
+
+    <!-- 5 · outcome and proof -->
+    <div class="section tight">
+      <div class="blk-label" style="padding:0 4px 8px">Outcome</div>
+      <div class="list">
+        <div class="cell"><span class="grow body">Handled. Whole Foods, <span class="tn" style="font-weight:600">$114.82</span></span></div>
+        <div class="cell"><span class="grow small" style="color:var(--moss);font-weight:600">Within budget. No protein changes.</span></div>
+        <div class="cell">
+          <span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--action)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5h10a1.5 1.5 0 0 1 1.5 1.5v13.8l-3-1.6-3 1.6-3-1.6-3 1.6V5A1.5 1.5 0 0 1 7 3.5Z"/><path d="M9.5 8h5M9.5 11.5h5"/></svg></span>
+          <span class="grow body" style="color:var(--action);font-weight:500">Whole Foods receipt · Sep 16</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- routine link -->
+    <div class="section tight">
+      <div class="cell">
+        <span class="glyph"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5"/><path d="M20 4v4.5h-4.5"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.5"/><path d="M4 20v-4.5h4.5"/></svg></span>
+        <span class="grow"><span class="body" style="font-weight:500">Weekly routine created from this request</span><span class="small" style="display:block">Every Wednesday under $120 · repeat, pause, edit limits</span></span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+      </div>
+    </div>
+
+    <!-- 6 · recourse -->
+    <div class="section tight" style="margin-bottom:32px">
+      <div class="blk-label" style="padding:0 4px 8px">Recourse</div>
+      <div class="recourse">
+        <div class="cell"><span class="grow body">Report a problem</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></div>
+        <div class="cell"><span class="grow body">Return or dispute</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></div>
+        <div class="cell"><span class="grow body">Talk to a person</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="inputbar">
+    <span class="field"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Plan groceries for four dinners this week</span>
+    <span class="micbtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v2.5"/></svg></span>
+  </div>
+  <div class="tabbar">
+    <span class="tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 12 4.5 20 11v8a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19v-8Z"/></svg>Home</span>
+    <span class="tab active"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="18.5" cy="12" r="1.8"/><circle cx="15" cy="18" r="1.8"/></svg>Activity</span>
+    <span class="tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="6" width="17" height="13" rx="2.5"/><path d="M3.5 10h17"/></svg>Wallet</span>
+  </div>
+  <div class="home-indicator"><i></i></div>
+
+</div></div>
+<p class="frame-caption"><b>S-13</b> · Record detail · request, mandate, timeline, proof, recourse · Varenne v2 quiet host</p>
+</body>
+</html>

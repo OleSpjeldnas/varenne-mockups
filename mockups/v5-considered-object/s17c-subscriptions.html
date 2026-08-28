@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-17c · Subscriptions — Varenne v5</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .sub-row{display:flex;align-items:center;gap:12px;padding:12px 0;min-height:60px}
+  .sub-row + .sub-row{border-top:1px solid var(--border)}
+  .act{display:flex;gap:8px;margin-top:12px}
+  .act button{min-height:44px;flex:1;padding:9px 10px;border-radius:var(--radius-control);border:1px solid var(--border);background:var(--white);font-size:12.5px;font-weight:600;color:var(--text-primary)}
+  .rise{display:flex;align-items:center;gap:6px;color:var(--amber);font-weight:600;font-size:12px}
+</style>
+</head>
+<body>
+<main class="page">
+  <div class="frame-row">
+
+    <!-- 1 · workspace -->
+    <figure class="frame">
+      <div class="device" role="img" aria-label="Subscriptions workspace. Music streaming 11.99 renews October 30. Cloud storage 2.99 renews November 3. News digest 6.99 rises to 8.99, renews November 7. Cancelled: Paramount+, language app. Per-row actions: cancel, pause, switch, negotiate.">
+        <div class="island"></div>
+        <div class="statusbar">
+          <span class="num">4:41 PM</span>
+          <span class="sb-icons" aria-hidden="true">
+            <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1.5 10.5v-2M5.5 10.5v-4M9.5 10.5v-6M13.5 10.5v-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M2 4.6a9.4 9.4 0 0 1 12 0M4.4 7a5.8 5.8 0 0 1 7.2 0M6.8 9.4a2.2 2.2 0 0 1 2.4 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="8" cy="10.6" r="1" fill="currentColor"/></svg>
+            <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="0.75" width="20.5" height="10.5" rx="3" stroke="currentColor" stroke-width="1.2" opacity="0.45"/><rect x="2.5" y="2.5" width="13" height="7" rx="1.6" fill="currentColor"/><path d="M23 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" opacity="0.45"/></svg>
+          </span>
+        </div>
+
+        <div class="nav">
+          <button class="nav-btn" aria-label="Back to Home">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg>
+            <span>Home</span>
+          </button>
+          <span></span>
+          <button class="nav-compact-entry" aria-label="Ask the concierge">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12h15M12 4.5v15"/></svg>
+          </button>
+        </div>
+
+        <div class="content scroll" style="top:102px;bottom:0">
+          <div style="padding-top:6px" class="flex items gap10">
+            <h1 style="font-size:26px;font-weight:700;letter-spacing:-.015em;flex:1">Subscriptions</h1>
+            <span class="level-chip num">Level 2 · One-time</span>
+          </div>
+
+          <section style="margin-top:22px">
+            <p class="sec-t" style="padding:0 4px 8px;font-size:12px;font-weight:600;color:var(--graphite)">Recurring · $21.97 a month</p>
+            <div class="card tight" style="padding:2px 16px">
+              <div class="sub-row">
+                <span class="row-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v12"/><circle cx="7" cy="18" r="2.5"/><circle cx="17" cy="16" r="2.5"/></svg></span>
+                <div class="row-main"><div class="row-title">Music streaming</div><div class="row-sub num">Renews Oct 30</div></div>
+                <div class="row-end"><div class="lr-amt num">$11.99</div><div class="lr-date">monthly</div></div>
+              </div>
+              <div class="sub-row">
+                <span class="row-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5h11v4H5a2 2 0 1 1 0-4z"/><path d="M16 13.5h3.5v2.5H16"/><circle cx="8" cy="14.5" r="1.2"/></svg></span>
+                <div class="row-main"><div class="row-title">Cloud storage</div><div class="row-sub num">Renews Nov 3</div></div>
+                <div class="row-end"><div class="lr-amt num">$2.99</div><div class="lr-date">monthly</div></div>
+              </div>
+              <div class="sub-row">
+                <span class="row-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M3.5 9h17M7 13.5h7"/></svg></span>
+                <div class="row-main">
+                  <div class="row-title">News digest</div>
+                  <div class="rise num"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>Rises to $8.99 · renews Nov 7</div>
+                  <div class="row-sub">Last opened 41 days ago</div>
+                </div>
+                <div class="row-end"><div class="lr-amt num">$6.99</div><div class="lr-date">monthly</div></div>
+              </div>
+            </div>
+
+            <!-- per-row actions flow into the standard grammar -->
+            <div class="card tight" style="margin-top:12px">
+              <p class="row-title" style="font-size:13.5px;font-weight:600">News digest · what should I do?</p>
+              <div class="act">
+                <button aria-label="Cancel the news digest">Cancel</button>
+                <button aria-label="Pause the news digest">Pause</button>
+                <button aria-label="Switch to a lower tier">Switch</button>
+                <button aria-label="Negotiate the price increase">Negotiate</button>
+              </div>
+              <p class="muted" style="font-size:11.5px;margin-top:10px">Each action runs through the same ask → approve → proof grammar.</p>
+            </div>
+          </section>
+
+          <section style="margin-top:24px;margin-bottom:24px">
+            <div class="sec-h"><span class="sec-t">Cancelled</span></div>
+            <div class="card tight" style="padding:2px 16px">
+              <div class="ledger-row">
+                <span class="lr-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8.5a6.5 6.5 0 0 1 11-1.5l1.8 2"/><path d="M18.8 9V5.8M18.8 9H15.8"/><path d="M18 15.5a6.5 6.5 0 0 1-11 1.5l-1.8-2"/><path d="M5.2 15v3.2M5.2 15h3"/></svg></span>
+                <div class="lr-main"><div class="lr-title">Paramount+</div><div class="row-sub num">Access ended Sep 18 · no charge verified Sep 19</div></div>
+                <span class="chip chip-moss">Cancelled</span>
+              </div>
+              <div style="border-top:1px solid var(--border);padding:12px 2px 4px">
+                <p style="font-size:14px;font-weight:600;color:var(--moss)">Cancelled.</p>
+                <p class="row-sub num" style="margin-top:2px">Access continues through September 18. No further charges are scheduled.</p>
+              </div>
+              <div class="ledger-row">
+                <span class="lr-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8.5a6.5 6.5 0 0 1 11-1.5l1.8 2"/><path d="M18.8 9V5.8M18.8 9H15.8"/><path d="M18 15.5a6.5 6.5 0 0 1-11 1.5l-1.8-2"/><path d="M5.2 15v3.2M5.2 15h3"/></svg></span>
+                <div class="lr-main"><div class="lr-title">Language app</div><div class="row-sub num">Cancelled Sep 2</div></div>
+                <span class="chip chip-moss">Cancelled</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+      <figcaption class="plate"><b>S-17c · Subscriptions workspace</b> · Oct 28 · recurring cost, renewal dates, price flags, usage note · cancel · pause · switch · negotiate</figcaption>
+    </figure>
+
+    <!-- 2 · subscription sheet (C-05 inside the flow) -->
+    <figure class="frame">
+      <div class="device" role="img" aria-label="Cancel Paramount+. Access may continue through September 18. No replacement subscription will be created. Keep it, or cancel subscription.">
+        <div class="island"></div>
+        <div class="statusbar">
+          <span class="num">6:12 PM</span>
+          <span class="sb-icons" aria-hidden="true">
+            <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1.5 10.5v-2M5.5 10.5v-4M9.5 10.5v-6M13.5 10.5v-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M2 4.6a9.4 9.4 0 0 1 12 0M4.4 7a5.8 5.8 0 0 1 7.2 0M6.8 9.4a2.2 2.2 0 0 1 2.4 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="8" cy="10.6" r="1" fill="currentColor"/></svg>
+            <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="0.75" width="20.5" height="10.5" rx="3" stroke="currentColor" stroke-width="1.2" opacity="0.45"/><rect x="2.5" y="2.5" width="13" height="7" rx="1.6" fill="currentColor"/><path d="M23 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" opacity="0.45"/></svg>
+          </span>
+        </div>
+
+        <div class="content" style="padding-top:22px;opacity:.9">
+          <p class="muted" style="font-size:12.5px;font-weight:600">Thursday, September 10</p>
+          <h1 style="font-size:23px;font-weight:700;margin-top:2px">Reviewing subscriptions</h1>
+        </div>
+
+        <div class="scrim"></div>
+        <section class="sheet" aria-label="Cancel Paramount+">
+          <div class="sheet-grab"></div>
+          <div class="sheet-brand wordmark">Varenne</div>
+
+          <h1 class="sheet-title">Cancel Paramount+</h1>
+          <p class="sheet-sub num">Access may continue through September 18. No replacement subscription will be created.</p>
+
+          <div class="a-block" data-block="3">
+            <div class="a-label">Maximum total</div>
+            <div class="flex items gap12">
+              <span class="a-amount num" style="font-size:30px">$0</span>
+              <span class="muted" style="font-size:12.5px;line-height:1.35">No charge.<br>Cancellation only.</span>
+            </div>
+          </div>
+
+          <div class="a-block" data-block="4">
+            <div class="a-label">Payment</div>
+            <div class="a-value muted">None — this action cannot spend.</div>
+          </div>
+
+          <div class="a-block" data-block="5">
+            <div class="a-label">Allowed without asking</div>
+            <ul class="a-list">
+              <li><svg class="l-ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg><span>Cancel before Friday's renewal.</span></li>
+            </ul>
+          </div>
+
+          <div class="a-block a-sep" data-block="6">
+            <div class="a-label">Will ask before</div>
+            <ul class="a-list">
+              <li><svg class="l-ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3"/><circle cx="12" cy="12" r="4.5"/></svg><span>Creating any replacement subscription.</span></li>
+            </ul>
+          </div>
+
+          <div class="a-block" data-block="7">
+            <div class="a-label">Duration</div>
+            <div class="a-value num">One-time action. Takes effect before Sep 11.</div>
+          </div>
+
+          <div class="a-block" data-block="8">
+            <div class="flex items gap10">
+              <svg class="l-ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="color:var(--graphite);flex:none"><path d="M12 3.5l7 2.8v5.4c0 4.4-2.9 7.4-7 8.8-4.1-1.4-7-4.4-7-8.8V6.3l7-2.8z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg>
+              <span class="a-value" style="flex:1">Protected purchase — covered up to the authorized total <span class="tag-pending">pending partner/legal</span></span>
+              <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg>
+            </div>
+          </div>
+
+          <div class="sheet-actions" data-block="9">
+            <button class="btn btn-secondary" aria-label="Keep the subscription as is">Keep it</button>
+            <button class="btn btn-primary" aria-label="Cancel the subscription. No charge, access continues through September 18.">Cancel subscription</button>
+          </div>
+        </section>
+      </div>
+      <figcaption class="plate"><b>Subscription authorization (C-05 in s17c)</b> · scenario C — Thursday, Sep 10, 6:12 PM · BB §11.6 copy verbatim · same nine blocks, $0 maximum</figcaption>
+    </figure>
+
+  </div>
+  <p class="plate"><b>S-17c · Subscriptions workspace + in-flow sheet</b> · proactive origin per scenario C · verified "no renewal charge posted" Sep 19</p>
+</main>
+</body>
+</html>

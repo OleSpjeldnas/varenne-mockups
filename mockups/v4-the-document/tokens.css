@@ -1,0 +1,40 @@
+/* ============================================================
+   Varenne (interim wordmark) — collection v4 “The document”
+   Route A×B synthesis: serif editorial identity + quiet product
+   atmosphere. Tokens are the ONLY permitted color sources.
+   Palette per Brand and Positioning Book §7.5. No other hex
+   value may appear anywhere in this collection.
+   ============================================================ */
+
+:root {
+  /* --- Core palette (BB §7.5) ------------------------------------ */
+  --porcelain: #F7F5F0;   /* main background, editorial space      */
+  --parchment: #ECE7DE;   /* secondary surfaces, cards, dividers   */
+  --ink:       #171714;   /* primary text, wordmark, dark surfaces */
+  --graphite:  #4B4A45;   /* secondary text                        */
+  --stone:     #CFC8BC;   /* borders, inactive states              */
+  --grove:     #263A31;   /* primary action, brand anchor          */
+  --moss:      #3E5B49;   /* completion, positive confirmation     */
+  --oxblood:   #6A4038;   /* rare editorial accent                 */
+  --amber:     #9A681F;   /* attention, noncritical warning        */
+  --brick:     #863D35;   /* error, consequential exception        */
+  --white:     #FFFFFF;   /* high-clarity transactional surfaces   */
+
+  /* --- Semantic aliases (PRD §13) --------------------------------- */
+  --bg:                    var(--porcelain);
+  --surface:               var(--parchment);
+  --text-primary:          var(--ink);
+  --text-secondary:        var(--graphite);
+  --border:                var(--stone);
+  --action:                var(--grove);
+  --success:               var(--moss);
+  --warning:               var(--amber);
+  --danger:                var(--brick);
+  --transactional-surface: var(--white);
+
+  /* --- Alpha variants of palette hexes (same hue, transparency only;
+         permitted for scrims, shadows and the home indicator) ------ */
+  --scrim:       rgba(23, 23, 20, 0.34);   /* ink at 34%  */
+  --sheet-shadow: 0 -12px 44px rgba(23, 23, 20, 0.20);
+  --elev-shadow:  0 10px 36px rgba(23, 23, 20, 0.16);
+}

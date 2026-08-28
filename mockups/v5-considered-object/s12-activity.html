@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-12 · Activity — Varenne v5</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .search{display:flex;align-items:center;gap:8px;background:var(--white);border:1px solid var(--border);border-radius:var(--radius-control);min-height:44px;padding:0 14px;color:var(--graphite);font-size:14px}
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .f{flex:none;padding:8px 14px;border-radius:999px;font-size:12.5px;font-weight:600;border:1px solid var(--border);background:var(--white);color:var(--text-primary)}
+  .f.on{background:var(--ink);color:var(--white);border-color:var(--ink)}
+  .amount-pending{font-size:12.5px;color:var(--graphite);font-weight:500}
+</style>
+</head>
+<body>
+<main class="page">
+  <figure class="frame">
+    <div class="device" role="img" aria-label="Activity ledger. Filtered to all. Rows: weekly groceries being handled today; gym membership needs attention; groceries handled October 21, October 14, October 7, September 30, 23 and 16; Zurich trip booked September 12; Paramount+ cancelled September 10.">
+      <div class="island"></div>
+      <div class="statusbar">
+        <span class="num">4:41 PM</span>
+        <span class="sb-icons" aria-hidden="true">
+          <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1.5 10.5v-2M5.5 10.5v-4M9.5 10.5v-6M13.5 10.5v-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M2 4.6a9.4 9.4 0 0 1 12 0M4.4 7a5.8 5.8 0 0 1 7.2 0M6.8 9.4a2.2 2.2 0 0 1 2.4 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="8" cy="10.6" r="1" fill="currentColor"/></svg>
+          <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="0.75" width="20.5" height="10.5" rx="3" stroke="currentColor" stroke-width="1.2" opacity="0.45"/><rect x="2.5" y="2.5" width="13" height="7" rx="1.6" fill="currentColor"/><path d="M23 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" opacity="0.45"/></svg>
+        </span>
+      </div>
+
+      <div class="nav">
+        <span></span>
+        <span class="nav-title-c" style="font-size:22px;font-weight:700;position:static;transform:none">Activity</span>
+        <button class="nav-compact-entry" aria-label="Ask the concierge">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12h15M12 4.5v15"/></svg>
+        </button>
+      </div>
+
+      <div class="content scroll" style="top:102px;bottom:84px">
+        <div class="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>
+          <span>Search requests and merchants</span>
+        </div>
+
+        <div class="filters" aria-label="Filters">
+          <span class="f on">All</span>
+          <span class="f">Needs attention</span>
+          <span class="f">In progress</span>
+          <span class="f">Completed</span>
+          <span class="f">Groceries</span>
+          <span class="f">Travel</span>
+          <span class="f">Subscriptions</span>
+          <span class="f">Bills</span>
+        </div>
+
+        <!-- C-09 ledger rows · reverse chronological -->
+        <div style="margin-top:12px">
+          <div class="ledger-row">
+            <span class="lr-ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9.5h15L18 20H6L4.5 9.5z"/><path d="M8.5 9.5 12 4l3.5 5.5"/></svg></span>
+            <div class="lr-main">
+              <div class="lr-title">Weekly groceries — four dinners</div>
+              <span class="chip chip-graphite" style="margin-top:5px">Being handled</span>
+            </div>
+            <div class="lr-end"><div class="lr-amt num">$120</div><div class="lr-date">Today</div></div>
+          </div>
+
+          <div class="ledger-row">
+            <span class="lr-ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7.5" r="3.2"/><path d="M5.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/></svg></span>
+            <div class="lr-main">
+              <div class="lr-title">Cancel my gym membership</div>
+              <span class="chip chip-brick" style="margin-top:5px">Needs attention</span>
+            </div>
+            <div class="lr-end"><div class="amount-pending">No charge</div><div class="lr-date">Oct 24</div></div>
+          </div>
+
+          <div class="ledger-row">
+            <span class="lr-ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9.5h15L18 20H6L4.5 9.5z"/><path d="M8.5 9.5 12 4l3.5 5.5"/></svg></span>
+            <div class="lr-main">
+              <div class="lr-title">Weekly groceries — four dinners</div>
+              <span class="chip chip-moss" style="margin-top:5px">Delivered</span>
+            </div>
+            <div class="lr-end"><div class="lr-amt num">$118.06</div><div class="lr-date">Oct 21</div></div>
+          </div>
+
+          <div class="ledger-row">
+            <span class="lr-ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h12V21l-2-1.4-2 1.4-2-1.4L10 21l-2-1.4L6 21V3.5z"/><path d="M9.5 8.5h5M9.5 12.5h5"/></svg></span>
+            <div class="lr-main">
+              <div class="lr-title">Mobile bill · paid</div>
+              <span class="chip chip-moss" style="margin-top:5px">Paid</span>
+            </div>
+            <div class="lr-end"><div class="lr-amt num">$84.50</div><div class="lr-date">Oct 2</div></div>
+          </div>
+
+          <div class="ledger-row">
+            <span class="lr-ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5l18-7.5-7.5 18-2.4-8.1L3 11.5z"/></svg></span>
+            <div class="lr-main">
+              <div class="lr-title">Zurich · Swiss Business, nonstop</div>
+              <span class="chip chip-moss" style="margin-top:5px">Confirmed</span>
+            </div>
+            <div class="lr-end"><div class="lr-amt num">$4,418</div><div class="lr-date">Sep 12</div></div>
+          </div>
+
+          <div class="ledger-row">
+            <span class="lr-ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8.5a6.5 6.5 0 0 1 11-1.5l1.8 2"/><path d="M18.8 9V5.8M18.8 9H15.8"/><path d="M18 15.5a6.5 6.5 0 0 1-11 1.5l-1.8-2"/><path d="M5.2 15v3.2M5.2 15h3"/></svg></span>
+            <div class="lr-main">
+              <div class="lr-title">Cancel Paramount+</div>
+              <span class="chip chip-moss" style="margin-top:5px">Cancelled</span>
+            </div>
+            <div class="lr-end"><div class="amount-pending">No charge</div><div class="lr-date">Sep 10</div></div>
+          </div>
+
+          <div class="ledger-row">
+            <span class="lr-ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9.5h15L18 20H6L4.5 9.5z"/><path d="M8.5 9.5 12 4l3.5 5.5"/></svg></span>
+            <div class="lr-main">
+              <div class="lr-title">Four healthy dinners this week</div>
+              <span class="chip chip-moss" style="margin-top:5px">Delivered</span>
+            </div>
+            <div class="lr-end"><div class="lr-amt num">$114.82</div><div class="lr-date">Sep 16</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabbar">
+        <div class="tab">
+          <span class="t-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5.5v-6h-5v6H4v-9z"/></svg></span>
+          <span class="t-lb">Home</span>
+        </div>
+        <div class="tab active">
+          <span class="t-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.5h15M4.5 12h15M4.5 17.5h9"/></svg></span>
+          <span class="t-lb">Activity</span>
+        </div>
+        <div class="tab">
+          <span class="t-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18M15.5 14.5h2"/></svg></span>
+          <span class="t-lb">Wallet</span>
+        </div>
+      </div>
+    </div>
+    <figcaption class="plate"><b>S-12 · Activity ledger (C-09)</b> · Wednesday, Oct 28 · filters are the only categorization — all eight render at rest, wrapped · the remaining seeded rows (Sep 16, Oct 14, Oct 7, Sep 30, Sep 23, internet, water) scroll below — the six grocery completions run Sep 16 – Oct 21</figcaption>
+  </figure>
+</main>
+</body>
+</html>

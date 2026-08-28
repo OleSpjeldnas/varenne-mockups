@@ -1,0 +1,294 @@
+/* ============================================================
+   Varenne (interim wordmark) — v2 “quiet host” collection
+   Shared tokens + primitives. BB §7.5 palette ONLY (hex audit safe).
+   Derived colors are palette values with alpha for modal layers.
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif&display=swap');
+
+:root{
+  /* --- BB §7.5 core palette (the only hex values in this collection) --- */
+  --porcelain:#F7F5F0;
+  --parchment:#ECE7DE;
+  --ink:#171714;
+  --graphite:#4B4A45;
+  --stone:#CFC8BC;
+  --grove:#263A31;
+  --moss:#3E5B49;
+  --oxblood:#6A4038;
+  --amber:#9A681F;
+  --brick:#863D35;
+  --white:#FFFFFF;
+
+  /* --- semantic aliases (PRD §13) --- */
+  --bg:var(--porcelain);
+  --surface:var(--parchment);
+  --text-primary:var(--ink);
+  --text-secondary:var(--graphite);
+  --border:var(--stone);
+  --action:var(--grove);
+  --success:var(--moss);
+  --warning:var(--amber);
+  --danger:var(--brick);
+  --transactional-surface:var(--white);
+  --on-dark:var(--porcelain);
+  --on-dark-secondary:var(--stone);
+
+  /* --- derived, palette values only (modal layers only) --- */
+  --scrim:rgba(23,23,20,.34);
+  --shadow-modal:0 -10px 28px rgba(23,23,20,.16), 0 -1px 0 rgba(23,23,20,.06);
+
+  /* --- type --- */
+  --sans:'Instrument Sans',-apple-system,'SF Pro Text','Helvetica Neue',Arial,sans-serif;
+  --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
+  --native:-apple-system,'SF Pro Text','Helvetica Neue',Arial,sans-serif;
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--parchment)}
+body{
+  font-family:var(--sans);
+  color:var(--text-primary);
+  -webkit-font-smoothing:antialiased;
+  display:flex;flex-direction:column;align-items:center;
+  padding:40px 16px 56px;gap:14px;
+}
+
+/* ---------- device frame ---------- */
+.device{
+  width:411px;height:870px;border-radius:54px;
+  background:var(--ink);padding:9px;flex:0 0 auto;
+  border:1px solid var(--graphite);
+}
+.screen{
+  width:393px;height:852px;border-radius:44px;overflow:hidden;
+  background:var(--bg);position:relative;
+  display:flex;flex-direction:column;
+}
+.frame-caption{
+  font-size:12px;color:var(--graphite);letter-spacing:.01em;text-align:center;
+}
+.frame-caption b{color:var(--ink);font-weight:600}
+
+/* ---------- status bar ---------- */
+.statusbar{
+  height:54px;flex:0 0 auto;display:flex;align-items:flex-end;justify-content:space-between;
+  padding:0 30px 8px;color:var(--text-primary);
+}
+.statusbar .sb-time{font:600 15px/1 var(--native);letter-spacing:.01em}
+.sb-icons{display:flex;align-items:center;gap:6px}
+.sb-sig{display:flex;align-items:flex-end;gap:2px;height:11px}
+.sb-sig i{width:3px;border-radius:1px;background:currentColor;display:block}
+.sb-sig i:nth-child(1){height:4px}.sb-sig i:nth-child(2){height:6px}
+.sb-sig i:nth-child(3){height:8px}.sb-sig i:nth-child(4){height:11px}
+.sb-batt{width:25px;height:12px;border:1px solid currentColor;border-radius:3.5px;position:relative;opacity:.9}
+.sb-batt::after{content:'';position:absolute;right:-3.5px;top:3.5px;width:2px;height:5px;background:currentColor;border-radius:0 1px 1px 0}
+.sb-batt i{position:absolute;left:1px;top:1px;bottom:1px;width:17px;background:currentColor;border-radius:2px;display:block}
+.on-dark{color:var(--on-dark)}
+
+/* ---------- scrollable content ---------- */
+.content{flex:1;overflow-y:auto;scrollbar-width:none}
+.content::-webkit-scrollbar{display:none}
+.pad{padding:0 20px}
+
+/* ---------- section rhythm ---------- */
+.section{margin-top:40px}
+.section:first-child{margin-top:8px}
+.section.tight{margin-top:28px}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;padding:0 20px;margin-bottom:12px}
+.sec-h h2{font-size:20px;font-weight:600;letter-spacing:-.01em}
+.sec-h .link{font-size:15px;color:var(--action);text-decoration:none;font-weight:500}
+
+/* ---------- cards & cells ---------- */
+.card{
+  background:var(--surface);border-radius:16px;padding:20px;
+  display:flex;flex-direction:column;gap:10px;
+}
+.card.on-porcelain{background:var(--bg);border:1px solid var(--border)}
+.list{display:grid;gap:8px}
+.cell{
+  background:var(--surface);border-radius:14px;padding:14px 16px;
+  display:flex;align-items:center;gap:12px;
+}
+.cell .grow{flex:1;min-width:0}
+
+/* ---------- chips (C-15) — label + color, never color alone ---------- */
+.chip{
+  display:inline-flex;align-items:center;gap:5px;
+  font-size:12px;font-weight:600;letter-spacing:.01em;
+  border-radius:999px;padding:3px 10px;white-space:nowrap;
+}
+.chip-ink{background:var(--ink);color:var(--porcelain)}
+.chip-grove{background:var(--grove);color:var(--porcelain)}
+.chip-graphite{background:var(--graphite);color:var(--white)}
+.chip-moss{background:var(--moss);color:var(--white)}
+.chip-amber{background:var(--amber);color:var(--white)}
+.chip-brick{background:var(--brick);color:var(--white)}
+.chip-stone{background:var(--stone);color:var(--ink)}
+.chip-quiet{background:var(--parchment);color:var(--graphite)}
+.dot{width:6px;height:6px;border-radius:50%;background:currentColor;display:inline-block;opacity:.9}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  min-height:50px;border-radius:25px;border:none;
+  font:600 17px/1 var(--sans);text-decoration:none;cursor:default;
+  width:100%;padding:0 20px;
+}
+.btn-primary{background:var(--action);color:var(--porcelain)}
+.btn-secondary{
+  background:var(--transactional-surface);color:var(--text-primary);
+  border:1px solid var(--border);
+}
+.btn-quiet{
+  background:transparent;color:var(--action);min-height:44px;border-radius:12px;
+  font-weight:500;
+}
+.btn-danger-quiet{background:transparent;color:var(--danger);min-height:44px;border-radius:12px;font-weight:500}
+.btn-sm{min-height:44px;font-size:15px;padding:0 16px;width:auto}
+
+/* ---------- app bar ---------- */
+.appbar{
+  height:44px;flex:0 0 auto;display:flex;align-items:center;gap:8px;padding:0 12px;
+}
+.appbar .back{width:32px;height:32px;display:flex;align-items:center;justify-content:center;color:var(--action)}
+.appbar h1{font-size:17px;font-weight:600;flex:1;min-width:0}
+.appbar .act{display:flex;align-items:center;gap:6px;color:var(--action);font-size:15px;font-weight:500}
+.largetitle{padding:0 20px 6px}
+.largetitle h1{font-size:32px;font-weight:700;letter-spacing:-.02em}
+.wordmark{font-size:17px;font-weight:600;letter-spacing:.02em}
+
+/* ---------- tab bar ---------- */
+.tabbar{
+  flex:0 0 auto;background:var(--bg);border-top:1px solid var(--border);
+  display:flex;padding:6px 8px 0;height:76px;
+}
+.tab{
+  flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  color:var(--text-secondary);font-size:11px;font-weight:500;min-height:48px;
+}
+.tab.active{color:var(--action);font-weight:600}
+.home-indicator{
+  flex:0 0 auto;height:22px;display:flex;align-items:center;justify-content:center;
+}
+.home-indicator i{width:134px;height:5px;border-radius:3px;background:var(--ink);display:block}
+.home-indicator.on-dark i{background:var(--porcelain)}
+
+/* ---------- concierge input bar (C-01) ---------- */
+.inputbar{
+  flex:0 0 auto;display:flex;gap:10px;align-items:center;
+  padding:10px 16px 6px;background:var(--bg);
+}
+.inputbar .field{
+  flex:1;display:flex;align-items:center;gap:10px;height:48px;
+  background:var(--surface);border-radius:24px;padding:0 16px;
+  color:var(--text-secondary);font-size:15px;
+}
+.micbtn{
+  width:48px;height:48px;border-radius:24px;background:var(--action);
+  display:flex;align-items:center;justify-content:center;color:var(--porcelain);flex:0 0 auto;
+}
+
+/* ---------- modal sheet ---------- */
+.scrim{position:absolute;inset:0;background:var(--scrim);z-index:5}
+.sheet{
+  position:absolute;left:0;right:0;bottom:0;z-index:6;
+  background:var(--transactional-surface);
+  border-radius:20px 20px 0 0;box-shadow:var(--shadow-modal);
+  padding:6px 20px 18px;display:flex;flex-direction:column;
+}
+.grabber{width:36px;height:5px;border-radius:3px;background:var(--stone);margin:6px auto 12px;flex:0 0 auto}
+
+/* ---------- C-05 authorization sheet blocks ---------- */
+.c05-title{font-size:22px;font-weight:600;letter-spacing:-.01em;color:var(--text-primary)}
+.c05-outcome{font-size:15px;line-height:1.5;color:var(--text-secondary);margin-top:6px}
+.c05-block{border-top:1px solid var(--border);padding:13px 0 12px}
+.c05-block.first{border-top:none;padding-top:10px}
+.blk-label{font-size:13px;font-weight:600;color:var(--text-secondary);margin-bottom:5px}
+.blk-val{font-size:15px;line-height:1.5;color:var(--text-primary)}
+.blk-list{display:grid;gap:7px}
+.blk-li{display:flex;gap:9px;font-size:15px;line-height:1.45;color:var(--text-primary)}
+.blk-li .mk{color:var(--stone);flex:0 0 auto}
+.blk-li .mk:empty{display:block;width:12px;height:1.5px;background:var(--border);margin-top:9px}
+.c05-max-amount{font-size:40px;font-weight:700;letter-spacing:-.01em;color:var(--text-primary);line-height:1.05}
+.c05-max-sub{font-size:12px;color:var(--text-secondary);margin-top:3px}
+.sep-strong{border-top:1px solid var(--border);margin-top:6px}
+.pay-row{display:flex;align-items:center;gap:12px}
+.cardart{
+  width:40px;height:28px;border-radius:6px;background:var(--graphite);
+  color:var(--porcelain);display:flex;align-items:center;justify-content:center;
+  font:600 8px/1 var(--sans);letter-spacing:.04em;flex:0 0 auto;
+}
+.protection{display:flex;align-items:center;gap:10px}
+.protection .p-txt{flex:1;font-size:15px;line-height:1.45;color:var(--text-primary)}
+.marker{font-size:11px;color:var(--text-secondary);margin-top:2px}
+.c05-actions{display:grid;grid-template-columns:1fr 1.55fr;gap:10px;margin-top:16px}
+.auth-note{
+  display:flex;align-items:center;justify-content:center;gap:7px;
+  font-size:12px;color:var(--text-secondary);margin-top:12px;
+}
+
+/* ---------- misc ---------- */
+.tn{font-variant-numeric:tabular-nums}
+.quote{
+  border-left:2px solid var(--border);padding-left:14px;
+  font-size:17px;line-height:1.5;color:var(--text-primary);
+}
+.tonal{border-radius:16px;background:var(--grove);min-height:120px}
+.tonal.t-warm{background:var(--parchment)}
+.tonal.t-moss{background:var(--moss)}
+.tonal-cap{font-size:11px;line-height:1.5;color:var(--text-secondary);margin-top:8px}
+.state-label{font-size:11px;font-weight:600;color:var(--graphite);letter-spacing:.02em;margin:26px 20px 10px}
+.hairline{height:1px;background:var(--border)}
+.icon{flex:0 0 auto;display:inline-flex}
+svg{display:block}
+.glyph{width:36px;height:36px;border-radius:10px;background:var(--bg);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--text-primary)}
+.glyph.solid{background:var(--grove);border:none;color:var(--porcelain)}
+.muted{color:var(--text-secondary)}
+.small{font-size:13px;line-height:1.5;color:var(--text-secondary)}
+.body{font-size:15px;line-height:1.55;color:var(--text-primary)}
+.rowline{display:flex;align-items:center;gap:12px;min-height:44px}
+.kv{display:flex;justify-content:space-between;gap:16px;font-size:15px}
+.kv .k{color:var(--text-secondary)}
+.kv .v{color:var(--text-primary);text-align:right}
+
+/* timeline (C-10) */
+.tl{display:grid;gap:0;position:relative}
+.tl-item{display:flex;gap:12px;position:relative;padding:0 0 18px 0}
+.tl-item::before{content:'';position:absolute;left:5.5px;top:16px;bottom:0;width:1.5px;background:var(--border)}
+.tl-item:last-child::before{display:none}
+.tl-dot{width:12px;height:12px;border-radius:50%;border:1.5px solid var(--graphite);background:var(--bg);flex:0 0 auto;margin-top:3px;z-index:1}
+.tl-dot.done{background:var(--moss);border-color:var(--moss)}
+.tl-dot.warn{background:var(--amber);border-color:var(--amber)}
+.tl-time{font-size:12px;color:var(--text-secondary);margin-bottom:2px}
+.tl-txt{font-size:15px;line-height:1.45;color:var(--text-primary)}
+
+/* lock screen + live activity */
+.lock{background:var(--grove);color:var(--on-dark)}
+.lock .content{color:var(--on-dark)}
+.lock-time{font:600 80px/1 var(--native);letter-spacing:-.01em;text-align:center;color:var(--porcelain)}
+.lock-date{font:500 17px/1.2 var(--native);text-align:center;color:var(--porcelain);margin-top:2px}
+.la-card{
+  background:var(--porcelain);border-radius:20px;padding:16px;color:var(--text-primary);
+  display:flex;flex-direction:column;gap:8px;
+}
+.island{
+  width:124px;height:36px;border-radius:20px;background:var(--ink);
+  margin:0 auto;display:flex;align-items:center;justify-content:center;gap:10px;color:var(--porcelain);
+}
+/* notification banner */
+.banner{
+  background:var(--porcelain);border-radius:20px;padding:12px 14px;color:var(--text-primary);
+  display:flex;gap:11px;align-items:flex-start;
+}
+.banner .b-icon{
+  width:38px;height:38px;border-radius:10px;background:var(--grove);color:var(--porcelain);
+  display:flex;align-items:center;justify-content:center;font:600 17px/1 var(--sans);flex:0 0 auto;
+}
+.banner .b-title{font-size:14px;font-weight:600}
+.banner .b-body{font-size:14px;line-height:1.4;color:var(--text-primary);margin-top:1px}
+.banner .b-meta{font-size:11px;color:var(--text-secondary);margin-bottom:2px}
+.appicon{
+  width:56px;height:56px;border-radius:14px;background:var(--grove);color:var(--porcelain);
+  display:flex;align-items:center;justify-content:center;font:600 30px/1 var(--sans);
+}

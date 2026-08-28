@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-19d · Live Activity, collapsed — Varenne</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .wallpaper { position:absolute; inset:0; background:var(--grove); }
+  .clock { position:absolute; top:96px; left:0; right:0; text-align:center; color:var(--white); }
+  .clock .t { font-size:76px; font-weight:700; letter-spacing:-0.03em; line-height:1; font-variant-numeric:tabular-nums; }
+  .la-done {
+    position:absolute; left:14px; right:14px; top:248px;
+    background: color-mix(in srgb, var(--porcelain) 94%, var(--white));
+    border: 1px solid color-mix(in srgb, var(--white) 26%, transparent);
+    border-radius: var(--r-lg); padding: 14px 18px;
+    display:flex; align-items:center; gap:12px;
+  }
+  .done-word { font-size:19px; font-weight:680; letter-spacing:-0.02em; color:var(--success); }
+</style>
+</head>
+<body>
+<main class="page">
+  <section class="device" aria-label="Live Activity collapsed to Handled">
+    <div class="screen">
+      <div class="wallpaper"></div>
+
+      <div class="statusbar on-dark"><span class="sb-time">5:41</span><span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.7" y="5" width="3" height="7" rx="1"/><rect x="9.4" y="2.5" width="3" height="9.5" rx="1"/><rect x="14.1" y="0" width="3" height="12" rx="1"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0113 0"/><path d="M4 7a6 6 0 018 0"/><path d="M6.6 9.6a2.6 2.6 0 012.8 0"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="currentColor" opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="2" fill="currentColor"/><rect x="22.7" y="3.5" width="2" height="5" rx="1" fill="currentColor" opacity="0.4"/></svg>
+      </span></div>
+      <div class="island"></div>
+
+      <div class="clock"><p class="t">5:41</p><p style="font-size:14.5px; font-weight:560; margin-top:6px;">Wednesday, September 9</p></div>
+
+      <!-- Completion collapses the surface to the outcome word for 15 minutes, then clears -->
+      <div class="la-done">
+        <span class="glyph" style="background:var(--white);"><svg class="use ic"><use href="#i-bag"/></svg></span>
+        <span class="done-word">Handled.</span>
+        <span class="micro tnum" style="margin-left:auto;">$114.82 · Whole Foods</span>
+      </div>
+
+      <p class="photo-caption on-dark" style="position:absolute; left:20px; right:20px; bottom:64px; text-align:center;">Collapses to one word, clears in 15 minutes. No confetti, no sound by default.</p>
+      <div class="home-indicator" style="background:var(--white);"></div>
+
+      <svg class="sprite" viewBox="0 0 24 24"><symbol id="i-bag" viewBox="0 0 24 24"><path d="M5.5 8h13l-1.1 12.5H6.6z"/><path d="M9 8a3 3 0 016 0"/></symbol></svg>
+    </div>
+  </section>
+  <p class="page-caption">S-19d · Live Activity, collapsed · "Handled." for 15 minutes, then cleared · Moss word, quiet transition</p>
+</main>
+</body>
+</html>

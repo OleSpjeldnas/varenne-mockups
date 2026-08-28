@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-09 · Handling · Varenne v2</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .status-card{gap:12px}
+  .sc-top{display:flex;align-items:center;gap:10px}
+  .sc-interpretation{font-size:19px;font-weight:600;letter-spacing:-.01em;line-height:1.3}
+  .sc-kv{display:grid;gap:8px;border-top:1px solid var(--border);padding-top:12px}
+</style>
+</head>
+<body>
+<div class="device"><div class="screen">
+
+  <div class="statusbar">
+    <span class="sb-time tn">9:41</span>
+    <span class="sb-icons">
+      <span class="sb-sig"><i></i><i></i><i></i><i></i></span>
+      <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 6.8a6.4 6.4 0 0 1 9 0"/><path d="M6.5 9.4a2.8 2.8 0 0 1 4 0"/></svg>
+      <span class="sb-batt"><i></i></span>
+    </span>
+  </div>
+
+  <div class="appbar">
+    <span class="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span>
+    <h1>Groceries</h1>
+  </div>
+
+  <div class="content">
+    <!-- ============ C-06 status card · handling ============ -->
+    <div class="section">
+      <div class="card status-card">
+        <div class="sc-top">
+          <span class="glyph solid"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></span>
+          <span class="chip chip-graphite"><span class="dot"></span>Being handled</span>
+        </div>
+        <div class="sc-interpretation">Four healthy dinners this week</div>
+        <div class="sc-kv">
+          <div class="kv"><span class="k">Maximum total</span><span class="v tn" style="font-weight:600">$120</span></div>
+          <div class="kv"><span class="k">Next</span><span class="v">Confirming the order with Whole Foods. I’ll update you by 10:30 PM</span></div>
+        </div>
+      </div>
+
+      <!-- T6: the member is never required to watch progress -->
+      <p class="body" style="margin-top:16px;padding:0 4px">You can leave — I’ll notify you when it’s done.</p>
+
+      <div class="list" style="margin-top:28px">
+        <div class="cell">
+          <span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--moss)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m8.6 12.2 2.3 2.3 4.5-4.7"/></svg></span>
+          <span class="grow small">Authorized tonight, 9:41 PM · Face ID · Whole Foods connected</span>
+        </div>
+      </div>
+
+      <div style="margin-top:20px;padding:0 4px">
+        <button class="btn-danger-quiet btn" style="width:100%">Cancel request</button>
+      </div>
+      <p class="small" style="margin-top:10px;padding:0 4px">Cancelling now stops the order before it is placed. Nothing has been charged.</p>
+    </div>
+  </div>
+
+  <div class="inputbar">
+    <span class="field"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Plan groceries for four dinners this week</span>
+    <span class="micbtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v2.5"/></svg></span>
+  </div>
+  <div class="tabbar">
+    <span class="tab active"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 12 4.5 20 11v8a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19v-8Z"/></svg>Home</span>
+    <span class="tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="18.5" cy="12" r="1.8"/><circle cx="15" cy="18" r="1.8"/></svg>Activity</span>
+    <span class="tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="6" width="17" height="13" rx="2.5"/><path d="M3.5 10h17"/></svg>Wallet</span>
+  </div>
+  <div class="home-indicator"><i></i></div>
+
+</div></div>
+<p class="frame-caption"><b>S-09</b> · Handling status (C-06) · state changes only, no progress theater · Varenne v2 quiet host</p>
+</body>
+</html>

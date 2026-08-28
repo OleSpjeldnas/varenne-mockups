@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varenne — Components C-01…C-19 (v4 The document)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./tokens.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--porcelain);color:var(--ink);font-family:'Instrument Sans',-apple-system,'SF Pro Text','Helvetica Neue',Arial,sans-serif;padding:40px 24px 96px}
+.wrap{max-width:920px;margin:0 auto}
+.page-head h1{font-size:37px;font-weight:600;letter-spacing:-.01em}
+.page-head p{margin-top:8px;font-size:14px;color:var(--graphite);line-height:1.5;max-width:640px}
+.num{font-variant-numeric:tabular-nums}
+/* sections & specimens */
+.sec{margin-top:56px}
+.sec>h2{font-size:23px;font-weight:600;padding-bottom:10px;border-bottom:1px solid var(--stone)}
+.sec>h2 small{font-size:11px;color:var(--graphite);font-weight:500;margin-left:10px}
+.specs{margin-top:20px;display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+.spec{min-width:300px;max-width:420px;flex:1}
+.sl{font-size:11px;font-weight:600;color:var(--graphite);margin-bottom:8px}
+.note{margin-top:14px;font-size:11px;color:var(--graphite);line-height:1.5;max-width:640px}
+/* primitives */
+.chip{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 10px;border-radius:12px;border:1px solid var(--stone);background:var(--white);font-size:11px;font-weight:600;color:var(--graphite);white-space:nowrap}
+.chip .dot{width:6px;height:6px;border-radius:50%;background:var(--graphite)}
+.chip.ok{color:var(--moss);border-color:var(--moss)} .chip.ok .dot{background:var(--moss)}
+.chip.warn{color:var(--amber);border-color:var(--amber)} .chip.warn .dot{background:var(--amber)}
+.chip.err{color:var(--brick);border-color:var(--brick)} .chip.err .dot{background:var(--brick)}
+.chip.moss{color:var(--moss);border-color:var(--moss)} .chip.moss .dot{background:var(--moss)}
+.card{background:var(--parchment);border:1px solid var(--stone);border-radius:16px;padding:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 20px;border-radius:14px;font-size:14px;font-weight:600;border:1px solid transparent}
+.btn.primary{background:var(--grove);color:var(--white)}
+.btn.secondary{background:var(--parchment);border-color:var(--stone);color:var(--ink)}
+.btn.text{background:none;color:var(--graphite);font-weight:500;height:44px}
+/* tokens */
+.swatches{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.sw{width:118px;border:1px solid var(--stone);border-radius:14px;overflow:hidden;background:var(--white)}
+.sw .c{height:56px}
+.sw .m{padding:8px 10px;font-size:11px;line-height:1.4;color:var(--graphite)}
+.sw .m b{display:block;color:var(--ink);font-weight:600}
+.typespec{margin-top:22px;border:1px solid var(--stone);border-radius:16px;background:var(--white);padding:20px 24px}
+.trow{display:flex;align-items:baseline;gap:24px;padding:10px 0;border-bottom:1px solid var(--stone)}
+.trow:last-child{border-bottom:none}
+.trow .lab{width:120px;font-size:11px;color:var(--graphite);font-weight:600;flex:none}
+.serif{font-family:'Instrument Serif',Georgia,'Times New Roman',serif;font-weight:400}
+/* C-01 */
+.c01{display:flex;align-items:center;gap:10px;height:48px;padding:0 6px 0 16px;background:var(--white);border:1px solid var(--stone);border-radius:24px}
+.c01 .ph{flex:1;font-size:14px;color:var(--graphite);white-space:nowrap;overflow:hidden}
+.c01.focus{border-color:var(--grove)}
+.c01.focus .ph{color:var(--ink)}
+.c01.listening{border-color:var(--grove)}
+.micbtn{width:38px;height:38px;border-radius:19px;background:var(--parchment);border:1px solid var(--stone);display:flex;align-items:center;justify-content:center;color:var(--ink);flex:none}
+.micbtn.rec{background:var(--grove);border-color:var(--grove);color:var(--white)}
+/* C-02 / C-03 / C-04 */
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{min-height:52px;border:1px solid var(--stone);border-radius:14px;background:var(--porcelain);display:flex;align-items:center;gap:12px;padding:0 16px;font-size:14px;font-weight:500}
+.opt.sel{border-color:var(--grove);background:var(--white);font-weight:600}
+.opt.unavail{opacity:.55}
+.opt .mark{margin-left:auto;width:22px;height:22px;border-radius:11px;border:1px solid var(--stone);display:flex;align-items:center;justify-content:center;flex:none}
+.opt.sel .mark{border-color:var(--grove);background:var(--grove)}
+.assump{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--stone);background:var(--white);border-radius:14px;padding:10px 14px;font-size:14px;color:var(--graphite)}
+.assump b{color:var(--ink);font-weight:600}
+.assump .chg{color:var(--grove);font-weight:600}
+/* C-05 */
+.sheet-mini{border-radius:16px;background:var(--white);box-shadow:var(--elev-shadow);padding:16px 18px;position:relative}
+.grab{width:30px;height:4px;border-radius:2px;background:var(--stone);margin:0 auto 10px}
+.stitle{font-size:16px;font-weight:600;line-height:1.2}
+.sout{font-size:11px;line-height:1.45;color:var(--graphite);margin-top:4px}
+.mb{border-top:1px solid var(--stone);margin-top:10px;padding-top:9px}
+.mb .lbl{font-size:11px;font-weight:600;color:var(--graphite);margin-bottom:4px}
+.mb .ln{font-size:11px;line-height:1.45}
+.mb .mc{font-size:26px;font-weight:600;letter-spacing:-.01em}
+.mact{display:flex;gap:8px;margin-top:12px}
+.mbtn{height:36px;border-radius:10px;font-size:11px;font-weight:600;display:flex;align-items:center;justify-content:center;padding:0 14px}
+.mbtn.s{flex:1;background:var(--parchment);border:1px solid var(--stone);color:var(--ink)}
+.mbtn.p{flex:2;background:var(--grove);color:var(--white)}
+.mbtn.g{background:none;border:1px solid var(--stone);color:var(--graphite)}
+.sheet-mini .mnote{font-size:11px;color:var(--graphite);text-align:center;margin-top:8px}
+.faceid-over{margin-top:12px;border:1px solid var(--stone);border-radius:14px;background:var(--porcelain);padding:14px;display:flex;gap:12px;align-items:center}
+.faceid-over svg{flex:none}
+.faceid-over .t{font-size:14px;font-weight:600}
+.faceid-over .s{font-size:11px;color:var(--graphite);margin-top:2px}
+.stepper{display:flex;align-items:center;gap:12px}
+.stepper .step{width:34px;height:34px;border-radius:17px;border:1px solid var(--stone);background:var(--white);display:flex;align-items:center;justify-content:center;color:var(--ink)}
+.stepper .amt{font-size:26px;font-weight:600}
+.confirmbar{margin-top:12px;display:flex;align-items:center;gap:10px;border:1px solid var(--moss);border-radius:14px;padding:12px 14px;color:var(--moss);font-size:14px;font-weight:600;background:var(--white)}
+.expiredbar{margin-top:12px;display:flex;align-items:center;gap:10px;border:1px solid var(--stone);border-radius:14px;padding:12px 14px;color:var(--graphite);font-size:14px;font-weight:600;background:var(--porcelain)}
+.declinedbar{margin-top:12px;display:flex;align-items:center;gap:10px;border:1px solid var(--stone);border-radius:14px;padding:12px 14px;color:var(--graphite);font-size:14px;font-weight:600;background:var(--porcelain)}
+/* C-06 */
+.c06{background:var(--parchment);border:1px solid var(--stone);border-radius:16px;padding:16px 18px;display:flex;align-items:center;gap:14px}
+.c06 .g{flex:none;width:38px;height:38px;border-radius:19px;border:1px solid var(--stone);background:var(--white);display:flex;align-items:center;justify-content:center;color:var(--ink)}
+.c06 .t{font-size:14px;font-weight:600;line-height:1.3}
+.c06 .m{font-size:11px;color:var(--graphite);margin-top:4px;line-height:1.4}
+.c06 .chip{margin-left:auto}
+/* C-07 */
+.exc-sheet{background:var(--white);border-radius:16px;box-shadow:var(--elev-shadow);padding:16px 18px}
+.exc-sheet h3{font-size:16px;font-weight:600;line-height:1.25;margin-top:8px}
+.exc-sheet .what{font-size:11px;line-height:1.45;color:var(--graphite);margin-top:5px}
+.exc-sheet .what b{color:var(--ink)}
+.eopt{min-height:48px;border:1px solid var(--stone);border-radius:12px;background:var(--porcelain);display:flex;align-items:center;gap:10px;padding:8px 14px;margin-top:8px;font-size:14px;font-weight:600}
+.eopt small{display:block;font-size:11px;color:var(--graphite);font-weight:400;margin-top:1px}
+.eopt .d{margin-left:auto;font-size:14px;font-weight:600;text-align:right;white-space:nowrap}
+.eopt.rec{border-color:var(--amber)}
+.eopt .rec-lbl{font-size:11px;color:var(--graphite);font-weight:600;display:block}
+.mand{margin-top:12px;padding-top:11px;border-top:1px solid var(--stone);font-size:11px;line-height:1.45;color:var(--graphite)}
+/* C-08 */
+.c08{background:var(--parchment);border:1px solid var(--stone);border-radius:16px;padding:18px}
+.c08 .word{display:flex;align-items:center;gap:10px}
+.c08 .word .seal{flex:none;width:34px;height:34px;border-radius:17px;border:1px solid var(--moss);display:flex;align-items:center;justify-content:center;color:var(--moss)}
+.c08 .word .w{font-size:18px;font-weight:600;color:var(--moss)}
+.c08 .sum{font-size:14px;margin-top:10px;line-height:1.5}
+.c08 .comp{margin-top:10px;padding-top:10px;border-top:1px solid var(--stone);font-size:14px;line-height:1.5}
+.c08 .comp b{font-weight:600}
+.c08 .rc{margin-top:10px;padding-top:10px;border-top:1px solid var(--stone);font-size:14px;font-weight:600;color:var(--grove)}
+/* C-09 */
+.lrow{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--stone)}
+.lrow svg{flex:none;color:var(--graphite)}
+.lrow .t{flex:1;font-size:14px;font-weight:600;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lrow .d{display:block;font-size:11px;color:var(--graphite);font-weight:400;margin-top:2px}
+.lrow .a{font-size:14px;font-weight:600;white-space:nowrap}
+.lrow .chip{margin-left:10px}
+/* C-10 */
+.tl{border-top:1px solid var(--stone)}
+.ev{display:flex;gap:12px;padding:7px 0;border-bottom:1px solid var(--stone)}
+.ev:last-child{border-bottom:none}
+.ev .tm2{flex:none;width:64px;font-size:11px;color:var(--graphite);padding-top:1px}
+.ev .tx{font-size:11px;line-height:1.45}
+.ev .tx b{font-weight:600}
+.ev.exc .tx b{color:var(--graphite)}
+.ev.exc .adot{display:inline-block;width:6px;height:6px;border-radius:3px;background:var(--amber);margin-right:5px}
+/* C-11 */
+.conn h3{font-size:14px;font-weight:600}
+.conn p{font-size:11px;line-height:1.5;padding:2px 0;color:var(--ink)}
+.conn p.no{color:var(--graphite)}
+.conn .last{margin-top:8px;padding-top:8px;border-top:1px solid var(--stone);font-size:11px;color:var(--graphite);display:flex;justify-content:space-between;gap:10px}
+.conn .last b{font-weight:600;color:var(--ink)}
+.conn.revoked h3,.conn.paused h3{color:var(--graphite)}
+/* C-12 */
+.cardart{width:48px;height:32px;border-radius:5px;background:var(--parchment);border:1px solid var(--stone);display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:600;color:var(--graphite);letter-spacing:.04em;flex:none}
+.cardart.sel{border-color:var(--grove);background:var(--white);box-shadow:0 0 0 1px var(--grove)}
+.payrow{display:flex;align-items:center;gap:12px}
+.payname{font-size:14px;font-weight:600}
+.paynote{font-size:11px;color:var(--graphite);margin-top:2px;display:block}
+/* C-13 */
+.caprow{display:flex;align-items:center;gap:12px;border:1px solid var(--stone);border-radius:14px;background:var(--parchment);padding:14px 16px}
+.caprow.edit{border-color:var(--grove)}
+.caprow .t{font-size:14px;font-weight:600}
+.caprow .val{margin-left:auto;font-size:18px;font-weight:600}
+.caprow .edit-l{font-size:14px;font-weight:600;color:var(--grove)}
+/* C-14 */
+.step{border:1px solid var(--stone);border-radius:16px;background:var(--parchment);overflow:hidden}
+.srow{display:flex;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--stone)}
+.srow:last-child{border-bottom:none}
+.srow .n{flex:none;width:26px;height:26px;border-radius:13px;border:1px solid var(--stone);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;color:var(--graphite)}
+.srow .t{font-size:14px;font-weight:600}
+.srow .d{font-size:11px;color:var(--graphite);margin-top:2px;line-height:1.4}
+.srow.cur{background:var(--porcelain)}
+.srow.cur .n{border-color:var(--grove);background:var(--grove);color:var(--white)}
+.srow.cur .curmark{margin-left:auto;font-size:11px;font-weight:600;color:var(--grove);white-space:nowrap}
+/* C-16 */
+.c16{background:var(--parchment);border:1px solid var(--stone);border-radius:16px;padding:16px 18px}
+.c16 .lbl{font-size:11px;font-weight:600;color:var(--graphite)}
+.c16 p{font-size:14px;line-height:1.5;margin-top:6px}
+.c16 .acts{display:flex;gap:12px;margin-top:12px}
+.sbtn{height:40px;padding:0 16px;border-radius:12px;font-size:14px;font-weight:600;display:inline-flex;align-items:center}
+.sbtn.sec{background:var(--parchment);border:1px solid var(--stone);color:var(--ink)}
+.sbtn.quiet{color:var(--graphite);font-weight:500}
+.c16.acted{border-color:var(--moss)}
+.c16.dismissed{opacity:.6}
+/* C-17 / C-18 */
+.cer{border-radius:16px;background:var(--white);box-shadow:var(--elev-shadow);padding:16px 18px}
+.cer h4{font-size:14px;font-weight:600}
+.cer .ln{font-size:11px;line-height:1.45;color:var(--graphite);margin-top:5px}
+.cer .ln.ink{color:var(--ink)}
+.cer .row2{display:flex;gap:8px;margin-top:12px}
+.cer .confchip{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--moss);color:var(--moss);border-radius:12px;padding:6px 11px;font-size:11px;font-weight:600;background:var(--white)}
+.c18{background:var(--parchment);border:1px solid var(--stone);border-radius:16px;padding:18px}
+.c18 .line{font-size:14px;font-weight:600;line-height:1.4}
+.c18 .st{margin-top:12px;display:flex;align-items:center;gap:8px;font-size:11px;font-weight:600;color:var(--graphite)}
+.c18 .st .dot{width:6px;height:6px;border-radius:3px;background:var(--graphite)}
+.c18 .st.on{color:var(--moss)}
+.c18 .st.on .dot{background:var(--moss)}
+/* C-19 */
+.empty{border:1px solid var(--stone);border-radius:16px;background:var(--parchment);padding:18px;text-align:center}
+.empty svg{color:var(--graphite)}
+.empty .t{font-size:14px;font-weight:600;margin-top:8px}
+.empty .s{font-size:11px;color:var(--graphite);margin-top:4px;line-height:1.45}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="page-head">
+    <h1>Components</h1>
+    <p>Varenne (interim wordmark) · collection v4 “The document”. Every component C-01…C-19 in every state required by PRD §8. Tokens are BB §7.5 values only; Instrument Sans throughout; serif appears nowhere on this sheet except the type specimen note, because none of these are transactional-editorial surfaces.</p>
+  </header>
+
+  <!-- TOKENS -->
+  <section class="sec">
+    <h2>Tokens <small>BB §7.5 · the only colors in this collection</small></h2>
+    <div class="swatches">
+      <div class="sw"><div class="c" style="background:var(--porcelain)"></div><div class="m"><b>Porcelain</b>#F7F5F0 · bg</div></div>
+      <div class="sw"><div class="c" style="background:var(--parchment)"></div><div class="m"><b>Parchment</b>#ECE7DE · surface</div></div>
+      <div class="sw"><div class="c" style="background:var(--ink)"></div><div class="m"><b>Ink</b>#171714 · text-primary</div></div>
+      <div class="sw"><div class="c" style="background:var(--graphite)"></div><div class="m"><b>Graphite</b>#4B4A45 · text-secondary</div></div>
+      <div class="sw"><div class="c" style="background:var(--stone)"></div><div class="m"><b>Stone</b>#CFC8BC · border</div></div>
+      <div class="sw"><div class="c" style="background:var(--grove)"></div><div class="m"><b>Deep grove</b>#263A31 · action</div></div>
+      <div class="sw"><div class="c" style="background:var(--moss)"></div><div class="m"><b>Moss</b>#3E5B49 · success</div></div>
+      <div class="sw"><div class="c" style="background:var(--oxblood)"></div><div class="m"><b>Oxblood</b>#6A4038 · editorial, unused in v4 UI</div></div>
+      <div class="sw"><div class="c" style="background:var(--amber)"></div><div class="m"><b>Amber</b>#9A681F · warning</div></div>
+      <div class="sw"><div class="c" style="background:var(--brick)"></div><div class="m"><b>Brick</b>#863D35 · danger</div></div>
+      <div class="sw"><div class="c" style="background:var(--white);border-bottom:1px solid var(--stone)"></div><div class="m"><b>White</b>#FFFFFF · transactional-surface</div></div>
+    </div>
+    <div class="typespec">
+      <div class="trow"><span class="lab num">Display 37 serif</span><span class="serif" style="font-size:37px;line-height:1.1">Life, handled.</span></div>
+      <div class="trow"><span class="lab num">Large title 29</span><span style="font-size:29px;font-weight:600;letter-spacing:-.01em">Wallet</span></div>
+      <div class="trow"><span class="lab num">Title 23</span><span style="font-size:23px;font-weight:600">Authorize this grocery order</span></div>
+      <div class="trow"><span class="lab num">Heading 18</span><span style="font-size:18px;font-weight:600">Being handled</span></div>
+      <div class="trow"><span class="lab num">Body 14</span><span style="font-size:14px;line-height:1.5">You can leave — I'll notify you when it's done.</span></div>
+      <div class="trow"><span class="lab num">Micro 11</span><span style="font-size:11px;color:var(--graphite)">A limit, not a charge. Nothing above this amount will be spent.</span></div>
+      <p class="note">Scale steps 11 · 14 · 18 · 23 · 29 · 37 (adjacent ratios ≥ 1.25). Serif is reserved for onboarding mastheads and the Home greeting (see NOTES.md). Tabular figures on all money, dates, and times.</p>
+    </div>
+  </section>
+
+  <!-- C-01 -->
+  <section class="sec">
+    <h2>C-01 Concierge input bar <small>idle · focused · listening · submitted</small></h2>
+    <div class="specs">
+      <div class="spec">
+        <p class="sl">Idle — placeholder rotates between example requests</p>
+        <div class="c01"><span class="ph">Plan groceries for four dinners this week</span><span class="micbtn"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9.5" y="3.5" width="5" height="10" rx="2.5"/><path d="M6.5 11.5a5.5 5.5 0 0 0 11 0"/><path d="M12 17v3.5"/></svg></span></div>
+      </div>
+      <div class="spec">
+        <p class="sl">Focused — keyboard up, text in progress</p>
+        <div class="c01 focus"><span class="ph">Buy groceries for four healthy d</span><span class="micbtn"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9.5" y="3.5" width="5" height="10" rx="2.5"/><path d="M6.5 11.5a5.5 5.5 0 0 0 11 0"/><path d="M12 17v3.5"/></svg></span></div>
+      </div>
+      <div class="spec">
+        <p class="sl">Listening — voice entry (mock only, PRD §15.3)</p>
+        <div class="c01 listening"><span class="ph">Listening…</span><span class="micbtn rec"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9.5" y="3.5" width="5" height="10" rx="2.5"/><path d="M6.5 11.5a5.5 5.5 0 0 0 11 0"/><path d="M12 17v3.5"/></svg></span></div>
+      </div>
+      <div class="spec">
+        <p class="sl">Submitted — becomes a structured request, not a transcript</p>
+        <div class="c01 focus"><span class="ph">Buy groceries for four healthy dinners this week. Keep it around $120.</span><span class="micbtn"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5 9 17 19.5 6.5"/></svg></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-02 -->
+  <section class="sec">
+    <h2>C-02 Preference card <small>default · selected · skipped (steady-state chip form)</small></h2>
+    <div class="specs">
+      <div class="spec card">
+        <p class="sl">Default — one question, 2–4 options, “You decide” escape</p>
+        <h3 style="font-size:18px;font-weight:600;line-height:1.3">Which direction feels right?</h3>
+        <div class="opts" style="margin-top:14px">
+          <div class="opt"><span>Fish-forward</span><span class="mark"></span></div>
+          <div class="opt"><span>Balanced</span><span class="mark"></span></div>
+          <div class="opt"><span>Mostly vegetarian</span><span class="mark"></span></div>
+        </div>
+        <p style="margin-top:14px;font-size:14px;font-weight:600;color:var(--grove)">You decide</p>
+        <p class="note" style="margin-top:2px">Selection advances immediately; there is no send step.</p>
+      </div>
+      <div class="spec card">
+        <p class="sl">Selected — check appears, sheet advances</p>
+        <h3 style="font-size:18px;font-weight:600;line-height:1.3">Which direction feels right?</h3>
+        <div class="opts" style="margin-top:14px">
+          <div class="opt"><span>Fish-forward</span><span class="mark"></span></div>
+          <div class="opt sel"><span>Balanced</span><span class="mark"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--white)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span></div>
+          <div class="opt"><span>Mostly vegetarian</span><span class="mark"></span></div>
+        </div>
+      </div>
+      <div class="spec">
+        <p class="sl">Skipped — the question is never asked again; the steady state shows C-04</p>
+        <div class="card">
+          <span class="assump"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--grove)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Using your usual: <b>balanced, Wednesday delivery, under $120</b> — <span class="chg">change</span></span></span>
+        </div>
+        <p class="note">Clarification atrophies (T4). Tapping “change” reopens this card once.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-03 -->
+  <section class="sec">
+    <h2>C-03 Option card <small>default · recommended · selected · unavailable</small></h2>
+    <div class="specs">
+      <div class="spec">
+        <p class="sl">Default</p>
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;gap:12px"><span style="font-size:14px;font-weight:600">Swiss 18 · Business</span><span class="num" style="font-size:18px;font-weight:600">$4,298</span></div>
+          <p class="num" style="margin-top:8px;font-size:14px;color:var(--graphite)">Thu 9:35 PM → Fri 11:50 AM · nonstop</p>
+        </div>
+      </div>
+      <div class="spec">
+        <p class="sl">Recommended — first, with a one-line reason</p>
+        <div class="card" style="border-color:var(--grove)">
+          <div style="display:flex;justify-content:space-between;gap:12px"><span style="font-size:14px;font-weight:600">Swiss 16 · Business</span><span class="num" style="font-size:18px;font-weight:600">$4,418</span></div>
+          <p class="num" style="margin-top:8px;font-size:14px;color:var(--graphite)">Thu 6:10 PM → Fri 8:35 AM · nonstop</p>
+          <p style="margin-top:10px;padding-top:10px;border-top:1px solid var(--stone);font-size:11px;color:var(--graphite)"><b style="color:var(--grove)">Recommended</b> — best schedule, remains changeable.</p>
+        </div>
+      </div>
+      <div class="spec">
+        <p class="sl">Selected — chosen for the authorization sheet</p>
+        <div class="card" style="border-color:var(--grove);box-shadow:0 0 0 1px var(--grove)">
+          <div style="display:flex;justify-content:space-between;gap:12px"><span style="font-size:14px;font-weight:600">Swiss 16 · Business</span><span class="num" style="font-size:18px;font-weight:600">$4,418</span></div>
+          <p class="num" style="margin-top:8px;font-size:14px;color:var(--graphite)">Thu 6:10 PM → Fri 8:35 AM · nonstop</p>
+          <p style="margin-top:10px;padding-top:10px;border-top:1px solid var(--stone);font-size:14px;font-weight:600;color:var(--grove)">Selected — continue to approval</p>
+        </div>
+      </div>
+      <div class="spec">
+        <p class="sl">Unavailable</p>
+        <div class="card" style="opacity:.55">
+          <div style="display:flex;justify-content:space-between;gap:12px"><span style="font-size:14px;font-weight:600">Swiss 14 · Business</span><span class="num" style="font-size:18px;font-weight:600">$4,120</span></div>
+          <p class="num" style="margin-top:8px;font-size:14px;color:var(--graphite)">Thu 4:55 PM → Fri 6:50 AM · nonstop</p>
+          <p style="margin-top:10px;padding-top:10px;border-top:1px solid var(--stone);font-size:11px;color:var(--graphite)">Fare no longer available while you reviewed it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-04 -->
+  <section class="sec">
+    <h2>C-04 Assumptions chip <small>collapsed · expanded (reopens C-02)</small></h2>
+    <div class="specs">
+      <div class="spec">
+        <p class="sl">Collapsed — on S-07 in the steady state</p>
+        <div class="card"><span class="assump"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--grove)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Using your usual: <b>balanced, Wednesday delivery, under $120</b> — <span class="chg">change</span></span></span></div>
+      </div>
+      <div class="spec card">
+        <p class="sl">Expanded — the preference card reopens inside the recommendation</p>
+        <h3 style="font-size:18px;font-weight:600;line-height:1.3">Change direction this week?</h3>
+        <div class="opts" style="margin-top:14px">
+          <div class="opt"><span>Fish-forward</span><span class="mark"></span></div>
+          <div class="opt sel"><span>Balanced — your usual</span><span class="mark"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--white)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span></div>
+          <div class="opt"><span>Mostly vegetarian</span><span class="mark"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-05 -->
+  <section class="sec">
+    <h2>C-05 Authorization sheet <small>default · editing · Face ID prompt · confirmed · expired · declined — identical structure in every reuse</small></h2>
+    <div class="specs">
+      <div class="spec">
+        <p class="sl">Default — the nine blocks, full anatomy (see s08-authorize.html at full size)</p>
+        <div class="sheet-mini">
+          <div class="grab"></div>
+          <h3 class="stitle">Authorize this grocery order</h3>
+          <p class="sout">Four balanced dinners, delivered Wednesday.</p>
+          <div class="mb"><p class="lbl">Maximum total</p><p class="mc num">$120</p></div>
+          <div class="mb"><p class="lbl">Payment</p><p class="ln">Amex Platinum ending 1005 · tokenized</p></div>
+          <div class="mb"><p class="lbl">Allowed without asking</p><p class="ln">Equivalent produce and brand substitutions are allowed.</p></div>
+          <div class="mb" style="border-top-color:var(--ink)"><p class="lbl">Will ask before</p><p class="ln">Approval is required before changing primary proteins or exceeding the limit.</p></div>
+          <div class="mb"><p class="lbl">Duration</p><p class="ln">One-time authorization. Expires tonight.</p></div>
+          <div class="mb"><p class="lbl">Protection</p><p class="ln">Protected purchase — covered up to the authorized total <span style="color:var(--graphite)">[pending partner/legal]</span></p></div>
+          <div class="mact"><span class="mbtn s">Edit</span><span class="mbtn p">Delegate</span></div>
+          <p class="mnote">Delegate confirms with Face ID</p>
+        </div>
+      </div>
+      <div class="spec">
+        <p class="sl">Editing — “Edit” returns to the fields; the cap is the editable one</p>
+        <div class="sheet-mini">
+          <div class="grab"></div>
+          <h3 class="stitle">Authorize this grocery order</h3>
+          <div class="mb" style="margin-top:12px">
+            <p class="lbl">Maximum total — editing</p>
+            <div class="stepper num"><span class="step"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg></span><span class="amt">$120</span><span class="step"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></div>
+          </div>
+          <div class="mb"><p class="lbl">Will ask before</p><p class="ln">Raising the cap opens a fresh sheet for the new amount (T8).</p></div>
+          <div class="mact"><span class="mbtn g">Cancel</span><span class="mbtn p">Done</span></div>
+        </div>
+      </div>
+      <div class="spec">
+        <p class="sl">Face ID prompt — biometric confirmation before anything is committed</p>
+        <div class="sheet-mini">
+          <div class="grab"></div>
+          <div class="faceid-over" style="margin-top:2px">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M9 10v1.5M15 10v1.5M12 10v4h-1"/><path d="M9.5 15.5c1.5 1.2 3.5 1.2 5 0"/></svg>
+            <span><span class="t" style="display:block">Confirm with Face ID</span><span class="s" style="display:block">Delegate: authorize up to $120, expires tonight.</span></span>
+          </div>
+          <div class="mact"><span class="mbtn g">Cancel</span><span class="mbtn p">Delegate</span></div>
+        </div>
+      </div>
+      <div class="spec">
+        <p class="sl">Confirmed — firm confirmation haptic; the sheet closes into the status card</p>
+        <div class="sheet-mini">
+          <div class="grab"></div>
+          <div class="confirmbar">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+            Authorized up to $120
+          </div>
+          <p class="mnote">The task continues in the background — you can leave.</p>
+          <div class="mact"><span class="mbtn p" style="flex:1">Done</span></div>
+        </div>
+      </div>
+      <div class="spec">
+        <p class="sl">Expired — shown before any spend (see x1-auth-expired.html)</p>
+        <div class="sheet-mini">
+          <div class="grab"></div>
+          <h3 class="stitle" style="color:var(--graphite)">Authorize this grocery order</h3>
+          <div class="expiredbar num">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+            Authorization expired — nothing was purchased.
+          </div>
+          <div class="mact"><span class="mbtn p" style="flex:1">Prepare again</span></div>
+        </div>
+      </div>
+      <div class="spec">
+        <p class="sl">Declined — sheet remains unchanged, neutral copy (see x5)</p>
+        <div class="sheet-mini">
+          <div class="grab"></div>
+          <h3 class="stitle">Authorize this grocery order</h3>
+          <p class="sout">Four balanced dinners, delivered Wednesday.</p>
+          <div class="declinedbar">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="5.5" y="10.5" width="13" height="9.5" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>
+            Face ID did not match. Nothing was authorized.
+          </div>
+          <div class="mact"><span class="mbtn g">Use passcode</span><span class="mbtn p">Try again</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-06 -->
+  <section class="sec">
+    <h2>C-06 Status card <small>handling · needs input · needs attention</small></h2>
+    <div class="specs">
+      <div class="spec">
+        <p class="sl">Handling (Graphite)</p>
+        <div class="c06">
+          <span class="g"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9.5h15l-1.7 7.6a2 2 0 0 1-2 1.6H8.2a2 2 0 0 1-2-1.6L4.5 9.5Z"/><path d="M8.5 9.5c.3-2.8 1.7-4.5 3.5-4.5s3.2 1.7 3.5 4.5"/></svg></span>
+          <span><span class="t" style="display:block">Weekly groceries</span><span class="m num" style="display:block">Up to $120 · delivery tomorrow, 5:00–6:00 PM</span></span>
+          <span class="chip"><i class="dot"></i>Being handled</span>
+        </div>
+      </div>
+      <div class="spec">
+        <p class="sl">Needs input (Amber) — also the Home attention slot</p>
+        <div class="c06">
+          <span class="g"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9.5h15l-1.7 7.6a2 2 0 0 1-2 1.6H8.2a2 2 0 0 1-2-1.6L4.5 9.5Z"/><path d="M8.5 9.5c.3-2.8 1.7-4.5 3.5-4.5s3.2 1.7 3.5 4.5"/></svg></span>
+          <span><span class="t" style="display:block">Salmon is unavailable</span><span class="m" style="display:block">Cod, same price · Chicken, save $14</span></span>
+          <span class="chip warn"><i class="dot"></i>Needs your input</span>
+        </div>
+      </div>
+      <div class="spec">
+        <p class="sl">Needs attention (Brick) — failure the concierge cannot resolve</p>
+        <div class="c06">
+          <span class="g"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 3.5V8h-4.5"/></svg></span>
+          <span><span class="t" style="display:block">Cancel my gym membership</span><span class="m" style="display:block">Merchant requires a phone verification</span></span>
+          <span class="chip err"><i class="dot"></i>Needs attention</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-07 -->
+  <section class="sec">
+    <h2>C-07 Exception sheet <small>within-mandate · exceeds-mandate (chains to C-05)</small></h2>
+    <div class="specs">
+      <div class="spec">
+        <p class="sl">Within mandate — decision resumes handling instantly</p>
+        <div class="exc-sheet">
+          <span class="chip warn"><i class="dot"></i>Needs your input</span>
+          <h3>I need your input on one change.</h3>
+          <p class="what"><b>Salmon is unavailable.</b> The rest of the plan is held.</p>
+          <div class="eopt rec"><span>Cod<small>Closest to the plan</small></span><span class="d num">Same price<span class="rec-lbl">Recommended</span></span></div>
+          <div class="eopt"><span>Chicken<small>Two dinners move to chicken</small></span><span class="d num">Save $14</span></div>
+          <p class="mand num">Either choice stays within your $120 limit.</p>
+        </div>
+      </div>
+      <div class="spec">
+        <p class="sl">Exceeds mandate — opens a fresh authorization sheet, never a silent cap raise (full flow: x3-cap-breach.html)</p>
+        <div class="exc-sheet">
+          <span class="chip warn"><i class="dot"></i>Needs your input</span>
+          <h3>I need your input on one change.</h3>
+          <p class="what num"><b>The basket now totals $134 — above your $120 limit.</b> Nothing has been purchased.</p>
+          <div class="eopt rec"><span>Reduce the basket to fit<small>Hold the extras for next week</small></span><span class="d num">$119</span></div>
+          <div class="eopt"><span>Authorize up to $150<small>Chains to a fresh sheet</small></span><span class="d num">$134</span></div>
+          <p class="mand">Raising the limit is a new authorization — your current one is unchanged until you approve.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-08 -->
+  <section class="sec">
+    <h2>C-08 Completion card <small>completed · verified</small></h2>
+    <div class="specs">
+      <div class="spec">
+        <p class="sl">Completed — quiet transition, proof beneath</p>
+        <div class="c08">
+          <div class="word"><span class="seal"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="w">Handled.</span></div>
+          <p class="sum num">Whole Foods · $114.82 · Wednesday, 5:00–6:00 PM</p>
+          <p class="comp"><b>Within budget. No protein changes.</b> Receipt saved.</p>
+          <p class="rc">Receipt saved in Activity →</p>
+        </div>
+      </div>
+      <div class="spec">
+        <p class="sl">Verified — the quiet follow-through landed (Ritual 6)</p>
+        <div class="c08">
+          <div class="word"><span class="seal"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><path d="m8.6 12.4 2.3 2.3 4.5-5"/></svg></span><span class="w">Confirmed</span></div>
+          <p class="sum num">Delivered Wednesday, 6:04 PM — inside the window.</p>
+          <p class="comp">Outcome verified against the mandate. The record is now read-only proof.</p>
+          <p class="rc">Open record →</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-09 -->
+  <section class="sec">
+    <h2>C-09 Ledger row <small>all ten lifecycle states (§5) — state 1, Composing, renders as C-01, not a row</small></h2>
+    <div class="spec card" style="max-width:640px">
+      <div class="lrow"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9.5h15l-1.7 7.6a2 2 0 0 1-2 1.6H8.2a2 2 0 0 1-2-1.6L4.5 9.5Z"/><path d="M8.5 9.5c.3-2.8 1.7-4.5 3.5-4.5s3.2 1.7 3.5 4.5"/></svg><span class="t">Four balanced dinners<span class="d num">2 · Sep 2</span></span><span class="chip"><i class="dot"></i>One choice before I continue</span><span class="a num">—</span></div>
+      <div class="lrow"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3.5 3.8 10.8l6.1 2.3 2.3 6.1L21 3.5Z"/><path d="M9.9 13.1 21 3.5"/></svg><span class="t">Zurich, September 17–20<span class="d num">3 · Sep 12</span></span><span class="chip" style="color:var(--grove);border-color:var(--grove)"><i class="dot" style="background:var(--grove)"></i>Ready for your approval</span><span class="a num">—</span></div>
+      <div class="lrow"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9.5h15l-1.7 7.6a2 2 0 0 1-2 1.6H8.2a2 2 0 0 1-2-1.6L4.5 9.5Z"/><path d="M8.5 9.5c.3-2.8 1.7-4.5 3.5-4.5s3.2 1.7 3.5 4.5"/></svg><span class="t">Weekly groceries<span class="d num">4 · today</span></span><span class="chip"><i class="dot"></i>Being handled</span><span class="a num">Up to $120</span></div>
+      <div class="lrow"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9.5h15l-1.7 7.6a2 2 0 0 1-2 1.6H8.2a2 2 0 0 1-2-1.6L4.5 9.5Z"/><path d="M8.5 9.5c.3-2.8 1.7-4.5 3.5-4.5s3.2 1.7 3.5 4.5"/></svg><span class="t">Four balanced dinners<span class="d num">5 · Sep 2, 2:47 PM</span></span><span class="chip warn"><i class="dot"></i>Needs your input</span><span class="a num">Up to $120</span></div>
+      <div class="lrow"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3.5 3.8 10.8l6.1 2.3 2.3 6.1L21 3.5Z"/><path d="M9.9 13.1 21 3.5"/></svg><span class="t">Zurich, September 17–20<span class="d num">6 · Sep 12</span></span><span class="chip ok"><i class="dot"></i>Booked</span><span class="a num">$4,418</span></div>
+      <div class="lrow"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9.5h15l-1.7 7.6a2 2 0 0 1-2 1.6H8.2a2 2 0 0 1-2-1.6L4.5 9.5Z"/><path d="M8.5 9.5c.3-2.8 1.7-4.5 3.5-4.5s3.2 1.7 3.5 4.5"/></svg><span class="t">Weekly groceries<span class="d num">7 · Sep 9</span></span><span class="chip ok"><i class="dot"></i>Confirmed</span><span class="a num">$118.06</span></div>
+      <div class="lrow"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 3.5V8h-4.5"/></svg><span class="t">Cancel my gym membership<span class="d num">8 · today</span></span><span class="chip err"><i class="dot"></i>Needs attention</span><span class="a num">$0</span></div>
+      <div class="lrow"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3.5 3.8 10.8l6.1 2.3 2.3 6.1L21 3.5Z"/><path d="M9.9 13.1 21 3.5"/></svg><span class="t">Arrange a trip to Lisbon<span class="d num">9 · today, 5:24 PM</span></span><span class="chip"><i class="dot"></i>Cancelled by you</span><span class="a num">$0</span></div>
+      <div class="lrow"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="3.5" width="13" height="17" rx="2.5"/><path d="M9 8.5h6M9 12h6M9 15.5h3.5"/></svg><span class="t">Weekly groceries<span class="d num">10 · yesterday</span></span><span class="chip" style="color:var(--stone);border-color:var(--stone)"><i class="dot" style="background:var(--stone)"></i>Authorization expired</span><span class="a num">$0</span></div>
+      <p class="note">Every chip pairs its label with color. “Booked / Cancelled / Paid / Resolved” are domain wordings of state 6.</p>
+    </div>
+  </section>
+
+  <!-- C-10 -->
+  <section class="sec">
+    <h2>C-10 Record timeline <small>with/without exceptions · with/without follow-through</small></h2>
+    <div class="specs">
+      <div class="spec card">
+        <p class="sl">With exception and follow-through (scenario A record)</p>
+        <div class="tl">
+          <div class="ev"><span class="tm2 num">2:08 PM</span><span class="tx"><b>Requested.</b> Balanced chosen when asked.</span></div>
+          <div class="ev"><span class="tm2 num">2:12 PM</span><span class="tx"><b>Authorized</b> up to $120 with Face ID.</span></div>
+          <div class="ev exc"><span class="tm2 num">2:47 PM</span><span class="tx"><i class="adot"></i><b>Exception:</b> salmon unavailable. Cod approved at 2:49 PM.</span></div>
+          <div class="ev"><span class="tm2 num">2:51 PM</span><span class="tx"><b>Order placed</b> — $114.82.</span></div>
+          <div class="ev"><span class="tm2 num">6:04 PM</span><span class="tx"><b>Delivered.</b> Verified against the window.</span></div>
+        </div>
+      </div>
+      <div class="spec card">
+        <p class="sl">Without either — a clean run (scenario C record)</p>
+        <div class="tl">
+          <div class="ev"><span class="tm2 num">10:02 AM</span><span class="tx"><b>Proactive notice.</b> Renewal Friday, $22.99.</span></div>
+          <div class="ev"><span class="tm2 num">10:14 AM</span><span class="tx"><b>Authorized</b> the cancellation with Face ID.</span></div>
+          <div class="ev"><span class="tm2 num">10:15 AM</span><span class="tx"><b>Cancelled</b> at the provider. Access through Sep 18.</span></div>
+          <div class="ev"><span class="tm2 num">Sep 19</span><span class="tx"><b>Verified:</b> no renewal charge posted.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-11 -->
+  <section class="sec">
+    <h2>C-11 Connection card <small>active · paused · revoked · never used</small></h2>
+    <div class="specs">
+      <div class="spec card conn">
+        <p class="sl">Active</p>
+        <h3>Whole Foods</h3>
+        <p>Can use purchase history and place grocery orders within your limits</p>
+        <p class="no">Must ask before premium substitutions</p>
+        <div class="last num"><span>Last used <b>Sep 9</b></span><b>Active</b></div>
+      </div>
+      <div class="spec card conn paused">
+        <p class="sl">Paused — routine pauses with it</p>
+        <h3>Whole Foods</h3>
+        <p>Can use purchase history and place grocery orders within your limits</p>
+        <p class="no">Must ask before premium substitutions</p>
+        <div class="last num"><span>Last used <b>Sep 9</b></span><b style="color:var(--graphite)">Paused</b></div>
+      </div>
+      <div class="spec card conn revoked">
+        <p class="sl">Revoked — immediate, one confirmation, no guilt copy</p>
+        <h3>Whole Foods</h3>
+        <p class="no">No access. Reconnecting is a fresh grant with Face ID.</p>
+        <div class="last num"><span>Revoked <b>Sep 15</b></span><b>Revoked</b></div>
+      </div>
+      <div class="spec card conn">
+        <p class="sl">Never used — granted, then unused</p>
+        <h3>United</h3>
+        <p>Can apply your MileagePlus status on the return leg</p>
+        <p class="no">Cannot redeem miles without approval</p>
+        <div class="last num"><span>Connected <b>Sep 12</b></span><b>Never used</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-12 -->
+  <section class="sec">
+    <h2>C-12 Instrument card <small>default · selected in C-05</small></h2>
+    <div class="specs">
+      <div class="spec card">
+        <p class="sl">Default</p>
+        <div class="payrow">
+          <span class="cardart num">1005</span>
+          <span><span class="payname" style="display:block">Amex Platinum ending 1005</span><span class="paynote" style="display:block">Tokenized credential · Varenne never receives your password</span></span>
+        </div>
+      </div>
+      <div class="spec card">
+        <p class="sl">Selected in C-05 — block 4 of the sheet</p>
+        <div class="payrow">
+          <span class="cardart sel num">1005</span>
+          <span><span class="payname" style="display:block">Amex Platinum ending 1005</span><span class="paynote" style="display:block">Selected for this authorization · tokenized</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-13 -->
+  <section class="sec">
+    <h2>C-13 Limit control <small>view · editing (chains to C-05)</small></h2>
+    <div class="specs">
+      <div class="spec">
+        <p class="sl">View</p>
+        <div class="caprow"><span class="t">Weekly cap</span><span class="val num" style="margin-left:auto">$120</span><span class="edit-l">Edit</span></div>
+      </div>
+      <div class="spec">
+        <p class="sl">Editing — a changed cap is a new authorization</p>
+        <div class="caprow edit"><span class="t">Weekly cap</span><div class="stepper num" style="margin-left:auto"><span class="step"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg></span><span class="amt">$140</span><span class="step"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></div></div>
+        <p class="note">Confirming opens the standard authorization sheet with the new cap — never a silent raise.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-14 -->
+  <section class="sec">
+    <h2>C-14 Permission-level stepper <small>levels 1–5 per BB §9.6 · changing chains to C-05</small></h2>
+    <div class="specs">
+      <div class="spec step" style="max-width:420px">
+        <p class="sl" style="margin:12px 16px 0">Per level — shown at level 2 (Travel's current state)</p>
+        <div style="margin-top:8px">
+          <div class="srow"><span class="n num">1</span><span><span class="t">Prepare</span><span class="d" style="display:block">Researches and prepares — you complete checkout</span></span></div>
+          <div class="srow cur"><span class="n num">2</span><span><span class="t">One-time authorization</span><span class="d" style="display:block">Completes one defined action up to a fixed amount</span></span><span class="curmark">Current</span></div>
+          <div class="srow"><span class="n num">3</span><span><span class="t">Domain authorization</span><span class="d" style="display:block">Handles the category within set limits</span></span></div>
+          <div class="srow"><span class="n num">4</span><span><span class="t">Standing routine</span><span class="d" style="display:block">Repeats a known task, subject to exception rules</span></span></div>
+          <div class="srow"><span class="n num">5</span><span><span class="t">Proactive handling</span><span class="d" style="display:block">Identifies and resolves agreed problems</span></span></div>
+        </div>
+      </div>
+      <div class="spec">
+        <p class="sl">Changing — raising authority is an expansion; the ceremony applies (T3)</p>
+        <div class="sheet-mini">
+          <div class="grab"></div>
+          <h3 class="stitle">Raise groceries to Level 5</h3>
+          <div class="mb"><p class="lbl">What this allows</p><p class="ln">Identify and resolve agreed problems, such as cancelling a price increase or rebooking a disrupted delivery.</p></div>
+          <div class="mb"><p class="lbl">Will still ask before</p><p class="ln">Anything above your caps, and every category of problem you have not agreed to.</p></div>
+          <div class="mact"><span class="mbtn s">Not now</span><span class="mbtn p">Delegate</span></div>
+          <p class="mnote">Delegate confirms with Face ID</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-15 -->
+  <section class="sec">
+    <h2>C-15 Status chip <small>all ten states — label + color, never color alone</small></h2>
+    <div class="spec card" style="max-width:640px">
+      <div style="display:flex;flex-wrap:wrap;gap:10px">
+        <span class="chip"><i class="dot"></i>One choice before I continue</span>
+        <span class="chip" style="color:var(--grove);border-color:var(--grove)"><i class="dot" style="background:var(--grove)"></i>Ready for your approval</span>
+        <span class="chip"><i class="dot"></i>Being handled</span>
+        <span class="chip warn"><i class="dot"></i>Needs your input</span>
+        <span class="chip ok"><i class="dot"></i>Handled</span>
+        <span class="chip ok"><i class="dot"></i>Booked</span>
+        <span class="chip ok"><i class="dot"></i>Cancelled</span>
+        <span class="chip ok"><i class="dot"></i>Paid</span>
+        <span class="chip ok"><i class="dot"></i>Resolved</span>
+        <span class="chip ok"><i class="dot"></i>Confirmed</span>
+        <span class="chip err"><i class="dot"></i>Needs attention</span>
+        <span class="chip"><i class="dot"></i>Cancelled by you</span>
+        <span class="chip" style="color:var(--stone);border-color:var(--stone)"><i class="dot" style="background:var(--stone)"></i>Authorization expired</span>
+      </div>
+      <p class="note">State 1 (Composing) has no chip — it exists only as the input bar. Domain wordings of state 6 share the Moss pairing.</p>
+    </div>
+  </section>
+
+  <!-- C-16 -->
+  <section class="sec">
+    <h2>C-16 Proactive card <small>default · acted · dismissed — never more than one on Home</small></h2>
+    <div class="specs">
+      <div class="spec">
+        <p class="sl">Default — passes all three proactivity conditions</p>
+        <div class="c16">
+          <span class="lbl">One suggestion</span>
+          <p class="num">The hotel rate for your booking dropped by $180 and remains refundable. Rebook?</p>
+          <div class="acts"><span class="sbtn sec">Review rebook</span><span class="sbtn quiet">Dismiss</span></div>
+        </div>
+      </div>
+      <div class="spec">
+        <p class="sl">Default — proactive origin of scenario C, BB §11.6 verbatim</p>
+        <div class="c16">
+          <span class="lbl">One suggestion</span>
+          <p class="num">You appear to pay $22.99 each month for Paramount+. It renews Friday. Cancel it?</p>
+          <div class="acts"><span class="sbtn sec">Cancel it</span><span class="sbtn quiet">Not now</span></div>
+        </div>
+      </div>
+      <div class="spec">
+        <p class="sl">Acted — hands off to the ceremony, never auto-executes</p>
+        <div class="c16 acted">
+          <span class="lbl">One suggestion</span>
+          <p class="num">The hotel rate for your booking dropped by $180 and remains refundable. Rebook?</p>
+          <div class="acts"><span class="sbtn sec" style="border-color:var(--moss);color:var(--moss)">Reviewing — opens approval</span></div>
+        </div>
+      </div>
+      <div class="spec">
+        <p class="sl">Dismissed — stays dismissed; no repeat nudges</p>
+        <div class="c16 dismissed">
+          <span class="lbl">One suggestion · dismissed</span>
+          <p class="num">The hotel rate for your booking dropped by $180 and remains refundable. Rebook?</p>
+          <div class="acts"><span class="sbtn quiet">Undo dismiss</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-17 -->
+  <section class="sec">
+    <h2>C-17 Grant ceremony <small>proposed · merchant approval · confirmed · declined — C-05 anatomy, mid-task</small></h2>
+    <div class="specs">
+      <div class="spec cer">
+        <p class="sl">Proposed — inside the task that needs it</p>
+        <h4>Connect United</h4>
+        <p class="ln ink">Use your MileagePlus status and manage this trip.</p>
+        <p class="ln">Can apply your status on the return leg</p>
+        <p class="ln">Cannot redeem miles without approval</p>
+        <p class="ln num">Access continues until the trip ends</p>
+        <div class="row2"><span class="mbtn g">Not now</span><span class="mbtn p">Connect</span></div>
+      </div>
+      <div class="spec cer">
+        <p class="sl">Merchant approval — simulated app-to-app hop</p>
+        <h4>United</h4>
+        <p class="ln ink">Varenne requests trip access for booking ZRH, Sep 17–20.</p>
+        <div class="faceid-over" style="margin-top:10px">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M9 10v1.5M15 10v1.5M12 10v4h-1"/><path d="M9.5 15.5c1.5 1.2 3.5 1.2 5 0"/></svg>
+          <span><span class="t" style="display:block">Approve in the United app</span><span class="s" style="display:block">With Face ID · returns you to the task</span></span>
+        </div>
+      </div>
+      <div class="spec">
+        <p class="sl">Confirmed — a chip back in the task, nothing else changes</p>
+        <div class="card">
+          <span class="confchip" style="display:inline-flex"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>United connected — status applied</span>
+        </div>
+      </div>
+      <div class="spec">
+        <p class="sl">Declined — the task proceeds unaffected; only the benefit is forfeited (scenario B)</p>
+        <div class="card">
+          <span class="assump"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg><span><b>United not connected.</b> Your booking continues without MileagePlus benefits.</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-18 -->
+  <section class="sec">
+    <h2>C-18 Human-handoff card <small>offered · connecting · connected</small></h2>
+    <div class="specs">
+      <div class="spec c18">
+        <p class="sl">Offered</p>
+        <p class="line">I am bringing in a specialist. They will have the full context.</p>
+        <p class="st"><i class="dot"></i>Full context attached: request, mandate, timeline</p>
+        <div class="opts" style="margin-top:12px"><span class="mbtn p" style="flex:1">Call with me now</span></div>
+      </div>
+      <div class="spec c18">
+        <p class="sl">Connecting — context travels with the call</p>
+        <p class="line">I am bringing in a specialist. They will have the full context.</p>
+        <p class="st"><i class="dot"></i>Connecting · typical wait 2 minutes</p>
+        <p class="note" style="margin-top:8px">No animation loop — a state change on this line only.</p>
+      </div>
+      <div class="spec c18">
+        <p class="sl">Connected — demo simulates this state only (PRD §11.3)</p>
+        <p class="line">You are with a membership specialist now. I am listening in for the follow-up.</p>
+        <p class="st on"><i class="dot"></i>Connected · context preserved</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-19 -->
+  <section class="sec">
+    <h2>C-19 Empty states <small>Home · Activity · per domain</small></h2>
+    <div class="specs">
+      <div class="spec empty">
+        <p class="sl" style="text-align:left">Home (new member)</p>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 10.5 12 4l7.5 6.5V20h-5.5v-5h-4v5H4.5Z"/></svg>
+        <p class="t">Start with one small thing.</p>
+        <p class="s">No fake data, no tour — the four starter tiles and the input bar.</p>
+      </div>
+      <div class="spec empty">
+        <p class="sl" style="text-align:left">Activity</p>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+        <p class="t">Nothing delegated yet.</p>
+        <p class="s">Every request you make becomes a record here, with its mandate and proof.</p>
+      </div>
+      <div class="spec empty">
+        <p class="sl" style="text-align:left">Groceries</p>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9.5h15l-1.7 7.6a2 2 0 0 1-2 1.6H8.2a2 2 0 0 1-2-1.6L4.5 9.5Z"/><path d="M8.5 9.5c.3-2.8 1.7-4.5 3.5-4.5s3.2 1.7 3.5 4.5"/></svg>
+        <p class="t">No grocery requests yet.</p>
+        <p class="s">Ask for this week's dinners and the plan, approval, and receipt all land here.</p>
+      </div>
+      <div class="spec empty">
+        <p class="sl" style="text-align:left">Travel</p>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3.5 3.8 10.8l6.1 2.3 2.3 6.1L21 3.5Z"/><path d="M9.9 13.1 21 3.5"/></svg>
+        <p class="t">No trips on the books.</p>
+        <p class="s">Say where you need to be; options and a recommendation come back.</p>
+      </div>
+      <div class="spec empty">
+        <p class="sl" style="text-align:left">Subscriptions</p>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 3.5V8h-4.5"/></svg>
+        <p class="t">No subscriptions found.</p>
+        <p class="s">Connect a payment source first; recurring charges appear after your first bill.</p>
+      </div>
+      <div class="spec empty">
+        <p class="sl" style="text-align:left">Bills</p>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="3.5" width="13" height="17" rx="2.5"/><path d="M9 8.5h6M9 12h6M9 15.5h3.5"/></svg>
+        <p class="t">No bills to watch.</p>
+        <p class="s">Add a provider and Varenne tracks due dates and variances, and asks before paying.</p>
+      </div>
+    </div>
+  </section>
+
+  <p class="note" style="margin-top:48px;border-top:1px solid var(--stone);padding-top:16px">Icons: one restrained line set, 1.5 stroke, rounded joins, labels on consequential actions. Domain glyphs: groceries, travel, subscriptions, bills. No sparkles, no chat bubbles, no robot heads, no shields as a mark.</p>
+</div>
+</body>
+</html>

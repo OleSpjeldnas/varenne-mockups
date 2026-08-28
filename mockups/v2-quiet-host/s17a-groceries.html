@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-17a · Groceries workspace · Varenne v2</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .pref-chip{display:inline-flex;align-items:center;height:32px;padding:0 12px;border-radius:16px;background:var(--bg);border:1px solid var(--border);font-size:13px;color:var(--text-primary);font-weight:500}
+  .routine-kv{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+  .routine-kv .rk{font-size:12px;color:var(--text-secondary);margin-bottom:2px}
+  .routine-kv .rv{font-size:14px;font-weight:600}
+</style>
+</head>
+<body>
+<div class="device"><div class="screen">
+
+  <div class="statusbar">
+    <span class="sb-time tn">9:41</span>
+    <span class="sb-icons">
+      <span class="sb-sig"><i></i><i></i><i></i><i></i></span>
+      <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 6.8a6.4 6.4 0 0 1 9 0"/><path d="M6.5 9.4a2.8 2.8 0 0 1 4 0"/></svg>
+      <span class="sb-batt"><i></i></span>
+    </span>
+  </div>
+
+  <div class="appbar">
+    <span class="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span>
+    <h1>Groceries</h1>
+    <span class="chip chip-grove">Standing routine</span>
+  </div>
+
+  <div class="content">
+
+    <!-- routine card (scenario F outcome) -->
+    <div class="section" style="margin-top:12px">
+      <div class="card">
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <span class="body" style="font-weight:600;font-size:17px">Weekly routine</span>
+          <span class="chip chip-moss"><span class="dot"></span>Active</span>
+        </div>
+        <div class="routine-kv">
+          <div><div class="rk">Cadence</div><div class="rv">Wednesdays</div></div>
+          <div><div class="rk">Budget</div><div class="rv tn">Under $120</div></div>
+          <div><div class="rk">Delivery</div><div class="rv tn">5:00–6:00 PM</div></div>
+        </div>
+        <div class="hairline"></div>
+        <p class="small">Ask only about protein changes. Pause or edit from here at any time.</p>
+        <div style="display:flex;gap:10px">
+          <button class="btn btn-secondary btn-sm">Pause routine</button>
+          <button class="btn btn-secondary btn-sm">Edit limits</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- this week's plan -->
+    <div class="section tight">
+      <div class="sec-h"><h2>This week</h2><a class="link" href="#">Edit plan</a></div>
+      <div class="pad">
+        <div class="card">
+          <div style="display:flex;align-items:center;gap:10px">
+            <span class="chip chip-graphite"><span class="dot"></span>Being handled</span>
+            <span class="small tn">Delivery today, 5:00–6:00 PM</span>
+          </div>
+          <div style="font-size:17px;font-weight:600">Four balanced dinners</div>
+          <div class="small">Standard prep · salmon, cod, chicken, and a vegetarian tray · household of 2</div>
+          <div class="hairline"></div>
+          <div class="kv"><span class="k">Maximum total</span><span class="v tn" style="font-weight:600">$120</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- dietary preferences + substitution rules -->
+    <div class="section tight">
+      <div class="sec-h"><h2>Preferences</h2></div>
+      <div class="pad" style="display:flex;gap:8px;flex-wrap:wrap">
+        <span class="pref-chip">Balanced meals</span>
+        <span class="pref-chip">Wednesday delivery</span>
+        <span class="pref-chip">Avoids the brand returned in July</span>
+      </div>
+      <div class="pad" style="margin-top:12px">
+        <div class="card">
+          <div class="blk-label">Substitution rules</div>
+          <div class="blk-list">
+            <div class="blk-li"><span class="mk" style="color:var(--moss)">✓</span><span>Equivalent produce and brand substitutions allowed</span></div>
+            <div class="blk-li"><span class="mk"></span><span>Primary proteins change only with your approval</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- filtered ledger -->
+    <div class="section tight" style="margin-bottom:32px">
+      <div class="sec-h"><h2>Grocery records</h2><a class="link" href="#">See all</a></div>
+      <div class="pad list">
+        <div class="cell"><span class="grow"><span class="body" style="font-weight:500">Groceries this week</span><span class="small" style="display:block">Today, 9:12 AM</span></span><span class="chip chip-graphite">Being handled</span><span class="tn" style="font-weight:600">$120</span></div>
+        <div class="cell"><span class="grow"><span class="body" style="font-weight:500">Groceries this week</span><span class="small" style="display:block">Sep 23 · cod week</span></span><span class="chip chip-moss">Confirmed</span><span class="tn" style="font-weight:600">$109.44</span></div>
+        <div class="cell"><span class="grow"><span class="body" style="font-weight:500">Four healthy dinners this week</span><span class="small" style="display:block">Sep 12–16</span></span><span class="chip chip-moss">Confirmed</span><span class="tn" style="font-weight:600">$114.82</span></div>
+        <div class="cell"><span class="grow"><span class="body" style="font-weight:500">Weekly groceries</span><span class="small" style="display:block">Sep 9</span></span><span class="chip chip-moss">Handled</span><span class="tn" style="font-weight:600">$121.37</span></div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="inputbar">
+    <span class="field"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Plan groceries for four dinners this week</span>
+    <span class="micbtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v2.5"/></svg></span>
+  </div>
+  <div class="home-indicator"><i></i></div>
+
+</div></div>
+<p class="frame-caption"><b>S-17a</b> · Groceries workspace · routine, plan, preferences, filtered records · Varenne v2 quiet host</p>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>X-6 · Price moved · Varenne v2</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .notice{display:flex;gap:10px;align-items:flex-start;background:var(--parchment);border-radius:12px;padding:12px 14px}
+</style>
+</head>
+<body>
+<div class="device"><div class="screen">
+
+  <div class="statusbar">
+    <span class="sb-time tn">9:41</span>
+    <span class="sb-icons">
+      <span class="sb-sig"><i></i><i></i><i></i><i></i></span>
+      <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 6.8a6.4 6.4 0 0 1 9 0"/><path d="M6.5 9.4a2.8 2.8 0 0 1 4 0"/></svg>
+      <span class="sb-batt"><i></i></span>
+    </span>
+  </div>
+
+  <div class="content">
+    <div style="padding:20px 20px 0">
+      <div class="cell">
+        <span class="glyph"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 21v-4.5H7a2 2 0 0 1-2-2V11l-1.8 1A1.6 1.6 0 0 1 1 10.6L6.5 4.4A3 3 0 0 1 9.1 3h5.8a3 3 0 0 1 2.6 1.4L23 10.6a1.6 1.6 0 0 1-2.2 2.3L19 11v3.5a2 2 0 0 1-2 2h-3.5V21Z"/></svg></span>
+        <span class="grow"><span class="body" style="font-weight:500">Zurich, Thursday to Sunday</span><span class="small" style="display:block">Recommended 6:10 PM · Swiss Business</span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- C-05 re-rendered with the current truth -->
+  <div class="scrim"></div>
+  <section class="sheet" role="dialog" aria-label="Authorization sheet, price changed">
+    <div class="grabber"></div>
+
+    <h2 class="c05-title">Ready to book</h2>
+    <p class="c05-outcome">New York to Zurich, Thursday, September 17, returning Sunday, September 20. Swiss Business.</p>
+
+    <!-- one-line notice: the member authorizes the current total -->
+    <div class="c05-block first" style="padding-top:12px">
+      <div class="notice">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 auto;margin-top:1px"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v4.5M12 16h.01"/></svg>
+        <p style="font-size:14px;line-height:1.45;color:var(--graphite)">The fare changed since the recommendation: <b class="tn" style="color:var(--ink)">$112 more</b>. This sheet shows the current total.</p>
+      </div>
+      <div class="blk-label" style="margin-top:12px">Maximum total</div>
+      <div class="c05-max-amount tn">$4,530</div>
+      <div class="c05-max-sub">Still within the $4,800 you set. No new approval is needed unless the total passes it.</div>
+    </div>
+
+    <div class="c05-block">
+      <div class="blk-label">Payment</div>
+      <div class="pay-row">
+        <span class="cardart">AMEX</span>
+        <div style="font-size:15px;font-weight:500">Amex Platinum ending 1005</div>
+      </div>
+    </div>
+    <div class="c05-block">
+      <div class="blk-label">Allowed without asking</div>
+      <div class="blk-list">
+        <div class="blk-li"><span class="mk"></span><span>Seat selection within the booked cabin</span></div>
+      </div>
+    </div>
+    <div class="c05-block sep-strong">
+      <div class="blk-label" style="color:var(--grove)">Will ask before</div>
+      <div class="blk-list">
+        <div class="blk-li"><span class="mk"></span><span>Changing airline, cabin, dates, or total</span></div>
+      </div>
+    </div>
+    <div class="c05-block">
+      <div class="blk-label">Duration</div>
+      <div class="blk-val">One-time authorization. Expires in 24 hours.</div>
+    </div>
+    <div class="c05-block">
+      <div class="protection">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--grove)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m8.6 12.2 2.3 2.3 4.5-4.7"/></svg>
+        <span class="p-txt">Protected purchase — covered up to the authorized total</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+      </div>
+      <div class="marker">[pending partner/legal]</div>
+    </div>
+
+    <div class="c05-actions">
+      <button class="btn btn-secondary">Edit</button>
+      <button class="btn btn-primary" aria-label="Delegate: authorize up to four thousand five hundred thirty dollars, expires in 24 hours">Delegate</button>
+    </div>
+    <div class="auth-note">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><circle cx="12" cy="10.5" r="2.2"/><path d="M8.4 15.6a4 4 0 0 1 7.2 0"/></svg>
+      Confirmed with Face ID
+    </div>
+  </section>
+
+</div></div>
+<p class="frame-caption"><b>X-6</b> · Price moved between recommendation and authorization · sheet re-renders the current truth · Varenne v2 quiet host</p>
+</body>
+</html>

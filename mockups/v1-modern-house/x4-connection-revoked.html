@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varenne — X-4 Connection revoked mid-routine</title>
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body class="page">
+<p class="artifact-label">X-4 · Connection revoked mid-routine (§11.1) · routine pauses · one-tap reconnect via C-17</p>
+<div class="phone">
+  <div class="statusbar">
+    <span class="sb-time num">9:41</span>
+    <span class="sb-icons">
+      <svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 10.5V8.2"/><path d="M6.2 10.5V6"/><path d="M10.9 10.5V3.8"/><path d="M15.6 10.5V1.6"/></svg>
+      <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.6a10.4 10.4 0 0 1 14 0"/><path d="M4.2 7.3a6.6 6.6 0 0 1 8.6 0"/><path d="M6.9 9.9a2.9 2.9 0 0 1 3.2 0"/></svg>
+      <svg width="26" height="12" viewBox="0 0 26 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3.2" stroke="currentColor" opacity="0.4"/><rect x="2" y="2" width="15" height="7" rx="1.8" fill="currentColor"/><path d="M23.5 4.2v3.6a2 2 0 0 0 0-3.6Z" fill="currentColor" opacity="0.4"/></svg>
+    </span>
+  </div>
+
+  <div class="content">
+    <div class="scroll" style="padding:24px 20px 0;">
+      <p class="caption">Home · needs your attention</p>
+
+      <!-- attention slot: Brick, the only place it appears on Home -->
+      <div class="card-white" style="margin-top:14px; padding:18px 20px;">
+        <span class="chip st-attention"><span class="dot"></span>Needs attention</span>
+        <h1 class="h-card" style="font-size: var(--fs-body); margin-top:10px;">The Whole Foods connection was revoked.</h1>
+        <p class="body-secondary" style="margin-top:6px;">The weekly routine is paused. Nothing was ordered and nothing will be until you reconnect or choose another store.</p>
+        <div style="display:flex; flex-direction:column; gap:10px; margin-top:16px;">
+          <button class="btn btn-primary btn-block" aria-label="Reconnect Whole Foods with Face ID, same limits as before">Reconnect Whole Foods</button>
+          <button class="btn btn-secondary btn-block" style="min-height:44px;" aria-label="Pause the routine until you choose">Keep the routine paused</button>
+        </div>
+      </div>
+
+      <div class="card tight" style="margin-top:16px; padding:14px 18px;">
+        <p class="label">Routine, paused</p>
+        <p class="caption num" style="margin-top:6px;">Weekly groceries · Wednesdays · under $120 · next run September 23</p>
+        <p class="caption" style="margin-top:4px;">Reconnecting restores the same limits. Nothing is re-authorized silently.</p>
+      </div>
+
+      <div class="card tight" style="margin-top:16px; padding:14px 18px;">
+        <p class="label">Record</p>
+        <p class="caption" style="margin-top:6px;">The pause, the reason, and any reconnection are timestamped in Activity.</p>
+      </div>
+      <div style="height:12px;"></div>
+    </div>
+    <div class="home-indicator" style="margin:4px auto 6px; width:120px; height:4px;"></div>
+  </div>
+</div>
+</body>
+</html>

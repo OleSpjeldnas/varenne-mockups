@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-17a · Groceries — Varenne v5</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .plan{display:flex;flex-direction:column;gap:9px}
+  .plan-row{display:flex;justify-content:space-between;gap:16px;font-size:14px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .rule{display:flex;gap:9px;align-items:flex-start;font-size:13px;line-height:1.4;padding:7px 0}
+  .rule + .rule{border-top:1px solid var(--border)}
+</style>
+</head>
+<body>
+<main class="page">
+  <div class="frame-row">
+
+    <!-- 1 · workspace -->
+    <figure class="frame">
+    <div class="device" role="img" aria-label="Groceries workspace. Standing routine, level 4. This week's plan: four balanced dinners, delivery today 5 to 6 PM. Routine: weekly, under 120 dollars, Wednesdays, ask before protein changes. Recent orders listed.">
+      <div class="island"></div>
+      <div class="statusbar">
+        <span class="num">4:41 PM</span>
+        <span class="sb-icons" aria-hidden="true">
+          <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1.5 10.5v-2M5.5 10.5v-4M9.5 10.5v-6M13.5 10.5v-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M2 4.6a9.4 9.4 0 0 1 12 0M4.4 7a5.8 5.8 0 0 1 7.2 0M6.8 9.4a2.2 2.2 0 0 1 2.4 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="8" cy="10.6" r="1" fill="currentColor"/></svg>
+          <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="0.75" width="20.5" height="10.5" rx="3" stroke="currentColor" stroke-width="1.2" opacity="0.45"/><rect x="2.5" y="2.5" width="13" height="7" rx="1.6" fill="currentColor"/><path d="M23 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" opacity="0.45"/></svg>
+        </span>
+      </div>
+
+      <div class="nav">
+        <button class="nav-btn" aria-label="Back to Home">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg>
+          <span>Home</span>
+        </button>
+        <span></span>
+        <button class="nav-compact-entry" aria-label="Ask the concierge">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12h15M12 4.5v15"/></svg>
+        </button>
+      </div>
+
+      <div class="content scroll" style="top:102px;bottom:0">
+        <div style="padding-top:6px" class="flex items gap10">
+          <h1 style="font-size:26px;font-weight:700;letter-spacing:-.015em;flex:1">Groceries</h1>
+          <span class="level-chip num">Level 4 · Standing routine</span>
+        </div>
+
+        <!-- this week's plan -->
+        <section style="margin-top:22px">
+          <p class="sec-t" style="padding:0 4px 8px;font-size:12px;font-weight:600;color:var(--graphite)">This week's plan</p>
+          <div class="card white">
+            <div class="plan">
+              <div class="plan-row"><span class="muted">Plan</span><span style="font-weight:600">Four balanced dinners</span></div>
+              <div class="plan-row"><span class="muted">Delivery</span><span class="num" style="font-weight:600">Today, 5:00–6:00 PM</span></div>
+              <div class="plan-row"><span class="muted">Status</span><span class="chip chip-graphite">Being handled</span></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- routine card -->
+        <section style="margin-top:24px">
+          <p class="sec-t" style="padding:0 4px 8px;font-size:12px;font-weight:600;color:var(--graphite)">Routine</p>
+          <div class="card">
+            <div class="flex items gap10">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="color:var(--grove);flex:none"><path d="M12 5.5v4M12 5.5l2-2M12 5.5l-2-2"/><circle cx="12" cy="14.5" r="5.5"/><path d="M12 12v2.5l1.8 1.2"/></svg>
+              <div style="flex:1">
+                <div style="font-size:15px;font-weight:600">Weekly groceries</div>
+                <div class="row-sub num">Every Wednesday · under $120 · 5:00–6:00 PM</div>
+              </div>
+            </div>
+            <div class="rule" style="margin-top:10px;padding-top:10px;border-top:1px solid var(--border)">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px;color:var(--amber)"><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3"/><circle cx="12" cy="12" r="4.5"/></svg>
+              <span>Asks only about protein changes; everything else follows your usual.</span>
+            </div>
+            <p class="row-sub" style="margin-top:10px;border-top:1px solid var(--border);padding-top:10px;line-height:1.45">Formed Oct 7, after your fourth weekly order: &ldquo;Make this a weekly routine? I&rsquo;ll handle it every Wednesday under $120 and ask only about protein changes.&rdquo;</p>
+            <div class="btn-row" style="margin-top:12px">
+              <button class="btn btn-secondary" style="min-height:44px;font-size:13.5px;padding:9px 14px" aria-label="Pause the weekly routine">Pause</button>
+              <button class="btn btn-secondary" style="min-height:44px;font-size:13.5px;padding:9px 14px" aria-label="Edit the routine limits">Edit limits</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- preferences + substitution rules -->
+        <section style="margin-top:24px">
+          <p class="sec-t" style="padding:0 4px 8px;font-size:12px;font-weight:600;color:var(--graphite)">Preferences &amp; substitutions</p>
+          <div class="card tight">
+            <div class="chips" style="padding:4px 0 12px">
+              <span class="chip chip-quiet">Balanced meals</span>
+              <span class="chip chip-quiet">Household of 2</span>
+              <span class="chip chip-quiet">Wednesday 5–6 PM</span>
+            </div>
+            <div class="rule" style="border-top:1px solid var(--border);padding-top:10px">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px;color:var(--moss)"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg>
+              <span>Equivalent produce and brand substitutions are allowed.</span>
+            </div>
+            <div class="rule">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="flex:none;margin-top:2px"><path d="M6 6l12 12M18 6L6 18"/></svg>
+              <span class="muted">Protein changes always ask first.</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- filtered ledger -->
+        <section style="margin-top:24px;margin-bottom:24px">
+          <div class="sec-h"><span class="sec-t">Grocery records</span><span class="sec-link">See all</span></div>
+          <div class="card tight" style="padding:2px 16px">
+            <div class="ledger-row">
+              <span class="lr-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9.5h15L18 20H6L4.5 9.5z"/><path d="M8.5 9.5 12 4l3.5 5.5"/></svg></span>
+              <div class="lr-main"><div class="lr-title">Weekly groceries — four dinners</div><span class="chip chip-graphite" style="margin-top:4px">Being handled</span></div>
+              <div class="lr-end"><div class="lr-amt num">$120</div><div class="lr-date">Today</div></div>
+            </div>
+            <div class="ledger-row">
+              <span class="lr-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9.5h15L18 20H6L4.5 9.5z"/><path d="M8.5 9.5 12 4l3.5 5.5"/></svg></span>
+              <div class="lr-main"><div class="lr-title">Weekly groceries — four dinners</div><span class="chip chip-moss" style="margin-top:4px">Delivered</span></div>
+              <div class="lr-end"><div class="lr-amt num">$118.06</div><div class="lr-date">Oct 21</div></div>
+            </div>
+            <div class="ledger-row">
+              <span class="lr-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9.5h15L18 20H6L4.5 9.5z"/><path d="M8.5 9.5 12 4l3.5 5.5"/></svg></span>
+              <div class="lr-main"><div class="lr-title">Weekly groceries — four dinners</div><span class="chip chip-moss" style="margin-top:4px">Delivered</span></div>
+              <div class="lr-end"><div class="lr-amt num">$122.15</div><div class="lr-date">Oct 14</div></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+    <figcaption class="plate"><b>S-17a · Groceries workspace</b> · Wednesday, Oct 28 · same ledger rows, same grammar as Activity · one-time grocery C-05 lives in s08, routine sheet right</figcaption>
+    </figure>
+
+    <!-- 2 · routine authorization sheet (scenario F beat 4: C-05, type: standing, Level 3→4 per PRD §9.7 / BB §9.6) -->
+    <figure class="frame">
+      <div class="device" role="img" aria-label="Routine authorization. Make this a weekly routine: every Wednesday under 120 dollars, ask before protein changes. Maximum total 120 dollars each week. Standing routine, level 3 to 4.">
+        <div class="island"></div>
+        <div class="statusbar">
+          <span class="num">6:08 PM</span>
+          <span class="sb-icons" aria-hidden="true">
+            <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1.5 10.5v-2M5.5 10.5v-4M9.5 10.5v-6M13.5 10.5v-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M2 4.6a9.4 9.4 0 0 1 12 0M4.4 7a5.8 5.8 0 0 1 7.2 0M6.8 9.4a2.2 2.2 0 0 1 2.4 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="8" cy="10.6" r="1" fill="currentColor"/></svg>
+            <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="0.75" width="20.5" height="10.5" rx="3" stroke="currentColor" stroke-width="1.2" opacity="0.45"/><rect x="2.5" y="2.5" width="13" height="7" rx="1.6" fill="currentColor"/><path d="M23 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" opacity="0.45"/></svg>
+          </span>
+        </div>
+
+        <div class="content" style="padding-top:22px;opacity:.9">
+          <p class="muted num" style="font-size:12.5px;font-weight:600">Wednesday, October 7</p>
+          <h1 style="font-size:23px;font-weight:700;margin-top:2px">Groceries delivered</h1>
+        </div>
+
+        <div class="scrim"></div>
+        <!-- C-05, type: standing — the routine variant of §7.5 block 7 -->
+        <section class="sheet" aria-label="Routine authorization sheet">
+          <div class="sheet-grab"></div>
+          <div class="sheet-brand wordmark">Varenne</div>
+
+          <h1 class="sheet-title">Authorize the weekly routine</h1>
+          <p class="sheet-sub num">Your usual groceries, every Wednesday.</p>
+
+          <div class="a-block" data-block="3">
+            <div class="a-label">Maximum total</div>
+            <div class="flex items gap12">
+              <span class="a-amount num">$120</span>
+              <span class="muted" style="font-size:12.5px;line-height:1.35">Each week.<br>A cap, not a charge.</span>
+            </div>
+          </div>
+
+          <div class="a-block" data-block="4">
+            <div class="a-label">Payment</div>
+            <div class="pay-row">
+              <span class="cardart amex" aria-hidden="true"><span class="ca-t">PLATINUM</span></span>
+              <span class="a-value"><b>Amex Platinum ending 1005</b></span>
+            </div>
+          </div>
+
+          <div class="a-block" data-block="5">
+            <div class="a-label">Allowed without asking</div>
+            <ul class="a-list">
+              <li><svg class="l-ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg><span>Equivalent produce and brand substitutions.</span></li>
+              <li><svg class="l-ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg><span>The usual four-dinner structure.</span></li>
+            </ul>
+          </div>
+
+          <div class="a-block a-sep" data-block="6">
+            <div class="a-label">Will ask before</div>
+            <ul class="a-list">
+              <li><svg class="l-ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3"/><circle cx="12" cy="12" r="4.5"/></svg><span>Changing primary proteins.</span></li>
+              <li><svg class="l-ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3"/><circle cx="12" cy="12" r="4.5"/></svg><span>Any weekly total above <span class="num">$120</span>.</span></li>
+            </ul>
+          </div>
+
+          <div class="a-block" data-block="7">
+            <div class="a-label">Duration</div>
+            <div class="a-value num">Standing routine — every Wednesday. Ask before protein changes.</div>
+            <div class="a-value muted num" style="font-size:12.5px;line-height:1.4;margin-top:3px">Groceries moves to Level 4 — repeats a known task, subject to exception rules.</div>
+          </div>
+
+          <div class="a-block" data-block="8">
+            <div class="flex items gap10">
+              <svg class="l-ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="color:var(--graphite);flex:none"><path d="M12 3.5l7 2.8v5.4c0 4.4-2.9 7.4-7 8.8-4.1-1.4-7-4.4-7-8.8V6.3l7-2.8z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg>
+              <span class="a-value" style="flex:1">Protected purchase — covered up to the authorized total <span class="tag-pending">pending partner/legal</span></span>
+              <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg>
+            </div>
+          </div>
+
+          <div class="sheet-actions" data-block="9">
+            <button class="btn btn-secondary" aria-label="Not now — keep one-time weekly approvals">Not now</button>
+            <button class="btn btn-primary" aria-label="Delegate: repeat groceries every Wednesday under $120, ask before protein changes. Confirms with Face ID.">
+              Delegate
+              <svg class="faceid-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M9 10v1.5M15 10v1.5M9.5 15.2c1.4 1.2 3.6 1.2 5 0"/></svg>
+            </button>
+          </div>
+        </section>
+      </div>
+      <figcaption class="plate"><b>Routine authorization (C-05 in s17a)</b> · scenario F step 4 — Wednesday, Oct 7, 6:08 PM · standing cadence in block 7, Level 3→4 language per PRD §9.7 / BB §9.6</figcaption>
+    </figure>
+
+  </div>
+  <p class="plate"><b>S-17a · Groceries workspace + routine sheet</b> · scenario A takes 7 beats; by scenario F the same request is one tap — then the routine itself becomes a standing authorization</p>
+</main>
+</body>
+</html>

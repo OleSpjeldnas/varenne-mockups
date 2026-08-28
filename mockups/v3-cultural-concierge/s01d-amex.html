@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-01d · Continue with American Express — Varenne</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  /* Equal-confidence partner lockup (BB §10.5). Final Amex lockup art is a partner
+     deliverable; this mock uses a typographic lockup on a shared surface. */
+  .lockup { display:flex; align-items:center; justify-content:center; gap:14px; padding:26px 0; }
+  .lockup .house { font-size:21px; font-weight:700; letter-spacing:-0.015em; }
+  .lockup .amp { color:var(--text-secondary); font-size:15px; font-weight:430; }
+  .lockup .partner { font-size:15px; font-weight:560; letter-spacing:0.02em; border:1px solid var(--border); border-radius:6px; padding:6px 10px; }
+</style>
+</head>
+<body>
+<main class="page">
+  <section class="device" aria-label="Onboarding, screen 4 of 5">
+    <div class="screen">
+      <div class="statusbar"><span class="sb-time">9:41</span><span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.7" y="5" width="3" height="7" rx="1"/><rect x="9.4" y="2.5" width="3" height="9.5" rx="1"/><rect x="14.1" y="0" width="3" height="12" rx="1"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0113 0"/><path d="M4 7a6 6 0 018 0"/><path d="M6.6 9.6a2.6 2.6 0 012.8 0"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="currentColor" opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="2" fill="currentColor"/><rect x="22.7" y="3.5" width="2" height="5" rx="1" fill="currentColor" opacity="0.4"/></svg>
+      </span></div>
+      <div class="island"></div>
+
+      <div class="content" style="top:59px; bottom:34px; padding:28px 20px 0; overflow:hidden;">
+        <p class="section-label">Step 4 of 5</p>
+        <h1 class="d2 mt8" style="font-size:34px;">Continue with American&nbsp;Express</h1>
+
+        <div class="card mt24" style="padding:8px 20px 4px;">
+          <div class="lockup">
+            <span class="wordmark house">Varenne</span>
+            <span class="amp">×</span>
+            <span class="partner">American Express</span>
+          </div>
+          <hr class="divider" style="margin:0 0 14px;">
+          <p class="body-s" style="padding-bottom:16px;">Securely connect your account to add an eligible card and prefill the details you choose to share.</p>
+        </div>
+
+        <div class="list mt16">
+          <div class="list-row"><div class="grow"><p class="row-title">Shared now</p><p class="row-sub">Name, email, eligible cards, billing address</p></div></div>
+          <div class="list-row"><div class="grow"><p class="row-title">Never shared</p><p class="row-sub">Your American Express password</p></div></div>
+        </div>
+
+        <p class="micro mt16">Skip this and connect later. Amex appears only at trust moments, and payment authority always follows the limits you set.</p>
+
+        <div style="position:absolute; left:20px; right:20px; bottom:24px;">
+          <button class="btn btn-primary">Continue with American Express</button>
+          <button class="btn btn-quiet mt8">Set up without Amex</button>
+        </div>
+      </div>
+
+      <div class="home-indicator"></div>
+    </div>
+  </section>
+  <p class="page-caption">S-01d · Onboarding 4, copy verbatim BB §11.3 · equal-confidence lockup per BB §10.5</p>
+</main>
+</body>
+</html>

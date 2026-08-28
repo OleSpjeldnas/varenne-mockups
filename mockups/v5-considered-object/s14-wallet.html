@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-14 · Wallet — Varenne v5</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .sec{margin-top:24px}
+  .w-sec-t{font-size:12px;font-weight:600;color:var(--graphite);letter-spacing:.02em;padding:0 4px 8px}
+  .instr{display:flex;gap:13px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-card);padding:16px 18px}
+  .instr .cardart{width:52px;height:35px}
+  .mem-row{display:flex;align-items:center;gap:10px;padding:9px 4px;min-height:44px}
+  .mem-row + .mem-row{border-top:1px solid var(--border)}
+  .del{width:44px;height:44px;flex:none;display:grid;place-items:center;color:var(--graphite);border:1px solid var(--border);border-radius:14px;background:var(--white)}
+</style>
+</head>
+<body>
+<main class="page">
+  <figure class="frame">
+    <div class="device" role="img" aria-label="Wallet. Payment: Amex Platinum ending 1005, cannot access your password, payment authority follows the limits you set. Identity verified via American Express, address on West 20th Street. Connections: Whole Foods. Limits: groceries level 4, others level 2. Household: Jordan Morgan. Privacy and memory: preferences with delete.">
+      <div class="island"></div>
+      <div class="statusbar">
+        <span class="num">4:41 PM</span>
+        <span class="sb-icons" aria-hidden="true">
+          <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1.5 10.5v-2M5.5 10.5v-4M9.5 10.5v-6M13.5 10.5v-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M2 4.6a9.4 9.4 0 0 1 12 0M4.4 7a5.8 5.8 0 0 1 7.2 0M6.8 9.4a2.2 2.2 0 0 1 2.4 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="8" cy="10.6" r="1" fill="currentColor"/></svg>
+          <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="0.75" width="20.5" height="10.5" rx="3" stroke="currentColor" stroke-width="1.2" opacity="0.45"/><rect x="2.5" y="2.5" width="13" height="7" rx="1.6" fill="currentColor"/><path d="M23 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" opacity="0.45"/></svg>
+        </span>
+      </div>
+
+      <div class="nav">
+        <span></span>
+        <span class="nav-title-c" style="font-size:22px;font-weight:700;position:static;transform:none">Wallet</span>
+        <button class="nav-compact-entry" aria-label="Ask the concierge">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12h15M12 4.5v15"/></svg>
+        </button>
+      </div>
+
+      <div class="content scroll" style="top:102px;bottom:84px">
+        <!-- 1 · Payment (C-12 + BB §10.7 trust copy, verbatim) -->
+        <section class="sec" style="margin-top:6px">
+          <p class="w-sec-t">Payment</p>
+          <div class="instr">
+            <span class="cardart amex" aria-hidden="true"><span class="ca-t">PLATINUM</span></span>
+            <div style="flex:1">
+              <div style="font-size:15px;font-weight:600">Amex Platinum ending 1005</div>
+              <div class="row-sub" style="margin-top:2px">Cannot access your password. Payment authority follows the limits you set.</div>
+            </div>
+            <span class="chip chip-moss">Tokenized</span>
+          </div>
+        </section>
+
+        <!-- 2 · Identity & addresses -->
+        <section class="sec">
+          <p class="w-sec-t">Identity &amp; addresses</p>
+          <div class="card tight" style="padding:4px 16px">
+            <div class="row" style="padding:9px 0">
+              <span class="row-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20.5c.6-3.8 3.7-6 7.5-6s6.9 2.2 7.5 6"/></svg></span>
+              <div class="row-main">
+                <div class="row-title">Alex Morgan</div>
+                <div class="row-sub">Verified via American Express</div>
+              </div>
+              <span class="chip chip-quiet">Verified</span>
+            </div>
+            <div class="row" style="padding:9px 0">
+              <span class="row-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+              <div class="row-main"><div class="row-title">412 West 20th Street, Apt 5B</div></div>
+              <span class="row-sub">Default</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3 · Connections (C-11) -->
+        <section class="sec">
+          <p class="w-sec-t">Connections</p>
+          <div class="card tight">
+            <div class="row" style="padding:2px 0 8px">
+              <div class="row-main"><div class="row-title">Whole Foods</div></div>
+              <span class="chip chip-moss">Active</span>
+            </div>
+            <div class="conn-can"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px;color:var(--moss)"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg><span>Can place weekly grocery orders under $150</span></div>
+            <div class="conn-cannot" style="margin-top:6px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="flex:none;margin-top:3px"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Must ask before premium substitutions</span></div>
+            <p class="prov" style="margin-top:8px">Last used today</p>
+          </div>
+        </section>
+
+        <!-- 4 · Limits & approvals -->
+        <section class="sec">
+          <p class="w-sec-t">Limits &amp; approvals</p>
+          <div class="card tight" style="padding:4px 16px">
+            <div class="row" style="padding:10px 0">
+              <span class="row-ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9.5h15L18 20H6L4.5 9.5z"/><path d="M8.5 9.5 12 4l3.5 5.5"/></svg></span>
+              <div class="row-main"><div class="row-title">Groceries</div><div class="row-sub num">Level 4 · weekly under $120</div></div>
+              <svg class="chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg>
+            </div>
+            <div class="row" style="padding:10px 0">
+              <div class="row-main"><div class="row-title">Travel · Subscriptions · Bills</div><div class="row-sub">Level 2 · one-time authorizations</div></div>
+              <svg class="chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5 · Household -->
+        <section class="sec">
+          <p class="w-sec-t">Household</p>
+          <div class="card tight" style="padding:4px 16px">
+            <div class="row" style="padding:9px 0">
+              <span class="row-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="3.2"/><path d="M3 20c.5-3.4 2.9-5.2 6-5.2s5.5 1.8 6 5.2"/><circle cx="16.5" cy="9.5" r="2.4"/><path d="M15.5 14.9c2.6.2 4.6 1.8 5 5.1"/></svg></span>
+              <div class="row-main"><div class="row-title">Jordan Morgan</div><div class="row-sub num">Approval rights set by Alex · up to $200</div></div>
+              <span class="chip chip-quiet">Member</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6 · Privacy & memory -->
+        <section class="sec">
+          <p class="w-sec-t">Privacy &amp; memory</p>
+          <div class="card tight" style="padding:4px 16px">
+            <div class="mem-row">
+              <span style="flex:1;font-size:14px">Prefers balanced meals</span>
+              <button class="del" aria-label="Delete preference: prefers balanced meals"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+            </div>
+            <div class="mem-row">
+              <span style="flex:1;font-size:14px">Wednesday delivery, 5–6 PM</span>
+              <button class="del" aria-label="Delete preference: Wednesday delivery"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+            </div>
+            <div class="mem-row">
+              <span style="flex:1;font-size:14px">Prefers nonstop flights</span>
+              <button class="del" aria-label="Delete preference: prefers nonstop flights"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+            </div>
+            <div class="mem-row">
+              <span style="flex:1;font-size:14px">Avoids the brand returned in July</span>
+              <button class="del" aria-label="Delete preference: avoids the brand returned in July"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="tabbar">
+        <div class="tab">
+          <span class="t-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5.5v-6h-5v6H4v-9z"/></svg></span>
+          <span class="t-lb">Home</span>
+        </div>
+        <div class="tab">
+          <span class="t-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.5h15M4.5 12h15M4.5 17.5h9"/></svg></span>
+          <span class="t-lb">Activity</span>
+        </div>
+        <div class="tab active">
+          <span class="t-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18M15.5 14.5h2"/></svg></span>
+          <span class="t-lb">Wallet</span>
+        </div>
+      </div>
+    </div>
+    <figcaption class="plate"><b>S-14 · Wallet overview</b> · §7.10 sections 1–6 · Amex trust copy verbatim BB §10.7 · Groceries at level 4 since the routine formed Oct 7 (scenario F) · household approval rights are display-only in this demo</figcaption>
+  </figure>
+</main>
+</body>
+</html>

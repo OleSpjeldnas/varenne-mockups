@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-17b · Travel workspace · Varenne v2</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .opt-card{background:var(--surface);border-radius:16px;padding:16px;display:grid;gap:8px;border:1px solid transparent}
+  .opt-card.recommended{background:var(--white);border:1.5px solid var(--grove)}
+  .oc-times{display:flex;align-items:baseline;gap:8px}
+  .oc-time{font-size:22px;font-weight:700;letter-spacing:-.01em}
+  .oc-dir{font-size:13px;color:var(--text-secondary)}
+  .oc-meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--text-secondary)}
+  .oc-price{font-size:17px;font-weight:700}
+  .oc-reason{display:flex;gap:7px;align-items:flex-start;font-size:13px;line-height:1.4;color:var(--grove);font-weight:500}
+  .seg{display:flex;gap:6px;align-items:center;font-size:13px;color:var(--text-secondary)}
+</style>
+</head>
+<body>
+<div class="device"><div class="screen">
+
+  <div class="statusbar">
+    <span class="sb-time tn">9:41</span>
+    <span class="sb-icons">
+      <span class="sb-sig"><i></i><i></i><i></i><i></i></span>
+      <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 6.8a6.4 6.4 0 0 1 9 0"/><path d="M6.5 9.4a2.8 2.8 0 0 1 4 0"/></svg>
+      <span class="sb-batt"><i></i></span>
+    </span>
+  </div>
+
+  <div class="appbar">
+    <span class="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span>
+    <h1>Travel</h1>
+    <span class="chip chip-quiet">One-time</span>
+  </div>
+
+  <div class="content">
+
+    <!-- upcoming / recent itinerary -->
+    <div class="section" style="margin-top:12px">
+      <div class="sec-h"><h2>Trips</h2></div>
+      <div class="pad">
+        <div class="card">
+          <div style="display:flex;align-items:center;gap:10px">
+            <span class="glyph"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 21v-4.5H7a2 2 0 0 1-2-2V11l-1.8 1A1.6 1.6 0 0 1 1 10.6L6.5 4.4A3 3 0 0 1 9.1 3h5.8a3 3 0 0 1 2.6 1.4L23 10.6a1.6 1.6 0 0 1-2.2 2.3L19 11v3.5a2 2 0 0 1-2 2h-3.5V21Z"/></svg></span>
+            <span class="body" style="font-weight:600">Zurich</span>
+            <span class="chip chip-moss">Booked</span>
+          </div>
+          <div class="seg">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12.5h4l2.5 5 5-11 2.5 6h5"/></svg>
+            <span class="tn">Sep 17–20 · JFK → ZRH · Swiss Business · $4,418</span>
+          </div>
+          <div class="hairline"></div>
+          <div style="font-size:22px;font-weight:700;color:var(--moss)">Booked.</div>
+          <p class="small">Your itinerary, seats, fare terms, and receipt are in Activity. I will watch for schedule changes.</p>
+          <p class="body" style="color:var(--moss);font-weight:600"><span class="tn">$4,418</span> paid · <span class="tn">$382</span> under your maximum</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- traveler profile + loyalty -->
+    <div class="section tight">
+      <div class="sec-h"><h2>Traveler</h2></div>
+      <div class="pad list">
+        <div class="cell">
+          <span class="glyph"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5.5 19.5a6.5 6.5 0 0 1 13 0"/></svg></span>
+          <span class="grow"><span class="body">Alex Morgan</span><span class="small" style="display:block">Nonstop preferred · aisle seat · passport on file</span></span>
+        </div>
+        <div class="cell">
+          <span class="glyph"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="6" width="17" height="13" rx="2.5"/><path d="M3.5 10h17"/></svg></span>
+          <span class="grow"><span class="body">United MileagePlus</span><span class="small" style="display:block">Connected · Premier Gold · last used yesterday</span></span>
+        </div>
+        <div class="cell">
+          <span class="glyph"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 8.5V12l2.5 1.8"/></svg></span>
+          <span class="grow"><span class="body">Fare watch</span><span class="small" style="display:block">New York ⇄ Zurich, December · watching</span></span>
+        </div>
+      </div>
+      <div class="pad" style="margin-top:12px">
+        <p class="small">No disruptions being monitored.</p>
+      </div>
+    </div>
+
+    <!-- ===== the prepared recommendation (scenario B, C-03) ===== -->
+    <div class="section tight">
+      <div class="sec-h"><h2>Zurich, Sep 17–20</h2><span class="small">3 nonstop options</span></div>
+      <div class="pad">
+        <p class="body" style="margin-bottom:14px">I found three nonstop options. I recommend the 6:10 PM departure: it is the best schedule and remains changeable.</p>
+
+        <!-- recommended first, visually distinguished (C-03 recommended) -->
+        <div class="opt-card recommended" style="margin-bottom:10px">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px">
+            <div class="oc-times"><span class="oc-time tn">6:10 PM</span><span class="oc-dir">JFK → ZRH</span></div>
+            <span class="oc-price tn">$1,184</span>
+          </div>
+          <div class="oc-meta">
+            <span>Swiss</span><span>Business</span><span>Nonstop</span><span>Arrives 8:05 AM</span><span>Refundable · changeable</span>
+          </div>
+          <div class="oc-reason">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 auto;margin-top:1px"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+            <span>Best schedule, remains changeable</span>
+          </div>
+        </div>
+
+        <div class="opt-card" style="margin-bottom:10px">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px">
+            <div class="oc-times"><span class="oc-time tn">9:55 PM</span><span class="oc-dir">JFK → ZRH</span></div>
+            <span class="oc-price tn">$1,246</span>
+          </div>
+          <div class="oc-meta">
+            <span>Swiss</span><span>Business</span><span>Nonstop</span><span>Arrives 11:20 AM</span><span>Nonrefundable</span>
+          </div>
+        </div>
+
+        <div class="opt-card">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px">
+            <div class="oc-times"><span class="oc-time tn">5:30 PM</span><span class="oc-dir">EWR → ZRH</span></div>
+            <span class="oc-price tn">$1,092</span>
+          </div>
+          <div class="oc-meta">
+            <span>United</span><span>Business</span><span>Nonstop</span><span>Arrives 7:35 AM</span><span>Changeable for a fee</span>
+          </div>
+        </div>
+
+        <button class="btn btn-primary" style="margin-top:16px">Continue</button>
+        <p class="small" style="text-align:center;margin-top:10px">Review the full mandate before anything is booked.</p>
+      </div>
+    </div>
+
+    <!-- ===== travel C-05 sheet (structurally identical, nine blocks) ===== -->
+    <div class="section tight" style="margin-bottom:32px">
+      <div class="sec-h"><h2>Authorization</h2><span class="small">BB §11.5</span></div>
+      <div class="pad">
+        <div style="background:var(--white);border-radius:20px;box-shadow:var(--shadow-modal);padding:6px 20px 18px">
+          <div class="grabber"></div>
+          <h3 class="c05-title" style="font-size:20px">Ready to book</h3>
+          <p class="c05-outcome">New York to Zurich, Thursday, September 17, returning Sunday, September 20. Swiss Business.</p>
+          <div class="c05-block first">
+            <div class="blk-label">Maximum total</div>
+            <div class="c05-max-amount tn">$4,800</div>
+            <div class="c05-max-sub">The most that can be spent on this trip.</div>
+          </div>
+          <div class="c05-block">
+            <div class="blk-label">Payment</div>
+            <div class="pay-row">
+              <span class="cardart">AMEX</span>
+              <div style="font-size:15px;font-weight:500">Amex Platinum ending 1005</div>
+            </div>
+          </div>
+          <div class="c05-block">
+            <div class="blk-label">Allowed without asking</div>
+            <div class="blk-list">
+              <div class="blk-li"><span class="mk"></span><span>Seat selection within the booked cabin</span></div>
+            </div>
+          </div>
+          <div class="c05-block sep-strong">
+            <div class="blk-label" style="color:var(--grove)">Will ask before</div>
+            <div class="blk-list">
+              <div class="blk-li"><span class="mk"></span><span>Changing airline, cabin, dates, or total</span></div>
+            </div>
+          </div>
+          <div class="c05-block">
+            <div class="blk-label">Duration</div>
+            <div class="blk-val">One-time authorization. Expires in 24 hours.</div>
+          </div>
+          <div class="c05-block">
+            <div class="protection">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--grove)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m8.6 12.2 2.3 2.3 4.5-4.7"/></svg>
+              <span class="p-txt">Protected purchase — covered up to the authorized total</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+            </div>
+            <div class="marker">[pending partner/legal]</div>
+          </div>
+          <div class="c05-actions">
+            <button class="btn btn-secondary">Edit</button>
+            <button class="btn btn-primary" aria-label="Delegate: authorize up to four thousand eight hundred dollars for this trip, expires in 24 hours">Delegate</button>
+          </div>
+          <div class="auth-note">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><circle cx="12" cy="10.5" r="2.2"/><path d="M8.4 15.6a4 4 0 0 1 7.2 0"/></svg>
+            Confirmed with Face ID
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="inputbar">
+    <span class="field"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Plan groceries for four dinners this week</span>
+    <span class="micbtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v2.5"/></svg></span>
+  </div>
+  <div class="home-indicator"><i></i></div>
+
+</div></div>
+<p class="frame-caption"><b>S-17b</b> · Travel workspace · three options (C-03), reason line, and the structurally identical travel C-05 · Varenne v2 quiet host</p>
+</body>
+</html>

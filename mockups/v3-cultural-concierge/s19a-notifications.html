@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-19a · Notifications — Varenne</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  /* Lock-screen canvas: full-bleed tonal wallpaper stand-in (BB §8.9) */
+  .wallpaper { position:absolute; inset:0; background:var(--grove); }
+  .clock { position:absolute; top:82px; left:0; right:0; text-align:center; color:var(--white); }
+  .clock .t { font-size:80px; font-weight:700; letter-spacing:-0.03em; line-height:1; font-variant-numeric:tabular-nums; }
+  .clock .d { font-size:14.5px; font-weight:560; margin-top:6px; }
+  .lock-notif {
+    background: color-mix(in srgb, var(--porcelain) 94%, var(--white));
+    border: 1px solid color-mix(in srgb, var(--white) 26%, transparent);
+    border-radius: var(--r-lg); padding: 13px 16px;
+    display:flex; gap:12px;
+  }
+  .n-title { font-size:14px; font-weight:640; letter-spacing:-0.01em; }
+  .n-body { font-size:13px; font-weight:470; color:var(--graphite); line-height:1.4; margin-top:2px; }
+  .n-when { font-size:11px; font-weight:540; color:var(--text-secondary); }
+</style>
+</head>
+<body>
+<main class="page">
+  <section class="device" aria-label="Four notification types on the lock screen">
+    <div class="screen">
+      <div class="wallpaper"></div>
+      <p class="photo-caption on-dark" style="position:absolute; left:20px; bottom:96px;">Wallpaper, interim · warm tonal field, subtle grain · no critical information inside photography (BB §7.16)</p>
+
+      <div class="statusbar on-dark"><span class="sb-time">5:12</span><span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.7" y="5" width="3" height="7" rx="1"/><rect x="9.4" y="2.5" width="3" height="9.5" rx="1"/><rect x="14.1" y="0" width="3" height="12" rx="1"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0113 0"/><path d="M4 7a6 6 0 018 0"/><path d="M6.6 9.6a2.6 2.6 0 012.8 0"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="currentColor" opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="2" fill="currentColor"/><rect x="22.7" y="3.5" width="2" height="5" rx="1" fill="currentColor" opacity="0.4"/></svg>
+      </span></div>
+      <div class="island"></div>
+
+      <div class="clock">
+        <p class="t">5:12</p>
+        <p class="d">Wednesday, September 9</p>
+      </div>
+
+      <div style="position:absolute; left:14px; right:14px; top:224px; display:flex; flex-direction:column; gap:10px;">
+        <!-- Only five triggers exist. These are the four notification types, copy verbatim BB §9.9 -->
+        <div class="lock-notif">
+          <div class="app-icon">V</div>
+          <div class="flex1">
+            <div class="row between"><span class="n-when">Varenne · now</span></div>
+            <p class="n-title">Ready for your approval</p>
+            <p class="n-body">Ready to book: nonstop to Zurich, $1,184.</p>
+          </div>
+        </div>
+        <div class="lock-notif" style="border-color: color-mix(in srgb, var(--amber) 42%, transparent);">
+          <div class="app-icon" style="background:var(--amber);">V</div>
+          <div class="flex1">
+            <div class="row between"><span class="n-when">Varenne · 26m ago</span></div>
+            <p class="n-title">Your flight needs attention</p>
+            <p class="n-body">The fare changed by $86. Approve or keep looking?</p>
+          </div>
+        </div>
+        <div class="lock-notif">
+          <div class="app-icon">V</div>
+          <div class="flex1">
+            <div class="row between"><span class="n-when">Varenne · 9:02 AM</span></div>
+            <p class="n-title">Your request is handled</p>
+            <p class="n-body">Handled. Your groceries arrive 5:00–6:00 PM.</p>
+          </div>
+        </div>
+        <div class="lock-notif">
+          <div class="app-icon">V</div>
+          <div class="flex1">
+            <div class="row between"><span class="n-when">Varenne · yesterday</span></div>
+            <p class="n-title">A subscription is increasing</p>
+            <p class="n-body">Your streaming plan rises to $29.99 next week. Cancel or keep it?</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="photo-caption on-dark" style="position:absolute; left:20px; right:20px; bottom:64px; text-align:center;">Fewer notifications after installing Varenne, not more</p>
+      <div class="home-indicator" style="background:var(--white);"></div>
+    </div>
+  </section>
+  <p class="page-caption">S-19a · Four notification types (approval, exception, completion, proactive) · bodies verbatim BB §9.9 · subjects per BB §11.8</p>
+</main>
+</body>
+</html>

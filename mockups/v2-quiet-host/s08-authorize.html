@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-08 · Authorization sheet · Varenne v2</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .under{padding:20px;filter:saturate(.9)}
+  .sheet-role{font-size:12px;font-weight:600;color:var(--text-secondary);margin-bottom:2px}
+</style>
+</head>
+<body>
+<div class="device"><div class="screen">
+
+  <div class="statusbar">
+    <span class="sb-time tn">9:41</span>
+    <span class="sb-icons">
+      <span class="sb-sig"><i></i><i></i><i></i><i></i></span>
+      <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 14 0"/><path d="M4 6.8a6.4 6.4 0 0 1 9 0"/><path d="M6.5 9.4a2.8 2.8 0 0 1 4 0"/></svg>
+      <span class="sb-batt"><i></i></span>
+    </span>
+  </div>
+
+  <!-- S-07 recommendation underneath, dimmed by the modal scrim -->
+  <div class="content">
+    <div class="under">
+      <div class="section" style="margin-top:12px">
+        <div class="sec-h" style="padding:0"><h2>Ready for your approval</h2></div>
+        <div class="card">
+          <div style="display:flex;align-items:center;gap:10px">
+            <span class="glyph"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></span>
+            <span class="chip chip-quiet">Groceries</span>
+            <span class="chip chip-grove">Ready for your approval</span>
+          </div>
+          <div>
+            <div style="font-size:17px;font-weight:600">Four balanced dinners</div>
+            <div class="small" style="margin-top:6px">Standard prep · delivery Wednesday before 6:30 PM · budget around $120</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px" class="small">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--moss)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.6-4.8"/></svg>
+            Whole Foods connected · approved today, 9:40 PM
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ C-05 authorization sheet · default state ============ -->
+  <div class="scrim"></div>
+  <section class="sheet" role="dialog" aria-label="Authorization sheet">
+    <div class="grabber"></div>
+
+    <!-- 1 · Title — neutral system voice (BB §6.4) -->
+    <h2 class="c05-title">Authorize this grocery order</h2>
+    <!-- 2 · Outcome line -->
+    <p class="c05-outcome">Four balanced dinners from Whole Foods, delivered Wednesday, September 16 before 6:30 PM.</p>
+
+    <!-- 3 · Total exposure — cap, never a charge -->
+    <div class="c05-block first" style="padding-top:12px">
+      <div class="blk-label">Maximum total</div>
+      <div class="c05-max-amount tn">$120</div>
+      <div class="c05-max-sub">The most that can be spent. Anything above this requires a new approval.</div>
+    </div>
+
+    <!-- 4 · Payment -->
+    <div class="c05-block">
+      <div class="blk-label">Payment</div>
+      <div class="pay-row">
+        <span class="cardart">AMEX</span>
+        <div>
+          <div style="font-size:15px;font-weight:500">Amex Platinum ending 1005</div>
+          <div class="small" style="font-size:12px">Tokenized credential · Varenne never holds your card password</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5 · Allowed without asking -->
+    <div class="c05-block">
+      <div class="blk-label">Allowed without asking</div>
+      <div class="blk-list">
+        <div class="blk-li"><span class="mk"></span><span>Equivalent produce and brand substitutions</span></div>
+      </div>
+    </div>
+
+    <!-- 6 · Will ask before — visually separated from block 5 (BB §7.11) -->
+    <div class="c05-block sep-strong">
+      <div class="blk-label" style="color:var(--grove)">Will ask before</div>
+      <div class="blk-list">
+        <div class="blk-li"><span class="mk"></span><span>Approval is required before changing primary proteins or exceeding the limit.</span></div>
+      </div>
+    </div>
+
+    <!-- 7 · Duration -->
+    <div class="c05-block">
+      <div class="blk-label">Duration</div>
+      <div class="blk-val">One-time authorization. Expires tonight.</div>
+    </div>
+
+    <!-- 8 · Protection line + disclosure -->
+    <div class="c05-block">
+      <div class="protection">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--grove)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m8.6 12.2 2.3 2.3 4.5-4.7"/></svg>
+        <span class="p-txt">Protected purchase — covered up to the authorized total</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--graphite)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+      </div>
+      <div class="marker">[pending partner/legal]</div>
+    </div>
+
+    <!-- 9 · Actions -->
+    <div class="c05-actions">
+      <button class="btn btn-secondary" aria-label="Edit: change items or the limit before authorizing">Edit</button>
+      <button class="btn btn-primary" aria-label="Delegate: authorize up to one hundred twenty dollars, expires tonight">Delegate</button>
+    </div>
+    <div class="auth-note">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><circle cx="12" cy="10.5" r="2.2"/><path d="M8.4 15.6a4 4 0 0 1 7.2 0"/></svg>
+      Confirmed with Face ID
+    </div>
+  </section>
+
+</div></div>
+<p class="frame-caption"><b>S-08</b> · Authorization sheet (C-05 · default) · nine blocks, transactional White · Varenne v2 quiet host</p>
+</body>
+</html>

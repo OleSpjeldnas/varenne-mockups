@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-18 · Human handoff — Varenne</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .quote-inline { border-left:3px solid var(--oxblood); padding-left:14px; font-family:var(--font-serif); font-size:17.5px; line-height:1.35; }
+  .ctx-item { display:flex; gap:10px; align-items:flex-start; padding:10px 0; border-top:1px solid color-mix(in srgb, var(--border) 55%, var(--white)); }
+  .ctx-item:first-of-type { border-top:0; }
+</style>
+</head>
+<body>
+<main class="page">
+<div class="page-row">
+
+  <!-- Panel 1: needs attention, handoff offered -->
+  <section style="display:flex; flex-direction:column; gap:14px; align-items:center;">
+  <div class="device" aria-label="Gym cancellation needs attention">
+    <div class="screen">
+      <svg class="sprite" viewBox="0 0 24 24"><symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5.5 20a6.5 6.5 0 0113 0"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l1.6 4-2.3 1.8a12.5 12.5 0 006 6L16 13.5l4 1.6v4a2 2 0 01-2 2A16.5 16.5 0 013 6a2 2 0 012-2z"/></symbol><symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol></svg>
+
+      <div class="statusbar"><span class="sb-time">6:48</span><span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.7" y="5" width="3" height="7" rx="1"/><rect x="9.4" y="2.5" width="3" height="9.5" rx="1"/><rect x="14.1" y="0" width="3" height="12" rx="1"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0113 0"/><path d="M4 7a6 6 0 018 0"/><path d="M6.6 9.6a2.6 2.6 0 012.8 0"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="currentColor" opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="2" fill="currentColor"/><rect x="22.7" y="3.5" width="2" height="5" rx="1" fill="currentColor" opacity="0.4"/></svg>
+      </span></div>
+      <div class="island"></div>
+
+      <div class="nav">
+        <span class="nav-action" style="color:var(--action);"><svg class="use ic-sm"><use href="#i-back"/></svg>Activity</span>
+        <span class="micro">Record</span>
+      </div>
+
+      <div class="content" style="top:118px; bottom:34px; overflow:hidden;">
+        <div style="position:absolute; left:20px; right:20px; top:0;">
+          <span class="chip attention"><span class="dot"></span>Needs attention</span>
+
+          <section class="mt16">
+            <p class="micro">Original request, verbatim</p>
+            <div class="quote-inline mt8">&ldquo;Cancel my gym membership.&rdquo;</div>
+          </section>
+
+          <!-- Failure copy verbatim BB §6.11: accountable, owns the next step -->
+          <section class="card mt24" style="padding:20px;">
+            <p class="body" style="font-weight:560;">I could not complete the cancellation because the merchant requires a phone verification.</p>
+            <p class="body-s mt8">I can call with you now or remind you tomorrow.</p>
+            <hr class="divider">
+            <div class="row gap8"><svg class="use ic-sm" style="color:var(--text-secondary);"><use href="#i-clock"/></svg><span class="micro tnum">Attempted today, 6:31 PM · membership still active</span></div>
+          </section>
+
+          <div class="mt24">
+            <button class="btn btn-primary"><svg class="use ic-sm"><use href="#i-phone"/></svg>Call with me now</button>
+            <button class="btn btn-quiet mt8">Remind me tomorrow</button>
+          </div>
+
+          <!-- C-18, offered -->
+          <section class="card-flat mt24" style="padding:18px 20px;">
+            <div class="row gap12">
+              <span class="glyph"><svg class="use ic"><use href="#i-person"/></svg></span>
+              <div>
+                <p class="h3">Talk to a person</p>
+                <p class="body-s mt4">I am bringing in a specialist. They will have the full context.</p>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <div class="home-indicator"></div>
+    </div>
+  </div>
+  <p class="page-caption">S-18 · Handoff, offered (C-18) · failure copy verbatim BB §6.11 · next step owned, no blame</p>
+  </section>
+
+  <!-- Panel 2: connected, context preserved -->
+  <section style="display:flex; flex-direction:column; gap:14px; align-items:center;">
+  <div class="device" aria-label="Specialist connected">
+    <div class="screen">
+      <svg class="sprite" viewBox="0 0 24 24"><symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5.5 20a6.5 6.5 0 0113 0"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l1.6 4-2.3 1.8a12.5 12.5 0 006 6L16 13.5l4 1.6v4a2 2 0 01-2 2A16.5 16.5 0 013 6a2 2 0 012-2z"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></symbol><symbol id="i-doc" viewBox="0 0 24 24"><path d="M6.5 3h8.5l4 4v14h-12.5z"/><path d="M15 3v4h4"/><path d="M9.5 12.5h6"/><path d="M9.5 16h6"/></symbol><symbol id="i-repeat" viewBox="0 0 24 24"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a4 4 0 014-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a4 4 0 01-4 4H3"/></symbol><symbol id="i-bag" viewBox="0 0 24 24"><path d="M5.5 8h13l-1.1 12.5H6.6z"/><path d="M9 8a3 3 0 016 0"/></symbol></svg>
+
+      <div class="statusbar"><span class="sb-time">6:52</span><span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.7" y="5" width="3" height="7" rx="1"/><rect x="9.4" y="2.5" width="3" height="9.5" rx="1"/><rect x="14.1" y="0" width="3" height="12" rx="1"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0113 0"/><path d="M4 7a6 6 0 018 0"/><path d="M6.6 9.6a2.6 2.6 0 012.8 0"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="currentColor" opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="2" fill="currentColor"/><rect x="22.7" y="3.5" width="2" height="5" rx="1" fill="currentColor" opacity="0.4"/></svg>
+      </span></div>
+      <div class="island"></div>
+
+      <div class="content" style="top:59px; bottom:34px; overflow:hidden;">
+        <div style="position:absolute; left:20px; right:20px; top:0; padding-top:14px;">
+          <!-- C-18, connected -->
+          <section class="card" style="padding:22px 20px;">
+            <div class="row gap12">
+              <span class="glyph" style="width:44px;height:44px;"><svg class="use ic" style="width:24px;height:24px;"><use href="#i-person"/></svg></span>
+              <div class="flex1">
+                <p class="micro">Specialist</p>
+                <h1 class="h2 mt4" style="font-size:24px;">Nadia, member support</h1>
+              </div>
+            </div>
+            <p class="body mt12">I am bringing in a specialist. They will have the full context.</p>
+            <div class="row gap8 mt12">
+              <span class="chip completed"><span class="dot"></span>Connected</span>
+            </div>
+
+            <hr class="divider">
+            <p class="micro">Context already shared</p>
+            <div class="mt8">
+              <div class="ctx-item"><svg class="use ic-sm" style="color:var(--moss); margin-top:2px;"><use href="#i-check"/></svg><p class="body-s" style="color:var(--text-primary);">Your request, in your words</p></div>
+              <div class="ctx-item"><svg class="use ic-sm" style="color:var(--moss); margin-top:2px;"><use href="#i-check"/></svg><p class="body-s" style="color:var(--text-primary);">What was tried, and when</p></div>
+              <div class="ctx-item"><svg class="use ic-sm" style="color:var(--moss); margin-top:2px;"><use href="#i-check"/></svg><p class="body-s" style="color:var(--text-primary);">What happens next, and who owns it</p></div>
+            </div>
+          </section>
+
+          <p class="body-s mt16" style="padding:0 4px;">You never retell the story. The call joins with the record already open.</p>
+
+          <div class="card-flat mt24" style="padding:16px 18px;">
+            <div class="row between">
+              <div class="row gap8">
+                <svg class="use ic-sm" style="color:var(--action);"><use href="#i-phone"/></svg>
+                <span class="row-title">On the call together</span>
+              </div>
+              <span class="micro tnum">2:14</span>
+            </div>
+          </div>
+
+          <button class="btn btn-secondary mt16">Leave the call anytime</button>
+          <p class="sh-note">The record logs the handoff, whoever resolves it.</p>
+        </div>
+      </div>
+
+      <div class="home-indicator"></div>
+    </div>
+  </div>
+  <p class="page-caption">S-18 · Handoff, connected (C-18) · context-preserved indicator per BB §9.10 · demo simulates connect only</p>
+  </section>
+
+</div>
+</main>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-18 · Human handoff — Varenne v5</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .ctx{display:flex;gap:9px;align-items:flex-start;font-size:13px;line-height:1.4;padding:7px 0}
+  .ctx + .ctx{border-top:1px solid var(--border)}
+  .ctx-ic{flex:none;margin-top:2px;color:var(--moss)}
+  .pulse{display:flex;align-items:center;gap:9px;font-size:13.5px;color:var(--graphite)}
+</style>
+</head>
+<body>
+<main class="page">
+  <div class="frame-row">
+
+    <!-- offered -->
+    <figure class="frame">
+      <div class="device" role="img" aria-label="Handoff offered. I am bringing in a specialist. They will have the full context. Context preserved: original request, merchant requirement, approval history.">
+        <div class="island"></div>
+        <div class="statusbar">
+          <span class="num">9:12 AM</span>
+          <span class="sb-icons" aria-hidden="true">
+            <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1.5 10.5v-2M5.5 10.5v-4M9.5 10.5v-6M13.5 10.5v-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M2 4.6a9.4 9.4 0 0 1 12 0M4.4 7a5.8 5.8 0 0 1 7.2 0M6.8 9.4a2.2 2.2 0 0 1 2.4 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="8" cy="10.6" r="1" fill="currentColor"/></svg>
+            <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="0.75" width="20.5" height="10.5" rx="3" stroke="currentColor" stroke-width="1.2" opacity="0.45"/><rect x="2.5" y="2.5" width="13" height="7" rx="1.6" fill="currentColor"/><path d="M23 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" opacity="0.45"/></svg>
+          </span>
+        </div>
+
+        <div class="nav">
+          <button class="nav-btn" aria-label="Back">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg>
+          </button>
+          <span class="nav-title-c">Gym membership</span>
+          <span style="width:44px"></span>
+        </div>
+
+        <div class="content" style="top:102px;bottom:0;overflow:hidden">
+          <div style="padding-top:8px">
+            <span class="chip chip-brick">Needs attention</span>
+            <p style="font-size:18px;font-weight:600;line-height:1.35;margin-top:12px">I could not complete the cancellation because the merchant requires a phone verification.</p>
+            <p class="row-sub" style="margin-top:8px">I can call with you now or remind you tomorrow.</p>
+          </div>
+
+          <!-- C-18 offered -->
+          <section class="card white" style="margin-top:26px;padding:22px">
+            <h1 style="font-size:21px;font-weight:700;letter-spacing:-.01em;line-height:1.3">I am bringing in a specialist. They will have the full context.</h1>
+            <div style="margin-top:16px;border-top:1px solid var(--border);padding-top:6px">
+              <div class="ctx">
+                <svg class="ctx-ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg>
+                <span>Your words: &ldquo;Cancel my gym membership&rdquo;</span>
+              </div>
+              <div class="ctx">
+                <svg class="ctx-ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg>
+                <span>The merchant's requirement and where the cancellation stopped</span>
+              </div>
+              <div class="ctx">
+                <svg class="ctx-ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg>
+                <span>Your approval history — nothing new will be authorized</span>
+              </div>
+            </div>
+          </section>
+
+          <div style="margin-top:24px">
+            <div class="btn-row">
+              <button class="btn btn-secondary" aria-label="Remind me tomorrow">Remind me tomorrow</button>
+              <button class="btn btn-primary" aria-label="Call with me now">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+                Call with me now
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figcaption class="plate"><b>S-18 · Handoff — offered (C-18)</b> · scenario E — Saturday, Oct 24, 9:12 AM · copy per BB §9.10</figcaption>
+    </figure>
+
+    <!-- connecting -->
+    <figure class="frame">
+      <div class="device" role="img" aria-label="Connecting. A specialist is joining the call. Context preserved.">
+        <div class="island"></div>
+        <div class="statusbar">
+          <span class="num">9:14 AM</span>
+          <span class="sb-icons" aria-hidden="true">
+            <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1.5 10.5v-2M5.5 10.5v-4M9.5 10.5v-6M13.5 10.5v-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M2 4.6a9.4 9.4 0 0 1 12 0M4.4 7a5.8 5.8 0 0 1 7.2 0M6.8 9.4a2.2 2.2 0 0 1 2.4 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="8" cy="10.6" r="1" fill="currentColor"/></svg>
+            <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="0.75" width="20.5" height="10.5" rx="3" stroke="currentColor" stroke-width="1.2" opacity="0.45"/><rect x="2.5" y="2.5" width="13" height="7" rx="1.6" fill="currentColor"/><path d="M23 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" opacity="0.45"/></svg>
+          </span>
+        </div>
+
+        <div class="nav">
+          <button class="nav-btn" aria-label="Back">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg>
+          </button>
+          <span class="nav-title-c">Gym membership</span>
+          <span style="width:44px"></span>
+        </div>
+
+        <div class="content" style="top:102px;bottom:0;overflow:hidden">
+          <div style="padding-top:8px">
+            <span class="chip chip-graphite">Connecting</span>
+          </div>
+
+          <section class="card white" style="margin-top:26px;padding:26px 22px;text-align:center">
+            <span style="display:inline-grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--porcelain);border:1px solid var(--border);color:var(--grove)">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+            </span>
+            <p style="font-size:18px;font-weight:600;margin-top:16px">A specialist is joining the call</p>
+            <p class="row-sub" style="margin-top:6px">Average wait today: 40 seconds</p>
+          </section>
+
+          <section class="card tight" style="margin-top:20px">
+            <p class="row-title" style="font-size:13px;font-weight:600;color:var(--graphite)">Transferring now</p>
+            <div class="ctx" style="border-top:none">
+              <svg class="ctx-ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg>
+              <span>Request, timeline and the verification the merchant needs</span>
+            </div>
+          </section>
+
+          <div style="margin-top:24px">
+            <button class="btn btn-secondary btn-block" aria-label="Leave the call queue. The context stays saved.">Leave the queue — context stays saved</button>
+          </div>
+        </div>
+      </div>
+      <figcaption class="plate"><b>S-18 · Handoff — connecting</b> · no hold music, no retelling · member may leave; context persists</figcaption>
+    </figure>
+
+    <!-- connected -->
+    <figure class="frame">
+      <div class="device" role="img" aria-label="Connected. Sam is on the line with the full context. The record logs the handoff.">
+        <div class="island"></div>
+        <div class="statusbar">
+          <span class="num">9:15 AM</span>
+          <span class="sb-icons" aria-hidden="true">
+            <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1.5 10.5v-2M5.5 10.5v-4M9.5 10.5v-6M13.5 10.5v-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M2 4.6a9.4 9.4 0 0 1 12 0M4.4 7a5.8 5.8 0 0 1 7.2 0M6.8 9.4a2.2 2.2 0 0 1 2.4 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="8" cy="10.6" r="1" fill="currentColor"/></svg>
+            <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="0.75" width="20.5" height="10.5" rx="3" stroke="currentColor" stroke-width="1.2" opacity="0.45"/><rect x="2.5" y="2.5" width="13" height="7" rx="1.6" fill="currentColor"/><path d="M23 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" opacity="0.45"/></svg>
+          </span>
+        </div>
+
+        <div class="nav">
+          <button class="nav-btn" aria-label="Back">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg>
+          </button>
+          <span class="nav-title-c">Gym membership</span>
+          <span style="width:44px"></span>
+        </div>
+
+        <div class="content" style="top:102px;bottom:0;overflow:hidden">
+          <div style="padding-top:8px">
+            <span class="chip chip-moss">Connected</span>
+          </div>
+
+          <section class="card white" style="margin-top:26px;padding:24px 22px">
+            <div class="flex items gap12">
+              <span style="width:44px;height:44px;border-radius:50%;background:var(--porcelain);border:1px solid var(--border);display:grid;place-items:center;color:var(--grove);flex:none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20.5c.6-3.8 3.7-6 7.5-6s6.9 2.2 7.5 6"/></svg></span>
+              <div>
+                <div style="font-size:16px;font-weight:600">Sam · member support</div>
+                <div class="row-sub num">On the line · 0:48</div>
+              </div>
+            </div>
+            <div style="margin-top:16px;border-top:1px solid var(--border);padding-top:6px">
+              <div class="ctx">
+                <svg class="ctx-ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg>
+                <span>Has the full context — you don't need to repeat anything</span>
+              </div>
+              <div class="ctx">
+                <svg class="ctx-ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg>
+                <span>Handoff logged in your record</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="card tight" style="margin-top:20px">
+            <p class="row-sub">If the merchant asks for anything beyond the phone verification, I'll step back in with a fresh authorization.</p>
+          </section>
+        </div>
+      </div>
+      <figcaption class="plate"><b>S-18 · Handoff — connected</b> · context-preserved indicator · record logs the handoff (BB §9.10)</figcaption>
+    </figure>
+
+  </div>
+  <p class="plate"><b>S-18 · Human handoff (C-18 offered · connecting · connected)</b> · demo simulates the connect state only</p>
+</main>
+</body>
+</html>

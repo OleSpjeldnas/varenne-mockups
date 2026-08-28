@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-17d · Bills workspace — Varenne</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .bill-row { padding:14px 16px; border-bottom:1px solid color-mix(in srgb, var(--border) 55%, var(--white)); }
+  .bill-row:last-child { border-bottom:none; }
+  .card-art { width:42px; height:28px; border-radius:6px; background:var(--ink); color:var(--white); display:flex; align-items:center; justify-content:center; font-size:8.5px; font-weight:640; letter-spacing:0.06em; flex:none; }
+  .quote-block { border-left:3px solid var(--oxblood); padding-left:16px; }
+  .quote-block .q { font-family:var(--font-serif); font-size:20px; line-height:1.32; }
+</style>
+</head>
+<body>
+<main class="page">
+<div class="page-row">
+
+  <!-- Panel 1: bills workspace -->
+  <section style="display:flex; flex-direction:column; gap:14px; align-items:center;">
+  <div class="device" aria-label="Bills workspace">
+    <div class="screen">
+      <svg class="sprite" viewBox="0 0 24 24"><symbol id="i-doc" viewBox="0 0 24 24"><path d="M6.5 3h8.5l4 4v14h-12.5z"/><path d="M15 3v4h4"/><path d="M9.5 12.5h6"/><path d="M9.5 16h6"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M3.5 10.8L12 3.5l8.5 7.3"/><path d="M5.8 9.8V20.5h12.4V9.8"/></symbol><symbol id="i-activity" viewBox="0 0 24 24"><path d="M4 6.5h16"/><path d="M4 12h11"/><path d="M4 17.5h14"/></symbol><symbol id="i-wallet" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="13.5" rx="3"/><path d="M2.5 10.5h19"/><path d="M16.5 14.8h2"/></symbol><symbol id="i-mic" viewBox="0 0 24 24"><rect x="9.3" y="3" width="5.4" height="11" rx="2.7"/><path d="M5.8 11.5a6.2 6.2 0 0012.4 0"/><path d="M12 17.7V21"/></symbol><symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol><symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 3h12v18l-2-1.6L14 21l-2-1.6L10 21l-2-1.6L6 21z"/><path d="M9.5 8.5h5"/><path d="M9.5 12.5h5"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></symbol></svg>
+
+      <div class="statusbar"><span class="sb-time">9:10</span><span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.7" y="5" width="3" height="7" rx="1"/><rect x="9.4" y="2.5" width="3" height="9.5" rx="1"/><rect x="14.1" y="0" width="3" height="12" rx="1"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0113 0"/><path d="M4 7a6 6 0 018 0"/><path d="M6.6 9.6a2.6 2.6 0 012.8 0"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="currentColor" opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="2" fill="currentColor"/><rect x="22.7" y="3.5" width="2" height="5" rx="1" fill="currentColor" opacity="0.4"/></svg>
+      </span></div>
+      <div class="island"></div>
+
+      <div class="nav">
+        <span class="nav-action" style="color:var(--action);"><svg class="use ic-sm"><use href="#i-back"/></svg>Home</span>
+        <span class="chip prepared"><span class="dot"></span>Level 2 · one-time</span>
+      </div>
+
+      <div class="content" style="top:118px; bottom:164px; overflow:hidden;">
+        <div style="position:absolute; left:0; right:0; top:0; padding:0 20px;">
+          <div class="row gap12">
+            <span class="glyph" style="width:44px;height:44px;"><svg class="use ic" style="width:24px;height:24px;"><use href="#i-doc"/></svg></span>
+            <h1 class="large-title" style="font-size:30px;">Bills</h1>
+          </div>
+          <p class="body-s mt8">Two due in the next two weeks. Both within your usual range.</p>
+
+          <!-- Due list -->
+          <section class="mt20">
+            <div class="list">
+              <div class="bill-row">
+                <div class="row between">
+                  <div>
+                    <p class="row-title">Verizon Fios</p>
+                    <p class="row-sub tnum">Due Sep 24 · autopay off · via Amex ·1005</p>
+                  </div>
+                  <p class="money">$84.15</p>
+                </div>
+                <div class="row gap12 mt12">
+                  <span class="act" style="display:inline-flex; align-items:center; min-height:36px; padding:0 12px; border-radius:999px; border:var(--hairline); font-size:12px; font-weight:600;">Pay on due date</span>
+                  <span class="act" style="display:inline-flex; align-items:center; min-height:36px; padding:0 12px; border-radius:999px; border:var(--hairline); font-size:12px; font-weight:600;">Question a charge</span>
+                </div>
+              </div>
+              <div class="bill-row">
+                <div class="row between">
+                  <div>
+                    <p class="row-title">Con Edison, electricity</p>
+                    <p class="row-sub tnum">Estimate for October · due Oct 4 · autopay off · via Amex ·1005</p>
+                  </div>
+                  <p class="money" style="color:var(--text-secondary);">~$115</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Variance history, resolved with proof -->
+          <section class="mt24">
+            <div class="section-head"><h2 class="section-title">Resolved together</h2></div>
+            <div class="card" style="padding:16px 18px;">
+              <div class="row between">
+                <p class="row-title">August electricity bill</p>
+                <span class="chip completed"><span class="dot"></span>Resolved</span>
+              </div>
+              <p class="body-s mt8" style="color:var(--text-primary);"><span style="color:var(--success); font-weight:620;">Resolved.</span> The provider removed the $96 adjustment. Your revised bill is $182 and is due September 4.</p>
+              <div class="row gap12 mt12">
+                <div class="row gap8"><svg class="use ic-sm" style="color:var(--text-secondary);"><use href="#i-receipt"/></svg><span class="section-link" style="font-size:12.5px;">Proof of payment</span></div>
+                <span class="section-link" style="font-size:12.5px;">Full exchange</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Ledger lens -->
+          <section class="mt24">
+            <div class="section-head"><h2 class="section-title">Bill records</h2><a class="section-link">In Activity</a></div>
+            <div class="list">
+              <div class="list-row">
+                <div class="grow"><p class="row-title">Con Edison, revised bill paid</p><p class="row-sub tnum">Sep 4 · $182.00</p></div>
+                <span class="chip completed"><span class="dot"></span>Paid</span>
+              </div>
+              <div class="list-row">
+                <div class="grow"><p class="row-title">Con Edison, adjustment removed</p><p class="row-sub tnum">Aug 29 · $96.00</p></div>
+                <span class="chip completed"><span class="dot"></span>Resolved</span>
+              </div>
+              <div class="list-row">
+                <div class="grow"><p class="row-title">Verizon Fios paid</p><p class="row-sub tnum">Aug 6 · $79.99</p></div>
+                <span class="chip completed"><span class="dot"></span>Paid</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <div class="input-dock">
+        <span class="placeholder">Why is my electricity bill so high this month?</span>
+        <span class="mic"><svg class="use ic"><use href="#i-mic"/></svg></span>
+      </div>
+
+      <nav class="tabbar">
+        <div class="tab active"><svg class="use ic"><use href="#i-home"/></svg><span class="tab-label">Home</span></div>
+        <div class="tab"><svg class="use ic"><use href="#i-activity"/></svg><span class="tab-label">Activity</span></div>
+        <div class="tab"><svg class="use ic"><use href="#i-wallet"/></svg><span class="tab-label">Wallet</span></div>
+      </nav>
+      <div class="home-indicator"></div>
+    </div>
+  </div>
+  <p class="page-caption">S-17d · Bills workspace · due list with autopay status, resolved variance with proof, ledger lens · Wednesday, September 16</p>
+  </section>
+
+  <!-- Panel 2: scheduled payment C-05 -->
+  <section style="display:flex; flex-direction:column; gap:14px; align-items:center;">
+  <div class="device" aria-label="Pay Verizon Fios authorization">
+    <div class="screen">
+      <svg class="sprite" viewBox="0 0 24 24"><symbol id="i-doc" viewBox="0 0 24 24"><path d="M6.5 3h8.5l4 4v14h-12.5z"/><path d="M15 3v4h4"/><path d="M9.5 12.5h6"/><path d="M9.5 16h6"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></symbol><symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v5"/><path d="M12 16.4h.01"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 2.7v5.5c0 4.4-2.9 7.7-7 9.8-4.1-2.1-7-5.4-7-9.8V5.7z"/><path d="M9 12l2.2 2.2L15.4 10"/></symbol></svg>
+
+      <div class="statusbar"><span class="sb-time">9:14</span><span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.7" y="5" width="3" height="7" rx="1"/><rect x="9.4" y="2.5" width="3" height="9.5" rx="1"/><rect x="14.1" y="0" width="3" height="12" rx="1"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0113 0"/><path d="M4 7a6 6 0 018 0"/><path d="M6.6 9.6a2.6 2.6 0 012.8 0"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="currentColor" opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="2" fill="currentColor"/><rect x="22.7" y="3.5" width="2" height="5" rx="1" fill="currentColor" opacity="0.4"/></svg>
+      </span></div>
+      <div class="island"></div>
+
+      <div style="position:absolute; top:110px; left:20px; right:20px;">
+        <p class="section-label">Bills · Verizon Fios</p>
+        <h1 class="d2 mt8" style="font-size:26px;">Pay on due date</h1>
+      </div>
+
+      <div class="scrim"></div>
+
+      <!-- C-05, scheduled bill payment -->
+      <section class="sheet" role="dialog" aria-label="Authorize this payment">
+        <div class="grabber"></div>
+        <h1 class="sh-title">Authorize this payment</h1>
+        <p class="sh-outcome">Pay Verizon Fios $84.15 on the due date, Thursday, September 24.</p>
+
+        <div class="sh-total">
+          <p class="sh-block-label" style="margin-bottom:2px;">Maximum total</p>
+          <div class="row between">
+            <span class="cap tnum">$84.15</span>
+            <span class="micro">Exact amount, once</span>
+          </div>
+        </div>
+
+        <div class="row gap12 mt16" style="align-items:center;">
+          <div class="card-art">AMEX</div>
+          <div class="flex1">
+            <p class="row-title">Amex Platinum ending 1005</p>
+            <p class="micro mt4">Tokenized for Varenne · password never shared</p>
+          </div>
+        </div>
+
+        <div class="mt16">
+          <div class="sh-lines">
+            <p class="sh-block-label">Allowed without asking</p>
+            <div class="sh-line"><svg class="use ic-sm" style="color:var(--moss);"><use href="#i-check"/></svg><span>Pay the stated amount on the due date and save the receipt.</span></div>
+          </div>
+          <div class="sh-lines">
+            <p class="sh-block-label">Will ask before</p>
+            <div class="sh-line"><svg class="use ic-sm" style="color:var(--amber);"><use href="#i-alert"/></svg><span>Any amount different from this bill.</span></div>
+          </div>
+        </div>
+
+        <div class="row gap8 mt16" style="align-items:flex-start;">
+          <svg class="use ic-sm" style="color:var(--text-secondary); margin-top:2px;"><use href="#i-clock"/></svg>
+          <p class="body-s" style="color:var(--text-primary);">One-time authorization. Expires September 24.</p>
+        </div>
+
+        <div style="display:flex; align-items:center; gap:8px; margin-top:16px; padding:13px 16px; border:var(--hairline); border-radius:var(--r-md);">
+          <svg class="use ic-sm" style="color:var(--action);"><use href="#i-shield"/></svg>
+          <div class="flex1">
+            <p style="font-size:12.5px; font-weight:560; line-height:1.35;">Protected purchase — covered up to the authorized total</p>
+            <span class="pending-tag mt4">pending partner/legal</span>
+          </div>
+        </div>
+
+        <div class="sh-actions">
+          <button class="btn btn-secondary" style="flex:0 0 108px;">Edit</button>
+          <button class="btn btn-primary flex1" aria-label="Delegate: authorize eighty four dollars and fifteen cents to Verizon Fios on September 24">Delegate</button>
+        </div>
+        <p class="sh-note">Delegate is confirmed with Face ID</p>
+      </section>
+
+      <div class="home-indicator" style="background:var(--white);"></div>
+    </div>
+  </div>
+  <p class="page-caption">S-17d · Payment C-05 · chained authorization pattern from scenario D · nine blocks, identical structure</p>
+  </section>
+
+  <!-- Panel 3: scenario D record — request, response, two-step chain, completion (§7.9 grammar) -->
+  <section style="display:flex; flex-direction:column; gap:14px; align-items:center;">
+  <div class="device" aria-label="August electricity bill record">
+    <div class="screen">
+      <svg class="sprite" viewBox="0 0 24 24"><symbol id="i-doc" viewBox="0 0 24 24"><path d="M6.5 3h8.5l4 4v14h-12.5z"/><path d="M15 3v4h4"/><path d="M9.5 12.5h6"/><path d="M9.5 16h6"/></symbol><symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></symbol><symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 3h12v18l-2-1.6L14 21l-2-1.6L10 21l-2-1.6L6 21z"/><path d="M9.5 8.5h5"/><path d="M9.5 12.5h5"/></symbol><symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol></svg>
+
+      <div class="statusbar"><span class="sb-time">9:16</span><span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.7" y="5" width="3" height="7" rx="1"/><rect x="9.4" y="2.5" width="3" height="9.5" rx="1"/><rect x="14.1" y="0" width="3" height="12" rx="1"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.2a9.5 9.5 0 0113 0"/><path d="M4 7a6 6 0 018 0"/><path d="M6.6 9.6a2.6 2.6 0 012.8 0"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="currentColor" opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="2" fill="currentColor"/><rect x="22.7" y="3.5" width="2" height="5" rx="1" fill="currentColor" opacity="0.4"/></svg>
+      </span></div>
+      <div class="island"></div>
+
+      <div class="nav">
+        <span class="nav-action" style="color:var(--action);"><svg class="use ic-sm"><use href="#i-back"/></svg>Bills</span>
+        <span class="chip completed"><span class="dot"></span>Resolved</span>
+      </div>
+
+      <div class="content" style="top:118px; bottom:34px; overflow:hidden;">
+        <div style="position:absolute; left:20px; right:20px; top:0;">
+          <h1 class="h2">August electricity bill</h1>
+
+          <!-- 1 · Original request, verbatim (BB §11.7) -->
+          <section class="mt16">
+            <p class="micro">Original request, verbatim</p>
+            <div class="quote-block mt8">
+              <p class="q">&ldquo;Why is my electricity bill so high this month?&rdquo;</p>
+              <p class="micro mt8 tnum">Wednesday, August 26 · 8:12 AM · voice</p>
+            </div>
+          </section>
+
+          <!-- Concierge response, verbatim BB §11.7 -->
+          <section class="mt24">
+            <p class="micro">What I found</p>
+            <div class="card mt8" style="padding:16px 18px;">
+              <p class="body-s" style="color:var(--text-primary);">The bill is $164 above your recent average. Most of the increase is a one-time adjustment. I can request an explanation before payment or pay it now and dispute the adjustment separately. I recommend requesting the explanation first.</p>
+              <p class="micro mt8 tnum">August 26 · 8:26 AM</p>
+            </div>
+          </section>
+
+          <!-- Two-step authorization chain: contest first, then pay (PRD §9.5) -->
+          <section class="mt24">
+            <p class="micro">Authorized in two steps</p>
+            <div class="list mt8">
+              <div class="list-row" style="min-height:52px;">
+                <span class="glyph on-card"><svg class="use ic-sm"><use href="#i-doc"/></svg></span>
+                <div class="grow"><p class="row-title">Contest the adjustment, do not pay yet</p><p class="row-sub tnum">Aug 27 · no spend · Face ID</p></div>
+                <span class="chip completed"><span class="dot"></span>Approved</span>
+              </div>
+              <div class="list-row" style="min-height:52px;">
+                <span class="glyph on-card"><svg class="use ic-sm"><use href="#i-receipt"/></svg></span>
+                <div class="grow"><p class="row-title">Pay the revised bill, $182</p><p class="row-sub tnum">Sep 4 · exact amount, once · Face ID</p></div>
+                <span class="chip completed"><span class="dot"></span>Paid</span>
+              </div>
+            </div>
+            <p class="micro mt8">Each step carried its own confirmation. Nothing was paid while the adjustment was in dispute.</p>
+          </section>
+
+          <!-- Completion, verbatim BB §11.7 -->
+          <section class="mt24">
+            <p class="micro">Outcome and proof</p>
+            <div class="card mt8" style="padding:16px 18px;">
+              <div class="row between">
+                <span class="h3" style="color:var(--success);">Resolved.</span>
+                <span class="money tnum">$182.00</span>
+              </div>
+              <p class="body-s mt8" style="color:var(--text-primary);">The provider removed the $96 adjustment. Your revised bill is $182 and is due September 4.</p>
+              <div class="list-row" style="border:0; padding:12px 0 0;">
+                <svg class="use ic-sm" style="color:var(--text-secondary);"><use href="#i-receipt"/></svg>
+                <div class="grow"><p class="row-title">Receipt, Con Edison</p><p class="row-sub tnum">PDF · paid September 4, 8:03 AM</p></div>
+                <svg class="use ic-sm chev"><use href="#i-chev"/></svg>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <div class="home-indicator"></div>
+    </div>
+  </div>
+  <p class="page-caption">S-17d · Scenario D record · request and concierge response verbatim BB §11.7 · two-step authorization: contest, then pay</p>
+  </section>
+
+</div>
+</main>
+</body>
+</html>

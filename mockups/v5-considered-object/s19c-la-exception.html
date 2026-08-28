@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-19c · Live Activity — exception — Varenne v5</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .lock{position:absolute;inset:0;background:var(--grove)}
+  .lock-head{position:absolute;top:64px;left:0;right:0;text-align:center;color:var(--porcelain)}
+  .lock-time{font-family:var(--font-native);font-size:72px;font-weight:600;letter-spacing:-.02em;line-height:1;margin-top:2px;font-feature-settings:'tnum' 1}
+  .la-wrap{position:absolute;left:14px;right:14px;top:230px}
+  .la{background:var(--parchment);border:1px solid var(--border);border-radius:18px;padding:16px 18px;color:var(--ink)}
+  .la-top{display:flex;align-items:center;gap:11px}
+  .la-ic{width:34px;height:34px;flex:none;border-radius:14px;background:var(--white);border:1px solid var(--border);display:grid;place-items:center;color:var(--grove)}
+  .la-t{font-size:14.5px;font-weight:600;flex:1;line-height:1.25}
+  .la-body{font-size:13.5px;margin-top:12px;padding-top:11px;border-top:1px solid var(--border);line-height:1.4}
+  .la-link{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;min-height:44px;padding:10px 14px;border-radius:14px;background:var(--white);border:1px solid var(--border);font-size:13.5px;font-weight:600}
+</style>
+</head>
+<body>
+<main class="page">
+  <figure class="frame">
+    <div class="device" role="img" aria-label="Live Activity, exception state. Groceries need your input. Salmon is unavailable. Decide now opens the exception sheet.">
+      <div class="lock" aria-hidden="true"></div>
+      <div class="island"></div>
+      <div class="statusbar on-dark">
+        <span class="num">8:12 AM</span>
+        <span class="sb-icons" aria-hidden="true">
+          <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1.5 10.5v-2M5.5 10.5v-4M9.5 10.5v-6M13.5 10.5v-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M2 4.6a9.4 9.4 0 0 1 12 0M4.4 7a5.8 5.8 0 0 1 7.2 0M6.8 9.4a2.2 2.2 0 0 1 2.4 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="8" cy="10.6" r="1" fill="currentColor"/></svg>
+          <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.75" y="0.75" width="20.5" height="10.5" rx="3" stroke="currentColor" stroke-width="1.2" opacity="0.45"/><rect x="2.5" y="2.5" width="13" height="7" rx="1.6" fill="currentColor"/><path d="M23 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" opacity="0.45"/></svg>
+        </span>
+      </div>
+
+      <div class="lock-head">
+        <p style="font-size:14px;font-weight:500;color:var(--parchment)" class="num">Tuesday, September 15</p>
+        <p class="lock-time">8:12</p>
+      </div>
+
+      <div class="la-wrap">
+        <!-- Exception state turns the whole surface Amber (PRD §10) -->
+        <div class="la" style="border-color:var(--amber)">
+          <div class="la-top">
+            <span class="la-ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9.5h15L18 20H6L4.5 9.5z"/><path d="M8.5 9.5 12 4l3.5 5.5"/></svg></span>
+            <div class="la-t">Four healthy dinners</div>
+            <span class="chip chip-amber">Needs your input</span>
+          </div>
+          <p class="la-body num">Salmon is unavailable. Cod, same price · chicken, save $14.</p>
+          <div class="la-link" role="button" aria-label="Decide now. Opens the exception sheet.">
+            <span>Decide now</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+    <figcaption class="plate"><b>S-19c · Live Activity — exception</b> · exception state turns the surface Amber · one decision deep-link to S-10 · warning haptic pairs with the notification · state changes only, no animation loops</figcaption>
+  </figure>
+</main>
+</body>
+</html>
