@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=393">
+<title>S-01d · Continue with American Express — Varenne (v5 Instrument)</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .pips{display:flex;gap:6px;padding:2px 16px 0}
+  .pips i{width:8px;height:8px;border:1px solid var(--stone)}
+  .pips i.on{background:var(--grove);border-color:var(--grove)}
+  .head{padding:14px 16px 4px;font-size:26px;font-weight:700;letter-spacing:-.015em;line-height:1.15}
+  .sub{padding:6px 16px 0;font-size:14px;color:var(--graphite);line-height:1.5}
+  .lockup{margin:28px 16px 0;border:1px solid var(--ink);background:var(--white);padding:20px 16px;text-align:center}
+  .lockup .lx{display:flex;align-items:baseline;justify-content:center;gap:10px}
+  .lockup .a{font-size:20px;font-weight:700;letter-spacing:.02em}
+  .lockup .x{font-size:14px;color:var(--graphite)}
+  .lockup .cap{margin-top:10px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--graphite);font-weight:600}
+  .trust{margin:16px 16px 0;display:flex;gap:10px;align-items:flex-start}
+  .trust .ic{color:var(--grove)}
+  .ob-foot{padding:0 16px 28px;margin-top:auto;display:flex;flex-direction:column;gap:8px}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="plate">V5 Instrument · S-01d · Onboarding 4 of 5</div>
+  <div class="device">
+    <div class="island"></div>
+    <div class="statusbar"><span>9:41</span>
+      <div class="sicons">
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><rect x="0" y="7" width="2.5" height="4"/><rect x="4" y="5" width="2.5" height="6"/><rect x="8" y="3" width="2.5" height="8"/><rect x="12" y="1" width="2.5" height="10"/></svg>
+        <svg width="15" height="11" viewBox="0 0 15 11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"><path d="M1.5 4.4a9 9 0 0 1 12 0M4 7a5.5 5.5 0 0 1 7 0"/><rect x="6.3" y="9.1" width="2.4" height="1.9" fill="currentColor" stroke="none"/></svg>
+        <svg width="24" height="12" viewBox="0 0 24 12" fill="none" stroke="currentColor"><rect x=".5" y=".5" width="20" height="11" stroke-width="1"/><rect x="2" y="2" width="14" height="8" fill="currentColor" stroke="none"/><path d="M22 4v4" stroke-width="1.4"/></svg>
+      </div>
+    </div>
+    <div class="pips" style="margin-top:50px"><i></i><i></i><i></i><i class="on"></i><i></i></div>
+    <div class="head">Continue with American Express</div>
+    <div class="sub">Securely connect your account to add an eligible card and prefill the details you choose to share.</div>
+
+    <div class="lockup">
+      <div class="lx"><span class="a">Varenne</span><span class="x">×</span><span class="a">American Express</span></div>
+      <div class="cap">Equal-confidence partner lockup</div>
+    </div>
+
+    <div class="trust">
+      <svg class="ic"><use href="#i-lock"/></svg>
+      <div class="note" style="font-size:12px;color:var(--text-primary)">Varenne never receives your American Express password. Your payment credential is tokenized and can be revoked.</div>
+    </div>
+    <div class="trust">
+      <svg class="ic"><use href="#i-bill"/></svg>
+      <div class="note" style="font-size:12px;color:var(--text-primary)">Identity is verified by American Express. One card is added; no other account is connected during setup.</div>
+    </div>
+
+    <div class="ob-foot">
+      <button class="btn btn-pri btn-blk">Continue with American Express</button>
+      <button class="btn btn-qui btn-blk">Set up without Amex</button>
+    </div>
+    <div class="homebar"></div>
+  </div>
+</div>
+<svg class="defs" aria-hidden="true"><defs>
+<symbol id="i-lock" viewBox="0 0 24 24"><path d="M6 11h12v9H6zM9 11V8a3 3 0 0 1 6 0v3"/></symbol>
+<symbol id="i-bill" viewBox="0 0 24 24"><path d="M6 4.5h12v15H6zM9 9h6M9 12.5h6M9 16h3.5"/></symbol>
+</defs></svg>
+<script defer src="../../slideshow.js"></script></body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-06 · One choice — Varenne, The Correspondence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<main class="stage">
+  <div class="device">
+    <header class="statusbar">
+      <span class="num">9:41</span>
+      <span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="none" aria-hidden="true"><path d="M1 11h2M5 8v3M9 5v6M13 2v9M17 0v11" stroke="#171714" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M1 4.4A10.2 10.2 0 0 1 15 4.4M3.6 7a6.5 6.5 0 0 1 8.8 0M6.2 9.5a2.8 2.8 0 0 1 3.6 0" stroke="#171714" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="11.2" r="1" fill="#171714"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none" aria-hidden="true"><rect x=".7" y=".7" width="20" height="10.6" rx="3" stroke="#171714" stroke-width="1.2"/><rect x="2.5" y="2.5" width="13" height="7" rx="1.6" fill="#171714"/><path d="M22.8 4v4a2.2 2.2 0 0 0 0-4Z" fill="#171714"/></svg>
+      </span>
+    </header>
+
+    <header class="letterhead">
+      <div class="lh-top">
+        <p class="lh-mark">Varenne</p>
+        <p class="lh-meta num">For Alex Morgan<br>Tuesday, September 15 · 9:39 AM</p>
+      </div>
+      <div class="lh-rules"></div>
+    </header>
+
+    <div class="device-scroll">
+      <div style="padding:18px var(--gutter) 0">
+        <!-- the preference card, written as one short note -->
+        <section class="sheet note">
+          <div class="pm-slot">
+            <span class="postmark" aria-hidden="true">
+              <svg viewBox="0 0 72 72" fill="none">
+                <circle cx="36" cy="36" r="33.5" stroke="currentColor" stroke-width="1"/>
+                <circle cx="36" cy="36" r="21" stroke="currentColor" stroke-width="1"/>
+                <path id="pmB1" d="M 9 36 A 27 27 0 0 1 63 36" fill="none"/>
+                <path id="pmB2" d="M 10.5 36 A 25.5 25.5 0 0 0 61.5 36" fill="none"/>
+                <text font-size="6.4" letter-spacing="1.4" fill="currentColor" font-family="Instrument Sans, sans-serif"><textPath href="#pmB1" startOffset="50%" text-anchor="middle">ONE QUESTION</textPath></text>
+                <text font-size="6.4" letter-spacing="1.4" fill="currentColor" font-family="Instrument Sans, sans-serif"><textPath href="#pmB2" startOffset="50%" text-anchor="middle">SEP 15</textPath></text>
+                <text x="36" y="39" text-anchor="middle" font-size="9" fill="currentColor" font-family="Instrument Serif, serif">?</text>
+              </svg>
+            </span>
+          </div>
+          <div class="note-dateline">
+            <span class="who"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 5.5 8 1.8l6 3.7M3.4 5.4v8.2h9.2V5.4M6 13.6V9h4v4.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>The concierge</span></span>
+          </div>
+          <p class="small" style="margin-bottom:10px">One choice before I continue:</p>
+          <p class="salutation">Which direction feels right?</p>
+        </section>
+      </div>
+
+      <!-- answers are decisions, not messages: letterpress choice rows -->
+      <div style="padding:24px var(--gutter) 0; display:flex; flex-direction:column; gap:10px">
+        <button class="choice" aria-label="Fish-forward">
+          <span class="choice-mark" aria-hidden="true"></span>
+          <span>Fish-forward</span>
+          <span class="choice-side choice-caption">Salmon or cod twice</span>
+        </button>
+        <button class="choice" aria-label="Balanced">
+          <span class="choice-mark" aria-hidden="true"></span>
+          <span>Balanced</span>
+          <span class="choice-side choice-caption">Your usual table</span>
+        </button>
+        <button class="choice" aria-label="Mostly vegetarian">
+          <span class="choice-mark" aria-hidden="true"></span>
+          <span>Mostly vegetarian</span>
+          <span class="choice-side choice-caption">Fish once</span>
+        </button>
+      </div>
+
+      <div style="padding:18px var(--gutter) 12px">
+        <p class="small">Selection advances immediately. There is no send step.</p>
+      </div>
+      <div style="padding:6px var(--gutter) 28px">
+        <button class="btn btn--quiet" style="width:100%">You decide — use what you already know about me</button>
+      </div>
+    </div>
+
+    <span class="home-indicator" aria-hidden="true"></span>
+  </div>
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

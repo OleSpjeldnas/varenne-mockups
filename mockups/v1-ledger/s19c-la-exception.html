@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-19c — Live Activity · exception</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone" style="background:var(--tint-amber)">
+  <div class="screen" style="background:var(--tint-amber)">
+
+    <div style="padding:64px var(--pad-x) 0;text-align:center">
+      <p style="font-size:13px;font-weight:500;color:var(--graphite);font-variant-numeric:tabular-nums">Tuesday, September 15</p>
+      <p style="font-family:-apple-system,'SF Pro Display','Instrument Sans',sans-serif;font-size:76px;font-weight:500;letter-spacing:-.02em;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums">15:08</p>
+    </div>
+
+    <div style="padding:36px var(--pad-x) 0">
+
+      <div style="display:flex;justify-content:center;margin-bottom:18px">
+        <div style="width:150px;height:36px;background:var(--warning);border-radius:18px;display:flex;align-items:center;justify-content:space-between;padding:0 12px">
+          <span style="font-size:11px;font-weight:600;color:#FFFFFF">Needs your input</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 21 19H3L12 4Z"/><path d="M12 10v4"/><path d="M12 16.5v.5"/></svg>
+        </div>
+      </div>
+
+      <!-- exception state: the surface turns Amber, one decision deep-links -->
+      <div style="border:1px solid var(--warning);background:var(--white);border-top:3px solid var(--warning)">
+        <div style="border-bottom:1px solid var(--border);padding:10px 14px;display:flex;justify-content:space-between;align-items:center">
+          <span style="font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--graphite)">Varenne · Groceries</span>
+          <span class="chip chip--amber">Needs your input</span>
+        </div>
+        <div style="padding:12px 14px">
+          <p style="font-size:15px;font-weight:600;line-height:1.35;color:var(--ink)">I need your input on one change.</p>
+          <p class="val" style="margin-top:4px">Salmon is unavailable. Cod, same price, or chicken, save $14.</p>
+          <div class="kv" style="min-height:34px;padding:8px 0 4px"><span class="k">Either choice</span><span class="dots"></span><span class="v">Stays within $120</span></div>
+        </div>
+        <div style="border-top:1px solid var(--warning);padding:0">
+          <button style="width:100%;min-height:48px;background:var(--transactional-surface);border:0;font-family:var(--sans);font-size:14px;font-weight:600;color:var(--warning-ink);cursor:default">Review the change ›</button>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="position:absolute;bottom:0;left:0;right:0;padding:16px var(--pad-x) 22px;display:flex;justify-content:space-between;align-items:center">
+      <span class="small" style="padding:0">Flashlight</span>
+      <span class="small" style="padding:0">Camera</span>
+    </div>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-17d — Bills</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"><button class="side-link" style="padding:0;min-height:44px;background:none;border:0;font:inherit;color:var(--graphite)">‹ Home</button></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r">Section</span>
+      </div>
+      <div class="dbl"></div>
+    </header>
+
+    <main class="sheet" style="padding-top:18px">
+
+      <section>
+        <p class="lbl">Domain workspace · lens over the ledger</p>
+        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:8px">
+          <h1 class="doc-title" style="font-size:30px">Bills</h1>
+          <span class="chip chip--grove">Level 2</span>
+        </div>
+      </section>
+
+      <!-- due list: amount, due date, autopay, payment source -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">Due next</span></div>
+        <div class="cols" style="border-top:0;padding-top:0"><span class="c1">Bill</span><span class="c2">Due</span><span class="c3">Amount</span></div>
+        <ul class="lines zebra" style="border-top:1px solid var(--border-strong)">
+          <li style="border-top:0;padding:10px 8px;display:flex;gap:10px;align-items:baseline"><span style="flex:1.6"><b>Verizon Fios</b><span class="sub">autopay on · Amex •1005</span></span><span style="flex:1;text-align:right;font-size:12px;color:var(--graphite)">Sep 28</span><span style="flex:.9;text-align:right;font-weight:600;font-variant-numeric:tabular-nums">$84.99</span></li>
+          <li style="padding:10px 8px;display:flex;gap:10px;align-items:baseline"><span style="flex:1.6"><b>Equinox gym</b><span class="sub">autopay off · cancellation open</span></span><span style="flex:1;text-align:right;font-size:12px;color:var(--graphite)">Oct 1</span><span style="flex:.9;text-align:right;font-weight:600;font-variant-numeric:tabular-nums">$58.00</span></li>
+          <li style="padding:10px 8px;display:flex;gap:10px;align-items:baseline"><span style="flex:1.6"><b>Con Edison, electricity</b><span class="sub">resolved Sep 2 · paid Sep 4</span></span><span style="flex:1;text-align:right;font-size:12px;color:var(--graphite)">Paid</span><span style="flex:.9;text-align:right;font-weight:600;font-variant-numeric:tabular-nums">$182.00</span></li>
+        </ul>
+        <p class="small" style="padding-top:10px">Proof of payment: every paid line keeps its receipt in Activity — amount, source, date, confirmation number.</p>
+      </section>
+
+      <!-- scenario D, as sequential document sections -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">August electricity · the variance, in full</span></div>
+        <p class="pull" style="padding:8px 0 10px;font-size:18px">Why is my electricity bill so high this month?</p>
+        <p class="lede lede--mut" style="font-size:13.5px">The bill is $164 above your recent average. Most of the increase is a one-time adjustment. I can request an explanation before payment or pay it now and dispute the adjustment separately. I recommend requesting the explanation first.</p>
+      </section>
+
+      <!-- lightweight authorization: no spend, scope = contest only.
+           Shown in its confirmed state; the live signature below is the pay. -->
+      <section class="sec">
+        <p class="lbl">First signature · resolve, do not pay · approved Sep 1, 10:12 AM</p>
+        <div style="border-top:2px solid var(--ink);margin-top:8px">
+          <div class="kv" style="border-top:0"><span class="k">Scope</span><span class="dots"></span><span class="v">Contest the adjustment, do not pay yet</span></div>
+          <div class="kv"><span class="k">Maximum total</span><span class="dots"></span><span class="v">$0</span></div>
+          <div class="kv"><span class="k">Duration</span><span class="dots"></span><span class="v">One-time · completed</span></div>
+          <div class="kv"><span class="k">Protection</span><span class="dots"></span><span class="v">To authorized total <span class="legal-mark">[pending partner/legal]</span></span></div>
+          <div class="kv"><span class="k">Outcome</span><span class="dots"></span><span class="v"><span class="chip chip--moss">Resolved</span></span></div>
+        </div>
+        <p style="font-family:var(--serif);font-size:19px;color:var(--moss);padding:10px 0 2px">Resolved.</p>
+        <p class="val val--mut" style="font-size:13px">The provider removed the $96 adjustment. Your revised bill is $182 and is due September 4.</p>
+      </section>
+
+      <!-- chained authorization: the pay, live -->
+      <section class="sec" style="margin-bottom:6px">
+        <p class="lbl">Second signature · pay the revised bill</p>
+        <div style="background:var(--transactional-surface);border-top:2px solid var(--ink);margin-top:8px;padding:0 16px 14px">
+          <h1 class="auth-title" style="padding-top:14px;font-size:24px">Pay the electricity bill</h1>
+          <p class="auth-outcome">Pay $182.00 to Con Edison on September 4, from your Amex Platinum.</p>
+          <div class="auth-total" style="padding:10px 0"><span class="cap-lbl">Maximum<br>total</span><span class="amt" style="font-size:26px">$182</span></div>
+          <div class="blk" style="border-top:1px solid var(--border)">
+            <div class="bl"><span class="lbl">Payment</span></div>
+            <div class="bv"><div class="payline"><span class="cardart"></span><span class="pt">Amex Platinum ending 1005</span></div></div>
+          </div>
+          <div class="blk">
+            <div class="bl"><span class="lbl">Allowed<br>without asking</span></div>
+            <div class="bv"><ul class="lines"><li>Paying the revised $182.00 balance in full</li></ul></div>
+          </div>
+          <div class="auth-sep"></div>
+          <div class="blk" style="border-top:0">
+            <div class="bl"><span class="lbl">Will ask<br>before</span></div>
+            <div class="bv"><ul class="lines"><li>Paying anything above $182.00</li></ul></div>
+          </div>
+          <div class="blk">
+            <div class="bl"><span class="lbl">Duration</span></div>
+            <div class="bv"><p class="val">One-time authorization. Expires September 4, 11:59 PM.</p></div>
+          </div>
+          <div class="blk">
+            <div class="bl"><span class="lbl">Protection</span></div>
+            <div class="bv"><p class="val">Protected purchase — covered up to the authorized total <span class="legal-mark">[pending partner/legal]</span></p></div>
+          </div>
+          <div class="auth-actions" style="padding-bottom:4px">
+            <button class="btn btn--sec" style="flex:1">Edit</button>
+            <button class="btn btn--pri" style="flex:1.8" aria-label="Delegate: pay one hundred eighty-two dollars to Con Edison on September 4">Delegate</button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <div class="dock">
+      <div class="dock-in">
+        <div class="inputline"><span class="txt" style="color:var(--graphite)">Pay a bill, or question a charge…</span></div>
+        <button class="iconbtn" aria-label="Speak a request"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></button>
+      </div>
+    </div>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

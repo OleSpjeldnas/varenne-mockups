@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varenne · Components — The Atelier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .sheet{max-width:1180px;margin:0 auto;padding:40px 36px 80px}
+  .sheet>.h1{font-size:30px}
+  .comp{margin-top:36px;padding-top:26px;border-top:1px solid var(--line-strong)}
+  .comp h2{font:600 19px/1.3 var(--sans)}
+  .comp h2 .cid{color:var(--grove)}
+  .desc{font:400 13.5px/1.5 var(--sans);color:var(--graphite);margin-top:4px;max-width:640px}
+  .specs{display:flex;flex-wrap:wrap;gap:18px;margin-top:18px}
+  .spec{width:272px}
+  .slab{font:600 12px/1.3 var(--sans);color:var(--graphite);margin-bottom:8px}
+  .sw{background:var(--white);border-radius:var(--r-lg);padding:14px}
+  .sw--bg{background:var(--porcelain)}
+  .mini-title{font:600 14px/1.3 var(--sans)}
+  .mini-amt{font:700 24px/1.1 var(--sans);font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1}
+  .steps{display:flex;gap:5px}
+  .steps i{flex:1;height:5px;border-radius:3px;background:var(--line-strong)}
+  .steps i.on{background:var(--grove)}
+</style>
+</head>
+<body>
+<main class="sheet">
+  <h1 class="h1">Varenne — component library</h1>
+  <p class="sub mt8">The Atelier system: white objects on porcelain, no borders on cards (hairlines only inside), pills for actions, one primary action per surface. Every state required by PRD §8 is rendered below.</p>
+
+  <!-- C-01 -->
+  <section class="comp">
+    <h2><span class="cid">C-01</span> · Concierge input bar</h2>
+    <p class="desc">Docked on Home, compact elsewhere. The placeholder rotates through the seeded example requests.</p>
+    <div class="specs">
+      <div class="spec"><p class="slab">Idle — placeholder A</p>
+        <div class="askbar" style="margin:0"><span class="ask-ph">Plan groceries for four dinners this week</span><button class="micbtn"><svg class="ic ic-s" viewBox="0 0 24 24"><rect x="9.25" y="3" width="5.5" height="10.5" rx="2.75"/><path d="M6 11.5a6 6 0 0 0 12 0"/><path d="M12 17.5V21"/></svg></button></div>
+      </div>
+      <div class="spec"><p class="slab">Idle — placeholder B (rotation)</p>
+        <div class="askbar" style="margin:0"><span class="ask-ph">Get me to Zurich by Friday morning</span><button class="micbtn"><svg class="ic ic-s" viewBox="0 0 24 24"><rect x="9.25" y="3" width="5.5" height="10.5" rx="2.75"/><path d="M6 11.5a6 6 0 0 0 12 0"/><path d="M12 17.5V21"/></svg></button></div>
+      </div>
+      <div class="spec"><p class="slab">Focused — typing</p>
+        <div class="askbar" style="margin:0;box-shadow:inset 0 0 0 1.5px var(--grove)"><span class="ask-text">Buy groceries for four healthy din</span><button class="micbtn"><svg class="ic ic-s" viewBox="0 0 24 24"><rect x="9.25" y="3" width="5.5" height="10.5" rx="2.75"/><path d="M6 11.5a6 6 0 0 0 12 0"/><path d="M12 17.5V21"/></svg></button></div>
+      </div>
+      <div class="spec"><p class="slab">Listening</p>
+        <div class="askbar" style="margin:0"><span class="ask-ph">Listening…</span><button class="micbtn micbtn--live" aria-label="Listening"><svg class="ic ic-s" viewBox="0 0 24 24"><rect x="9.25" y="3" width="5.5" height="10.5" rx="2.75"/><path d="M6 11.5a6 6 0 0 0 12 0"/><path d="M12 17.5V21"/></svg></button></div>
+      </div>
+      <div class="spec"><p class="slab">Submitted — request becomes a record</p>
+        <div class="sw sw--bg"><p style="font:400 14px/1.45 var(--serif)">“Buy groceries for four healthy dinners this week. Keep it around $120.”</p><p class="serif-i mt6" style="font-size:14px;color:var(--grove)">I can take care of that.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-02 -->
+  <section class="comp">
+    <h2><span class="cid">C-02</span> · Preference card</h2>
+    <p class="desc">One consequential question per request. Buttons, not chat replies; selection advances immediately.</p>
+    <div class="specs">
+      <div class="spec"><p class="slab">Default</p>
+        <div class="sw">
+          <span class="chip chip-ink"><span class="dot"></span>One choice before I continue</span>
+          <p class="mini-title mt8" style="font:400 18px/1.3 var(--serif)">Which direction feels right?</p>
+          <div class="mt10" style="display:flex;flex-direction:column;gap:8px">
+            <span class="btn btn-line" style="min-height:44px;justify-content:flex-start">Fish-forward</span>
+            <span class="btn btn-line" style="min-height:44px;justify-content:flex-start">Balanced</span>
+            <span class="btn btn-line" style="min-height:44px;justify-content:flex-start">Mostly vegetarian</span>
+          </div>
+          <p class="micro mt8" style="text-align:center">You decide</p>
+        </div>
+      </div>
+      <div class="spec"><p class="slab">Selected</p>
+        <div class="sw">
+          <span class="chip chip-ink"><span class="dot"></span>One choice before I continue</span>
+          <p class="mini-title mt8" style="font:400 18px/1.3 var(--serif)">Which direction feels right?</p>
+          <div class="mt10" style="display:flex;flex-direction:column;gap:8px">
+            <span class="btn btn-line" style="min-height:44px;justify-content:flex-start">Fish-forward</span>
+            <span class="btn btn-line" style="min-height:44px;justify-content:space-between;background:var(--tint-grove);box-shadow:inset 0 0 0 1.5px var(--grove)">Balanced<svg class="ic ic-s" viewBox="0 0 24 24" style="color:var(--grove)"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+            <span class="btn btn-line" style="min-height:44px;justify-content:flex-start">Mostly vegetarian</span>
+          </div>
+        </div>
+      </div>
+      <div class="spec"><p class="slab">Skipped — steady-state chip form</p>
+        <div class="sw sw--bg">
+          <div class="rowline" style="gap:9px">
+            <svg class="ic ic-s" viewBox="0 0 24 24" style="color:var(--grove)"><path d="M16.5 3.5 20 7l-3.5 3.5"/><path d="M4 12V9.8A2.8 2.8 0 0 1 6.8 7H20"/><path d="M7.5 20.5 4 17l3.5-3.5"/><path d="M20 12v2.2a2.8 2.8 0 0 1-2.8 2.8H4"/></svg>
+            <span style="font:500 12.5px/1.45 var(--sans)">Using your usual: balanced, Wednesday delivery, under $120 — <b style="color:var(--grove)">change</b></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-03 -->
+  <section class="comp">
+    <h2><span class="cid">C-03</span> · Option card</h2>
+    <p class="desc">Travel options, three at most. The recommendation carries its reason.</p>
+    <div class="specs">
+      <div class="spec"><p class="slab">Default</p>
+        <div class="sw"><div class="spread"><span class="mini-title">Swiss · 8:25 PM</span><span class="mini-amt">$4,296</span></div><p class="micro mt4 tnum">Business · changes $600 · arrives 10:40 AM +1</p></div>
+      </div>
+      <div class="spec"><p class="slab">Recommended</p>
+        <div class="sw" style="background:var(--tint-grove);box-shadow:inset 0 0 0 1.5px var(--grove)">
+          <div class="spread"><span class="chip chip-grove"><span class="dot"></span>Recommended</span><span class="mini-amt">$4,418</span></div>
+          <p class="mini-title mt8">Swiss · 6:10 PM</p>
+          <p class="micro mt4 tnum">Business · fully changeable · arrives 8:25 AM +1</p>
+          <p class="micro mt6" style="color:var(--grove)">Best schedule, remains changeable</p>
+        </div>
+      </div>
+      <div class="spec"><p class="slab">Selected</p>
+        <div class="sw" style="box-shadow:inset 0 0 0 1.5px var(--grove)">
+          <div class="spread"><span class="mini-title">Swiss · 6:10 PM</span><span class="mini-amt">$4,418</span></div>
+          <p class="micro mt4" style="color:var(--grove)">Selected · continues to authorization</p>
+        </div>
+      </div>
+      <div class="spec"><p class="slab">Unavailable</p>
+        <div class="sw" style="opacity:.55">
+          <div class="spread"><span class="mini-title">Swiss · 9:55 PM</span><span class="mini-amt">$4,180</span></div>
+          <p class="micro mt4">Fare no longer available · updated 4 minutes ago</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-04 -->
+  <section class="comp">
+    <h2><span class="cid">C-04</span> · Assumptions chip</h2>
+    <p class="desc">Steady state (T4). Tapping reopens the preference card.</p>
+    <div class="specs">
+      <div class="spec"><p class="slab">Collapsed</p>
+        <div class="sw sw--bg rowline" style="gap:9px"><svg class="ic ic-s" viewBox="0 0 24 24" style="color:var(--grove)"><path d="M16.5 3.5 20 7l-3.5 3.5"/><path d="M4 12V9.8A2.8 2.8 0 0 1 6.8 7H20"/><path d="M7.5 20.5 4 17l3.5-3.5"/><path d="M20 12v2.2a2.8 2.8 0 0 1-2.8 2.8H4"/></svg><span style="font:500 12.5px/1.45 var(--sans)">Using your usual: balanced, Wednesday delivery, under $120 — <b style="color:var(--grove)">change</b></span></div>
+      </div>
+      <div class="spec"><p class="slab">Expanded — reopens C-02</p>
+        <div class="sw">
+          <p class="micro">These settings were used:</p>
+          <ul class="rows mt6">
+            <li style="min-height:30px"><span class="micro" style="flex:1">Balanced dinners</span><button class="linkrow" style="font-size:12px">Change</button></li>
+            <li style="min-height:30px"><span class="micro" style="flex:1">Wednesday delivery</span><button class="linkrow" style="font-size:12px">Change</button></li>
+            <li style="min-height:30px"><span class="micro tnum" style="flex:1">Under $120</span><button class="linkrow" style="font-size:12px">Change</button></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-05 -->
+  <section class="comp">
+    <h2><span class="cid">C-05</span> · Authorization sheet — the ceremony</h2>
+    <p class="desc">Nine blocks per PRD §7.5, structurally identical at every reuse (S-08, travel, subscription, bill, C-17, X-3). Presented here as a full White page; the grocery default below is the canonical anatomy.</p>
+    <div class="specs">
+      <div class="spec" style="width:360px"><p class="slab">Default — full anatomy (grocery)</p>
+        <div class="sw sw--bg" style="padding:16px">
+          <div class="sw" style="padding:16px">
+            <p class="cz-kicker" style="color:var(--grove);font-size:11.5px">Ready for your approval</p>
+            <p class="cz-title" style="font-size:16px">Authorize this grocery order</p>
+            <p class="cz-outcome" style="font-size:12.5px">Four balanced dinners, delivered Wednesday before 6:30 PM.</p>
+            <div class="cz-amount" style="margin-top:12px;padding:12px 20px"><span class="cz-amount-label" style="font-size:11.5px">Maximum total</span><span class="cz-amount-val tnum" style="font-size:30px;margin-top:5px">$120</span></div>
+            <div class="cz-pay" style="margin-top:12px;padding:9px 12px"><span class="cz-cardart" style="width:34px;height:24px"></span><span class="cz-pay-name" style="font-size:13px">Amex Platinum ending 1005</span></div>
+            <dl class="cz-blocks" style="margin-top:8px">
+              <div class="cz-b" style="padding:8px 0"><dt class="cz-lab" style="font-size:11.5px;color:var(--grove)">1–5 · Allowed without asking</dt><dd class="cz-txt" style="font-size:12.5px">Equivalent produce and brand substitutions.</dd></div>
+              <div class="cz-b" style="padding:8px 0"><dt class="cz-lab" style="font-size:11.5px;color:var(--amber-deep)">6 · Will ask before</dt><dd class="cz-txt" style="font-size:12.5px">Changing primary proteins or exceeding the limit.</dd></div>
+              <div class="cz-b" style="padding:8px 0"><dt class="cz-lab" style="font-size:11.5px">7 · Duration</dt><dd class="cz-txt" style="font-size:12.5px">One-time authorization. Expires tonight.</dd></div>
+            </dl>
+            <div class="cz-protect" style="margin-top:10px;min-height:42px;padding:9px 11px"><span class="cz-protect-t" style="font-size:11.5px">8 · Protected purchase — covered up to the authorized total</span><span class="legal">pending partner/legal</span></div>
+            <div class="cz-actions" style="margin-top:10px"><span class="btn btn-secondary" style="min-height:38px;font-size:13px">9 · Edit</span><span class="btn btn-primary" style="min-height:38px;font-size:14px">Delegate</span></div>
+          </div>
+          <p class="micro mt8" style="text-align:center">Blocks 1–4: title, outcome, maximum total, payment.</p>
+        </div>
+      </div>
+      <div class="spec"><p class="slab">Editing</p>
+        <div class="sw">
+          <p class="micro">Mandate fields editable; changes return to the plan</p>
+          <div class="rowline mt8" style="justify-content:space-between;background:var(--tint-grove);border-radius:var(--r-md);padding:10px 12px;box-shadow:inset 0 0 0 1.5px var(--grove)">
+            <span style="font:600 12.5px/1 var(--sans)">Maximum total</span>
+            <span class="mini-amt" style="font-size:22px;color:var(--grove)">$120</span>
+            <svg class="ic ic-s" viewBox="0 0 24 24" style="color:var(--grove)"><path d="M4.5 19.5h3L19 8a2.1 2.1 0 0 0-3-3L4.5 16.5v3z"/><path d="M13.5 6.5l3 3"/></svg>
+          </div>
+          <p class="micro mt8">Discretion and escalation lists editable line by line.</p>
+        </div>
+      </div>
+      <div class="spec"><p class="slab">Face ID prompt</p>
+        <div class="sw sw--bg" style="text-align:center">
+          <svg class="ic" viewBox="0 0 24 24" style="width:40px;height:40px;margin:0 auto;color:var(--graphite)"><path d="M4.5 8.5v-2a2 2 0 0 1 2-2h2"/><path d="M15.5 4.5h2a2 2 0 0 1 2 2v2"/><path d="M19.5 15.5v2a2 2 0 0 1-2 2h-2"/><path d="M8.5 19.5h-2a2 2 0 0 1-2-2v-2"/><path d="M9 9.5v1.5"/><path d="M15 9.5v1.5"/><path d="M9.3 15c.8.7 1.7 1 2.7 1s1.9-.3 2.7-1"/></svg>
+          <p class="mini-title mt8">Confirming Face ID</p>
+          <p class="micro mt4">Firm confirmation haptic on success</p>
+        </div>
+      </div>
+      <div class="spec"><p class="slab">Confirmed</p>
+        <div class="sw">
+          <div class="rowline" style="gap:9px"><svg class="ic ic-s" viewBox="0 0 24 24" style="color:var(--moss)"><circle cx="12" cy="12" r="8.5"/><path d="M8.3 12.4l2.5 2.6 4.9-5.4"/></svg><span class="mini-title">Authorized</span></div>
+          <p class="micro mt6 tnum">Face ID · today 2:58 PM · maximum $120 · expires tonight</p>
+        </div>
+      </div>
+      <div class="spec"><p class="slab">Expired</p>
+        <div class="sw">
+          <span class="chip chip-stone"><span class="dot"></span>Authorization expired</span>
+          <p class="mini-title mt8">Nothing was purchased.</p>
+          <p class="micro mt4">One-tap “Prepare again” rebuilds the request.</p>
+        </div>
+      </div>
+      <div class="spec"><p class="slab">Declined</p>
+        <div class="sw">
+          <p class="mini-title">Not authorized</p>
+          <p class="micro mt4">Neutral copy, no urgency. The sheet remains ready; nothing was charged.</p>
+          <div class="mt8"><span class="btn btn-secondary btn-sm">Edit</span> <span class="btn btn-primary btn-sm">Delegate</span></div>
+        </div>
+      </div>
+      <div class="spec" style="width:560px"><p class="slab">Structural identity across domains — same nine blocks, same order</p>
+        <div class="sw">
+          <ul class="rows">
+            <li style="min-height:34px"><span class="micro" style="flex:1"><b>Grocery</b> — “Authorize this grocery order” · max $120 · proteins &amp; limit ask-first · expires tonight</span></li>
+            <li style="min-height:34px"><span class="micro" style="flex:1"><b>Travel</b> — “Ready to book” · max $4,800 · airline, cabin, dates, total ask-first · expires tonight</span></li>
+            <li style="min-height:34px"><span class="micro" style="flex:1"><b>Subscription</b> — “Cancel Paramount+” · max $0 · no replacement created · takes effect immediately</span></li>
+            <li style="min-height:34px"><span class="micro" style="flex:1"><b>Bills</b> — “Pay the electricity bill” · max $182 · no autopay change · one-time, Sep 4</span></li>
+            <li style="min-height:34px"><span class="micro" style="flex:1"><b>Connection (C-17)</b> — “Connect United” · max $0 · miles and purchases ask-first · scoped to the trip</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-06 -->
+  <section class="comp">
+    <h2><span class="cid">C-06</span> · Status card</h2>
+    <p class="desc">State changes only — never narration, never progress bars.</p>
+    <div class="specs">
+      <div class="spec"><p class="slab">Handling</p>
+        <div class="sw">
+          <div class="rowline"><span class="glyph glyph--sm" style="width:32px;height:32px"><svg class="ic ic-s" viewBox="0 0 24 24"><path d="M5.5 8.5h13l-1.2 11a1.8 1.8 0 0 1-1.8 1.6H8.5a1.8 1.8 0 0 1-1.8-1.6l-1.2-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg></span><span style="flex:1"><span class="mini-title" style="display:block">This week’s groceries</span><span class="micro tnum">Delivery today 5:00–6:00 PM</span></span></div>
+          <div class="rowline mt8" style="gap:6px"><span class="chip chip-handling"><span class="dot"></span>Being handled</span><span class="chip chip-quiet tnum">Up to $120</span></div>
+        </div>
+      </div>
+      <div class="spec"><p class="slab">Needs input — Amber</p>
+        <div class="sw">
+          <div class="rowline"><span class="glyph glyph--sm glyph--amber" style="width:32px;height:32px"><svg class="ic ic-s" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.8v4.7"/><path d="M12 16.2h.01"/></svg></span><span style="flex:1"><span class="mini-title" style="display:block">Salmon is unavailable.</span><span class="micro">Two choices, both within budget</span></span></div>
+          <div class="mt8"><span class="chip chip-attention"><span class="dot"></span>Needs your input</span></div>
+        </div>
+      </div>
+      <div class="spec"><p class="slab">Needs attention — Brick</p>
+        <div class="sw">
+          <div class="rowline"><span class="glyph glyph--sm glyph--brick" style="width:32px;height:32px"><svg class="ic ic-s" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.8v4.7"/><path d="M12 16.2h.01"/></svg></span><span style="flex:1"><span class="mini-title" style="display:block">Gym cancellation</span><span class="micro">Phone verification required</span></span></div>
+          <div class="mt8"><span class="chip chip-brick"><span class="dot"></span>Needs attention</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-07 -->
+  <section class="comp">
+    <h2><span class="cid">C-07</span> · Exception sheet</h2>
+    <p class="desc">Warning haptic on presentation. Rare by design.</p>
+    <div class="specs">
+      <div class="spec"><p class="slab">Within mandate — resumes instantly</p>
+        <div class="sw">
+          <span class="chip chip-attention"><span class="dot"></span>Needs your input</span>
+          <p class="mt8" style="font:400 16px/1.3 var(--serif)">I need your input on one change.</p>
+          <p class="micro mt4">Salmon is unavailable. Cod, same price · Chicken, save $14.</p>
+          <p class="micro mt6">Either choice stays within your $120 limit.</p>
+        </div>
+      </div>
+      <div class="spec"><p class="slab">Exceeds mandate — chains to C-05</p>
+        <div class="sw">
+          <span class="chip chip-attention"><span class="dot"></span>Needs your input</span>
+          <p class="mt8" style="font:400 16px/1.3 var(--serif)">I need your input on one change.</p>
+          <p class="micro mt4 tnum">The basket now totals $132 — $12 above your $120 limit.</p>
+          <p class="micro mt6">Raising the cap opens a new authorization.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-08 -->
+  <section class="comp">
+    <h2><span class="cid">C-08</span> · Completion card</h2>
+    <p class="desc">Quiet state transition, subtle success haptic, no celebration.</p>
+    <div class="specs">
+      <div class="spec"><p class="slab">Completed</p>
+        <div class="sw">
+          <div class="rowline" style="gap:9px"><svg class="ic ic-s" viewBox="0 0 24 24" style="color:var(--moss)"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span style="font:400 20px/1 var(--serif);color:var(--moss)">Handled.</span></div>
+          <p class="micro mt6 tnum">Whole Foods · $114.82 · delivery Wednesday 5:00–6:00 PM</p>
+          <p class="micro mt4" style="color:var(--moss)">Within budget. No protein changes.</p>
+          <p class="micro mt4">Receipt saved in Activity.</p>
+        </div>
+      </div>
+      <div class="spec"><p class="slab">Verified — follow-through passed</p>
+        <div class="sw">
+          <div class="rowline" style="gap:9px"><svg class="ic ic-s" viewBox="0 0 24 24" style="color:var(--moss)"><circle cx="12" cy="12" r="8.5"/><path d="M8.3 12.4l2.5 2.6 4.9-5.4"/></svg><span style="font:400 20px/1 var(--serif);color:var(--moss)">Handled.</span><span class="chip chip-moss" style="margin-left:auto"><span class="dot"></span>Confirmed</span></div>
+          <p class="micro mt6 tnum">Delivered Sep 9, 6:12 PM · verified next morning</p>
+          <p class="micro mt4">Quiet notification only.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-09 -->
+  <section class="comp">
+    <h2><span class="cid">C-09</span> · Ledger row — all ten lifecycle states</h2>
+    <p class="desc">Glyph, interpretation, status chip, amount, date. Label + color, never color alone.</p>
+    <div class="specs" style="width:100%">
+      <div class="sw" style="width:560px">
+        <ul class="rows">
+          <li style="min-height:38px"><span style="flex:1;font:500 13px/1.3 var(--sans)">Groceries this week</span><span class="chip chip-ink"><span class="dot"></span>One choice before I continue</span><span class="micro tnum" style="width:64px;text-align:right">~$120</span></li>
+          <li style="min-height:38px"><span style="flex:1;font:500 13px/1.3 var(--sans)">Groceries this week</span><span class="chip chip-grove"><span class="dot"></span>Ready for your approval</span><span class="micro tnum" style="width:64px;text-align:right">$120</span></li>
+          <li style="min-height:38px"><span style="flex:1;font:500 13px/1.3 var(--sans)">This week’s groceries</span><span class="chip chip-handling"><span class="dot"></span>Being handled</span><span class="micro tnum" style="width:64px;text-align:right">$120 max</span></li>
+          <li style="min-height:38px"><span style="flex:1;font:500 13px/1.3 var(--sans)">This week’s groceries</span><span class="chip chip-attention"><span class="dot"></span>Needs your input</span><span class="micro tnum" style="width:64px;text-align:right">$120 max</span></li>
+          <li style="min-height:38px"><span style="flex:1;font:500 13px/1.3 var(--sans)">Gym cancellation</span><span class="chip chip-brick"><span class="dot"></span>Needs attention</span><span class="micro tnum" style="width:64px;text-align:right">$0</span></li>
+          <li style="min-height:38px"><span style="flex:1;font:500 13px/1.3 var(--sans)">Weekly groceries</span><span class="chip chip-moss"><span class="dot"></span>Handled</span><span class="micro tnum" style="width:64px;text-align:right">$114.82</span></li>
+          <li style="min-height:38px"><span style="flex:1;font:500 13px/1.3 var(--sans)">Weekly groceries</span><span class="chip chip-moss"><span class="dot"></span>Confirmed</span><span class="micro tnum" style="width:64px;text-align:right">$114.82</span></li>
+          <li style="min-height:38px"><span style="flex:1;font:500 13px/1.3 var(--sans)">Weekly groceries</span><span class="chip chip-handling"><span class="dot"></span>Cancelled by you</span><span class="micro tnum" style="width:64px;text-align:right">$0</span></li>
+          <li style="min-height:38px"><span style="flex:1;font:500 13px/1.3 var(--sans)">Flight to London</span><span class="chip chip-stone"><span class="dot"></span>Authorization expired</span><span class="micro tnum" style="width:64px;text-align:right">$0</span></li>
+          <li style="min-height:38px"><span style="flex:1;font:500 13px/1.3 var(--sans)">Paramount+</span><span class="chip chip-moss"><span class="dot"></span>Cancelled</span><span class="micro tnum" style="width:64px;text-align:right">$22.99/mo</span></li>
+        </ul>
+        <p class="micro mt8">Composing state has no ledger row — it lives in C-01 and the concierge entry.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-10 -->
+  <section class="comp">
+    <h2><span class="cid">C-10</span> · Record timeline</h2>
+    <p class="desc">Timestamped, verifiable, complete — including the member’s own decisions.</p>
+    <div class="specs">
+      <div class="spec"><p class="slab">With exception and follow-through</p>
+        <div class="sw">
+          <div class="rowline" style="gap:10px"><span class="micro tnum" style="width:52px">2:58 PM</span><span class="micro">Authorized — maximum $120, Face ID</span></div>
+          <div class="rowline mt4" style="gap:10px"><span class="micro tnum" style="width:52px">4:05 PM</span><span class="micro" style="color:var(--amber-deep)">Exception: salmon unavailable</span></div>
+          <div class="rowline mt4" style="gap:10px"><span class="micro tnum" style="width:52px">4:20 PM</span><span class="micro">You chose cod, same price</span></div>
+          <div class="rowline mt4" style="gap:10px"><span class="micro tnum" style="width:52px">6:12 PM</span><span class="micro" style="color:var(--moss)">Delivered · verified next morning</span></div>
+        </div>
+      </div>
+      <div class="spec"><p class="slab">Without exception or follow-through</p>
+        <div class="sw">
+          <div class="rowline" style="gap:10px"><span class="micro tnum" style="width:52px">9:12 AM</span><span class="micro">Request received</span></div>
+          <div class="rowline mt4" style="gap:10px"><span class="micro tnum" style="width:52px">9:14 AM</span><span class="micro">Authorized — maximum $22.99 cancel, Face ID</span></div>
+          <div class="rowline mt4" style="gap:10px"><span class="micro tnum" style="width:52px">9:15 AM</span><span class="micro" style="color:var(--moss)">Cancelled. Access continues through Sep 18.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-11 -->
+  <section class="comp">
+    <h2><span class="cid">C-11</span> · Connection card</h2>
+    <p class="desc">Capabilities, not a badge. Can / cannot / last used, per BB §10.7.</p>
+    <div class="specs">
+      <div class="spec"><p class="slab">Active</p>
+        <div class="sw"><div class="spread"><span class="mini-title">Whole Foods</span><span class="chip chip-grove"><span class="dot"></span>Active</span></div><p class="micro mt6">Can place grocery orders under $150</p><p class="micro">Must ask before premium substitutions</p><p class="micro mt2">Last used Wednesday</p></div>
+      </div>
+      <div class="spec"><p class="slab">Paused</p>
+        <div class="sw"><div class="spread"><span class="mini-title">Whole Foods</span><span class="chip chip-handling"><span class="dot"></span>Paused</span></div><p class="micro mt6">Routine paused with it. Nothing charged.</p><p class="micro mt2">Paused by you · Oct 1</p></div>
+      </div>
+      <div class="spec"><p class="slab">Revoked</p>
+        <div class="sw" style="opacity:.75"><div class="spread"><span class="mini-title">Walmart</span><span class="chip chip-stone"><span class="dot"></span>Revoked</span></div><p class="micro mt6">No access since revocation. History kept in Activity.</p><p class="micro mt2">Revoked Aug 12</p></div>
+      </div>
+      <div class="spec"><p class="slab">Never used</p>
+        <div class="sw"><div class="spread"><span class="mini-title">United</span><span class="chip chip-quiet">Not connected</span></div><p class="micro mt6">Could view and manage trips, apply MileagePlus status</p><p class="micro">Cannot redeem miles without approval</p><p class="micro mt2">Declined Sep 12 · connect anytime</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-12 -->
+  <section class="comp">
+    <h2><span class="cid">C-12</span> · Instrument card</h2>
+    <p class="desc">Card art is brand-neutral Deep Grove; the Amex name carries the partner.</p>
+    <div class="specs">
+      <div class="spec"><p class="slab">Default</p>
+        <div class="sw rowline"><span class="cz-cardart" style="width:52px;height:36px"></span><span style="flex:1"><span class="mini-title" style="display:block">Amex Platinum ending 1005</span><span class="micro">Tokenized · Varenne never holds the password</span></span></div>
+      </div>
+      <div class="spec"><p class="slab">Selected in C-05</p>
+        <div class="sw rowline" style="box-shadow:inset 0 0 0 1.5px var(--grove)"><span class="cz-cardart" style="width:52px;height:36px"></span><span style="flex:1"><span class="mini-title" style="display:block">Amex Platinum ending 1005</span><span class="micro">Paying for this authorization</span></span><svg class="ic ic-s" viewBox="0 0 24 24" style="color:var(--grove)"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-13 -->
+  <section class="comp">
+    <h2><span class="cid">C-13</span> · Limit control</h2>
+    <p class="desc">Cap editor. Editing chains to the ceremony — a cap is authority.</p>
+    <div class="specs">
+      <div class="spec"><p class="slab">View</p>
+        <div class="sw rowline" style="justify-content:space-between"><span class="micro">Weekly maximum</span><span class="mini-amt">$120</span></div>
+      </div>
+      <div class="spec"><p class="slab">Editing — chains to C-05</p>
+        <div class="sw" style="box-shadow:inset 0 0 0 1.5px var(--grove)">
+          <div class="rowline" style="justify-content:space-between"><span class="micro">Weekly maximum</span><span class="mini-amt" style="color:var(--grove)">$150</span></div>
+          <div class="mt8"><span class="btn btn-primary btn-sm">Continue to authorize</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-14 -->
+  <section class="comp">
+    <h2><span class="cid">C-14</span> · Permission-level stepper</h2>
+    <p class="desc">Levels 1–5 per BB §9.6, always with the plain pair: can handle without asking / will ask before.</p>
+    <div class="specs" style="width:100%">
+      <div class="sw" style="width:560px">
+        <div class="spread"><span class="micro">Level 1 · Prepare</span><div class="steps" style="width:120px"><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
+        <p class="micro mt4">Researches and prepares; you complete checkout.</p>
+        <hr class="hr" style="margin:8px 0">
+        <div class="spread"><span class="micro">Level 2 · One-time</span><div class="steps" style="width:120px"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div></div>
+        <p class="micro mt4">One clearly defined action up to a fixed amount.</p>
+        <hr class="hr" style="margin:8px 0">
+        <div class="spread"><span class="micro">Level 3 · Domain</span><div class="steps" style="width:120px"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div></div>
+        <p class="micro mt4">A familiar category within limits, e.g. weekly groceries under $150.</p>
+        <hr class="hr" style="margin:8px 0">
+        <div class="spread"><span class="micro">Level 4 · Standing routine</span><div class="steps" style="width:120px"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div>
+        <p class="micro mt4">Repeats a known task, subject to exception rules.</p>
+        <hr class="hr" style="margin:8px 0">
+        <div class="spread"><span class="micro">Level 5 · Proactive</span><div class="steps" style="width:120px"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div>
+        <p class="micro mt4">Identifies and resolves agreed problems — still gated by the ceremony.</p>
+      </div>
+      <div class="spec"><p class="slab">Changing — chains to C-05</p>
+        <div class="sw" style="box-shadow:inset 0 0 0 1.5px var(--grove)">
+          <p class="mini-title">Groceries → Standing routine</p>
+          <div class="steps mt8"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+          <p class="micro mt8">Every Wednesday under $120, asking only about protein changes.</p>
+          <div class="mt8"><span class="btn btn-primary btn-sm">Authorize routine</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-15 -->
+  <section class="comp">
+    <h2><span class="cid">C-15</span> · Status chip — all ten states</h2>
+    <p class="desc">Dot + label + tint. Colors per PRD §5; text always carries the meaning.</p>
+    <div class="specs">
+      <div class="sw" style="width:560px;display:flex;flex-wrap:wrap;gap:8px">
+        <span class="chip chip-ink"><span class="dot"></span>One choice before I continue</span>
+        <span class="chip chip-grove"><span class="dot"></span>Ready for your approval</span>
+        <span class="chip chip-handling"><span class="dot"></span>Being handled</span>
+        <span class="chip chip-attention"><span class="dot"></span>Needs your input</span>
+        <span class="chip chip-moss"><span class="dot"></span>Handled</span>
+        <span class="chip chip-moss"><span class="dot"></span>Booked</span>
+        <span class="chip chip-moss"><span class="dot"></span>Cancelled</span>
+        <span class="chip chip-moss"><span class="dot"></span>Paid</span>
+        <span class="chip chip-moss"><span class="dot"></span>Resolved</span>
+        <span class="chip chip-moss"><span class="dot"></span>Confirmed</span>
+        <span class="chip chip-brick"><span class="dot"></span>Needs attention</span>
+        <span class="chip chip-handling"><span class="dot"></span>Cancelled by you</span>
+        <span class="chip chip-stone"><span class="dot"></span>Authorization expired</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-16 -->
+  <section class="comp">
+    <h2><span class="cid">C-16</span> · Proactive card</h2>
+    <p class="desc">At most one, only when useful, timely, and actionable (BB §9.8). Dismiss is one tap, no guilt.</p>
+    <div class="specs">
+      <div class="spec"><p class="slab">Default</p>
+        <div class="sw sw--bg">
+          <div class="spread"><span class="chip chip-grove"><span class="dot"></span>One suggestion</span><button aria-label="Dismiss"><svg class="ic ic-xs" viewBox="0 0 24 24" style="color:var(--graphite)"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button></div>
+          <p class="micro mt6 tnum">Zurich hotel rate dropped $180 and remains refundable.</p>
+          <div class="mt6"><span class="linkrow" style="font-size:12.5px">Rebook</span></div>
+        </div>
+      </div>
+      <div class="spec"><p class="slab">Acted</p>
+        <div class="sw rowline" style="gap:9px"><svg class="ic ic-s" viewBox="0 0 24 24" style="color:var(--grove)"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="micro" style="flex:1">Rebook opened — the change still requires authorization.</span></div>
+      </div>
+      <div class="spec"><p class="slab">Dismissed</p>
+        <div class="sw" style="opacity:.6"><p class="micro">Suggestion dismissed. It will not repeat for this booking.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-17 -->
+  <section class="comp">
+    <h2><span class="cid">C-17</span> · Grant ceremony</h2>
+    <p class="desc">C-05 anatomy plus the merchant hop. Mid-task, never an onboarding checklist.</p>
+    <div class="specs">
+      <div class="spec"><p class="slab">Proposed</p>
+        <div class="sw"><p class="mini-title">Connect United</p><p class="micro mt4">Use your MileagePlus status and manage this trip.</p><p class="micro mt4">Max $0 — a connection never spends money.</p><div class="mt8"><span class="btn btn-secondary btn-sm">Not now</span> <span class="btn btn-primary btn-sm">Connect United</span></div></div>
+      </div>
+      <div class="spec"><p class="slab">Merchant approval</p>
+        <div class="sw sw--bg"><p class="mini-title" style="text-align:center">United MileagePlus</p><p class="micro mt6" style="text-align:center">Approve with Face ID · partner surface, ink on white</p></div>
+      </div>
+      <div class="spec"><p class="slab">Confirmed</p>
+        <div class="sw rowline" style="gap:9px"><svg class="ic ic-s" viewBox="0 0 24 24" style="color:var(--grove)"><circle cx="12" cy="12" r="8.5"/><path d="M8.3 12.4l2.5 2.6 4.9-5.4"/></svg><span class="mini-title">United connected</span></div>
+      </div>
+      <div class="spec"><p class="slab">Declined — task continues</p>
+        <div class="sw"><p class="mini-title">Not now</p><p class="micro mt4">The booking continued unaffected; only the benefit was forfeited.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-18 -->
+  <section class="comp">
+    <h2><span class="cid">C-18</span> · Human-handoff card</h2>
+    <p class="desc">Copy verbatim BB §9.10. Context-preserved indicator is part of the card.</p>
+    <div class="specs">
+      <div class="spec"><p class="slab">Offered</p>
+        <div class="sw sw--bg"><p style="font:400 15px/1.4 var(--serif)">I am bringing in a specialist. They will have the full context.</p><p class="micro mt6">Context attached: request, authorization, every step</p><div class="mt8"><span class="btn btn-primary btn-sm">Call with me now</span></div></div>
+      </div>
+      <div class="spec"><p class="slab">Connecting</p>
+        <div class="sw"><p class="mini-title">Connecting you now</p><p class="micro mt4">The line will open in a moment. You can leave.</p></div>
+      </div>
+      <div class="spec"><p class="slab">Connected</p>
+        <div class="sw"><div class="rowline" style="gap:9px"><svg class="ic ic-s" viewBox="0 0 24 24" style="color:var(--moss)"><circle cx="12" cy="12" r="8.5"/><path d="M8.3 12.4l2.5 2.6 4.9-5.4"/></svg><span class="mini-title">Connected · Maria, merchant support</span></div><p class="micro mt6">Handoff logged in the record.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C-19 -->
+  <section class="comp">
+    <h2><span class="cid">C-19</span> · Empty states</h2>
+    <p class="desc">Calm, honest, no fake data. One per surface.</p>
+    <div class="specs">
+      <div class="spec"><p class="slab">Home — new member</p>
+        <div class="sw sw--bg" style="text-align:center;padding:20px 16px"><p style="font:400 17px/1.3 var(--serif)">Welcome, Alex.</p><p class="micro mt4">Start with one small thing.</p></div>
+      </div>
+      <div class="spec"><p class="slab">Activity</p>
+        <div class="sw" style="text-align:center;padding:20px 16px"><p class="mini-title">Nothing yet</p><p class="micro mt4">Every request you make will live here, with its receipt.</p></div>
+      </div>
+      <div class="spec"><p class="slab">Groceries</p>
+        <div class="sw" style="text-align:center;padding:20px 16px"><p class="mini-title">No plan this week</p><p class="micro mt4">Ask once — “groceries for four dinners” is enough.</p></div>
+      </div>
+      <div class="spec"><p class="slab">Travel</p>
+        <div class="sw" style="text-align:center;padding:20px 16px"><p class="mini-title">No trips</p><p class="micro mt4">When you book, itineraries and watches appear here.</p></div>
+      </div>
+      <div class="spec"><p class="slab">Subscriptions</p>
+        <div class="sw" style="text-align:center;padding:20px 16px"><p class="mini-title">None found</p><p class="micro mt4">Connect is not required — I can audit what you pay for.</p></div>
+      </div>
+      <div class="spec"><p class="slab">Bills</p>
+        <div class="sw" style="text-align:center;padding:20px 16px"><p class="mini-title">No bills yet</p><p class="micro mt4">Due dates, autopay, and variances will collect here.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <p class="micro" style="margin-top:36px">Iconography: one line family, 1.75 stroke, rounded joins. Photography: the tonal arch placeholder only, on Home and onboarding. Motion and haptics: see NOTES.md.</p>
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

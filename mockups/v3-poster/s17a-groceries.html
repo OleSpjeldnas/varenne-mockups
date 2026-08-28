@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varenne — S-17a · Groceries</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .plate-tight{padding:8px 16px}
+  .as-block{padding:6px 0}
+  .marker{margin-bottom:4px}
+  .as-label{margin-bottom:2px}
+  .as-text{line-height:1.4}
+  .ledger-chiprow{margin-top:2px}
+  .dock-field,.dock-mic{height:44px}
+</style>
+</head>
+<body>
+<main class="stack">
+<div class="frame">
+<div class="phone">
+  <div class="statusbar"><span class="sb-time">9:41</span><span class="sb-icons"><svg width="17" height="12" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="0.5"/><rect x="4.5" y="5" width="3" height="7" rx="0.5"/><rect x="9" y="2.5" width="3" height="9.5" rx="0.5"/><rect x="13.5" y="0" width="3" height="12" rx="0.5"/></svg><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 13 0"/><path d="M4 6.8a6.2 6.2 0 0 1 8 0"/><path d="M6.6 9.3a2.6 2.6 0 0 1 2.8 0"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none" stroke="currentColor" stroke-width="1"><rect x="0.5" y="0.5" width="21" height="11" rx="3"/><rect x="2.5" y="2.5" width="14" height="7" rx="1.5" fill="currentColor" stroke="none"/><path d="M23.5 4v4"/></svg></span></div>
+  <div class="notch"></div>
+
+  <div class="masthead">
+    <a class="wordmark" href="#" style="display:flex;align-items:center;gap:8px"><span class="glyph sm"><svg viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></span>Varenne<b>.</b></a>
+    <span class="chip chip-prepared"><span class="dot"></span>Level 2 · One-time authorization</span>
+  </div>
+
+  <div class="hero" style="padding-top:4px;padding-bottom:0">
+    <h1 class="hero-title" style="font-size:42px">Groceries</h1>
+  </div>
+
+  <!-- routine (formed in scenario F; shown post-F, October 6) -->
+  <div class="section" style="margin-top:8px">
+    <div class="marker"></div>
+    <div class="section-h"><p class="section-t">Routine</p><a class="section-link" href="#">Change or pause</a></div>
+    <div class="plate plate-tight" style="margin-top:4px">
+      <p class="row-t">Weekly groceries</p>
+      <p class="row-s" style="margin-top:2px">Wednesdays · under <span class="tnum">$120</span> · delivery 5:00–6:00 PM</p>
+      <p style="margin:4px 0 0;display:flex;gap:10px;align-items:center">
+        <span class="chip chip-prepared"><span class="dot"></span>Standing</span>
+        <span class="captionline">Authorized October 6 · adjustable in Wallet</span>
+      </p>
+    </div>
+  </div>
+
+  <!-- this week's plan -->
+  <div class="section" style="margin-top:8px">
+    <div class="marker"></div>
+    <p class="section-t">This week&rsquo;s plan</p>
+    <div class="plate plate-tight" style="margin-top:4px">
+      <p class="row-t">Four balanced dinners</p>
+      <p class="row-s" style="margin-top:2px">Standard prep · Wednesday before 6:30 PM · <span class="tnum">$114.82</span> last week</p>
+      <p style="margin:4px 0 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+        <span class="pill" style="height:24px">Balanced</span><span class="pill" style="height:24px">Household of 2</span><span class="pill" style="height:24px">Aisle preference</span>
+      </p>
+    </div>
+  </div>
+
+  <!-- substitution rules -->
+  <div class="section" style="margin-top:8px">
+    <div class="marker"></div>
+    <p class="section-t">Substitution rules</p>
+    <div class="plate" style="margin-top:4px;padding:4px 20px">
+      <div class="as-block" style="border-bottom:1px solid var(--border)">
+        <div class="as-label"><span class="glyph"><svg viewBox="0 0 24 24"><path d="m4 12.5 5.5 5.5L20 6.5"/></svg></span>Allowed without asking</div>
+        <p class="as-text">Equivalent produce and brand substitutions.</p>
+      </div>
+      <div class="as-block" style="border-bottom:0">
+        <div class="as-label"><span class="glyph"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.7 9.4a2.4 2.4 0 1 1 3.3 2.2c-.7.3-1 .8-1 1.5v.3"/><path d="M12 16.4v.1"/></svg></span>Will ask before</div>
+        <p class="as-text">Changing primary proteins, or exceeding the cap.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- filtered ledger -->
+  <div class="section" style="margin-top:8px;margin-bottom:0">
+    <div class="marker"></div>
+    <div class="section-h"><p class="section-t">Grocery records</p><a class="section-link" href="#">All groceries</a></div>
+    <div class="ledger-row" style="padding:4px 0 8px">
+      <span class="glyph"><svg viewBox="0 0 24 24"><path d="M4 9.5h16l-1.4 9.5a2 2 0 0 1-2 1.7H7.4a2 2 0 0 1-2-1.7L4 9.5Z"/><path d="M8.5 9.5a3.5 3.5 0 0 1 7 0"/></svg></span>
+      <div class="ledger-main"><p class="ledger-t">Four balanced dinners</p><div class="ledger-chiprow"><span class="chip chip-handling"><span class="dot"></span>Being handled</span></div></div>
+      <div class="ledger-r"><p class="amount" style="color:var(--graphite)">Up to $120</p><p class="date">Today</p></div>
+    </div>
+    <div class="ledger-row" style="padding:4px 0 8px">
+      <span class="glyph"><svg viewBox="0 0 24 24"><path d="M4 9.5h16l-1.4 9.5a2 2 0 0 1-2 1.7H7.4a2 2 0 0 1-2-1.7L4 9.5Z"/><path d="M8.5 9.5a3.5 3.5 0 0 1 7 0"/></svg></span>
+      <div class="ledger-main"><p class="ledger-t">Groceries for the week</p><div class="ledger-chiprow"><span class="chip chip-verified"><span class="dot"></span>Confirmed · delivered</span></div></div>
+      <div class="ledger-r"><p class="amount">$118.40</p><p class="date">Sep 9</p></div>
+    </div>
+  </div>
+
+  <div class="spacer" style="min-height:4px"></div>
+
+  <!-- shared concierge entry -->
+  <div class="dock" style="padding-bottom:20px">
+    <div class="dock-field" style="font-size:14px">Repeat last week&rsquo;s groceries</div>
+    <div class="dock-mic" aria-label="Speak a request"><span class="glyph white"><svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3Z"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18.5V21"/></svg></span></div>
+  </div>
+
+</div>
+<p class="frame-label">S-17a · Groceries workspace — header + routine card (post-scenario F), plan, preferences, substitution rules, filtered ledger, shared concierge entry · a lens over the same ledger</p>
+</div>
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

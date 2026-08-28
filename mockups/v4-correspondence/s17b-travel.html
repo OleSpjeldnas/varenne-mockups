@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-17b · Travel — Varenne, The Correspondence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .opt{border:1px solid var(--rule);border-radius:var(--r-inner);background:var(--transactional-surface);padding:14px 16px;width:100%;text-align:left;font-family:var(--sans)}
+  .opt+.opt{margin-top:10px}
+  .opt--rec{border-color:var(--grove-line);background:var(--grove-tint)}
+  .opt-head{display:flex;align-items:baseline;gap:10px}
+  .opt-when{font-size:17px;font-weight:600;color:var(--ink)}
+  .opt-price{margin-left:auto;font-size:17px;font-weight:600}
+  .opt-sub{font-size:13px;color:var(--text-secondary);margin-top:3px}
+  .opt-reason{font-size:13.5px;color:var(--grove-deep);margin-top:9px;padding-top:9px;border-top:1px solid var(--grove-line);line-height:1.5}
+</style>
+</head>
+<body>
+<main class="stage">
+  <div class="device">
+    <header class="statusbar">
+      <span class="num">9:41</span>
+      <span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="none" aria-hidden="true"><path d="M1 11h2M5 8v3M9 5v6M13 2v9M17 0v11" stroke="#171714" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M1 4.4A10.2 10.2 0 0 1 15 4.4M3.6 7a6.5 6.5 0 0 1 8.8 0M6.2 9.5a2.8 2.8 0 0 1 3.6 0" stroke="#171714" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="11.2" r="1" fill="#171714"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none" aria-hidden="true"><rect x=".7" y=".7" width="20" height="10.6" rx="3" stroke="#171714" stroke-width="1.2"/><rect x="2.5" y="2.5" width="13" height="7" rx="1.6" fill="#171714"/><path d="M22.8 4v4a2.2 2.2 0 0 0 0-4Z" fill="#171714"/></svg>
+      </span>
+    </header>
+
+    <header class="letterhead">
+      <div class="lh-top">
+        <p class="lh-mark">Travel</p>
+        <p class="lh-meta num">Wednesday, September 16<br><span class="pill pill--prepared" style="margin-top:4px">Level 2 · one-time authorization</span></p>
+      </div>
+      <div class="lh-rules"></div>
+    </header>
+
+    <div class="device-scroll" style="padding-bottom:12px">
+      <!-- the itinerary on file -->
+      <section style="padding:16px var(--gutter) 0">
+        <p class="desk-label"><span>On the books</span></p>
+        <section class="sheet note sheet--white" style="padding:16px var(--gutter)">
+          <p class="salutation" style="font-size:21px">Zurich, Thursday to Sunday</p>
+          <div style="height:12px"></div>
+          <div class="kv"><span class="kv-key">Out</span><span class="kv-val num">Thu, Sep 17 · 6:10 PM · Swiss Business · nonstop</span></div>
+          <div class="kv"><span class="kv-key">Back</span><span class="kv-val num">Sun, Sep 20 · 11:35 AM · Swiss Business · nonstop</span></div>
+          <div class="kv"><span class="kv-key">Seats</span><span class="kv-val num">3A out · 2A back · aisle, as you prefer</span></div>
+          <div class="kv"><span class="kv-key">Fare</span><span class="kv-val">Changeable, refundable within 24 hours</span></div>
+          <div class="kv"><span class="kv-key">Watch</span><span class="kv-val">No schedule changes. I will watch for them.</span></div>
+        </section>
+      </section>
+
+      <!-- traveler and loyalty -->
+      <section style="padding:20px var(--gutter) 0">
+        <p class="desk-label"><span>Traveler and loyalty</span></p>
+        <section class="sheet" style="padding:6px 18px 8px">
+          <div class="kv"><span class="kv-key">Traveler</span><span class="kv-val num">Alex Morgan · passport US · aisle, nonstop preferred</span></div>
+          <div class="kv"><span class="kv-key">United</span><span class="kv-val" style="display:flex;align-items:center;gap:10px;justify-content:space-between">MileagePlus, applied to this trip<button class="ink-link">Manage</button></span></div>
+          <div class="kv"><span class="kv-key">Fare watches</span><span class="kv-val num">Zurich in October · watching quietly</span></div>
+        </section>
+      </section>
+
+      <!-- the prepared options: three, with a point of view -->
+      <section style="padding:20px var(--gutter) 0">
+        <p class="desk-label"><span>Prepared: three ways to Zurich</span></p>
+        <section class="sheet note" style="padding:18px var(--gutter)">
+          <p class="salutation" style="font-size:20px">I found three nonstop options.</p>
+          <div style="height:16px"></div>
+
+          <button class="opt opt--rec" aria-label="Selected option: Swiss 6:10 PM, one thousand one hundred eighty-four dollars, recommended">
+            <span class="opt-head"><span class="opt-when num">6:10 PM</span><span class="opt-price num">$1,184</span></span>
+            <p class="opt-sub num">Swiss LX 53 · Business · arrives 8:05 AM · changeable</p>
+            <p class="opt-reason">Best schedule, remains changeable — I recommend this one.</p>
+          </button>
+          <button class="opt" aria-label="Swiss 8:30 PM, one thousand two hundred forty dollars">
+            <span class="opt-head"><span class="opt-when num">8:30 PM</span><span class="opt-price num">$1,240</span></span>
+            <p class="opt-sub num">Swiss LX 55 · Business · arrives 10:15 AM · changeable</p>
+          </button>
+          <button class="opt" aria-label="United 5:45 PM, nine hundred ninety-two dollars">
+            <span class="opt-head"><span class="opt-when num">5:45 PM</span><span class="opt-price num">$992</span></span>
+            <p class="opt-sub num">United UA 72 · Business · arrives 7:50 AM · basic fare, non-changeable</p>
+          </button>
+
+          <div style="height:16px"></div>
+          <div class="btn-row">
+            <button class="btn btn--primary" aria-label="Continue to the authorization sheet with the recommended option">Continue</button>
+          </div>
+          <p class="small" style="text-align:center;margin-top:10px">The booking itself is committed only on the authorization sheet.</p>
+        </section>
+      </section>
+
+      <!-- the letter the options lead to: the same nine blocks as every other domain -->
+      <section style="padding:20px var(--gutter) 0">
+        <p class="desk-label"><span>The letter it leads to</span></p>
+        <section class="auth" aria-label="Travel authorization, Ready to book">
+          <div class="auth-head">
+            <span class="auth-head-brand">Varenne · for your approval</span>
+            <span class="auth-seal" aria-hidden="true">V</span>
+          </div>
+          <h2 class="auth-title" style="font-size:17px">Ready to book</h2>
+          <p class="auth-outcome" style="font-size:14px">New York to Zurich, Thursday, September 17. Swiss Business. Return Sunday, September 20.</p>
+          <div class="auth-block auth-block--amount" style="margin-top:12px;padding:10px 0 9px">
+            <div><p class="auth-label">Maximum total</p><p class="auth-amount num" style="font-size:24px">$4,800</p></div>
+            <p class="auth-amount-note num">Fare quoted $1,184 · the cap is the ceiling</p>
+          </div>
+          <div class="auth-block" style="margin-top:11px">
+            <p class="auth-label">Payment</p>
+            <div class="instrument">
+              <span class="instrument-art num" aria-hidden="true">PLATINUM</span>
+              <span class="instrument-name">Use Amex Platinum ending 1005</span>
+              <span class="instrument-note" style="margin-left:auto">Tokenized</span>
+            </div>
+          </div>
+          <div class="auth-block" style="margin-top:11px">
+            <p class="auth-label">Allowed without asking</p>
+            <ul class="auth-lines"><li>Seat and meal preferences applied from your traveler profile.</li></ul>
+          </div>
+          <div class="auth-block" style="margin-top:11px">
+            <p class="auth-label">Will ask before</p>
+            <ul class="auth-lines"><li>Ask before changing airline, cabin, dates, or total.</li></ul>
+          </div>
+          <div class="auth-block" style="margin-top:11px">
+            <p class="auth-label">Duration</p>
+            <p class="auth-line" style="font-size:14px">One-time authorization. Expires tonight.</p>
+          </div>
+          <div class="auth-block" style="margin-top:11px">
+            <p class="auth-label">Protection</p>
+            <p class="auth-line" style="font-size:14px">Protected purchase — covered up to the authorized total <em class="pending">[pending partner/legal]</em></p>
+          </div>
+          <div class="auth-actions" style="margin-top:16px">
+            <button class="btn btn--secondary">Edit</button>
+            <button class="btn btn--primary" aria-label="Delegate: authorize up to $4,800 for this booking, expires tonight">Delegate</button>
+          </div>
+          <p class="auth-faceid">Delegate is confirmed with Face ID.</p>
+        </section>
+      </section>
+
+      <!-- filtered ledger -->
+      <section style="padding:20px var(--gutter) 0">
+        <p class="desk-label"><span>Travel record</span></p>
+        <section class="sheet" style="padding:6px 18px">
+          <div class="row">
+            <span class="row-glyph" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.2 8.8 13.8 2.4 10 14l-2.3-4-5.5-1.2Z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="row-main"><span class="row-title">Zurich, Thursday to Sunday</span><span class="row-sub num">Sep 12 · departs tomorrow</span></span>
+            <span class="row-side"><span class="amount num">$4,418</span><span class="pill pill--completed">Booked</span></span>
+          </div>
+          <div class="row">
+            <span class="row-glyph" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.2 8.8 13.8 2.4 10 14l-2.3-4-5.5-1.2Z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="row-main"><span class="row-title">Lisbon, weekend</span><span class="row-sub num">Aug 28 · flown</span></span>
+            <span class="row-side"><span class="amount num">$2,314</span><span class="pill pill--verified">Confirmed</span></span>
+          </div>
+        </section>
+        <button class="ink-link" style="margin-top:6px">The whole travel record, in Activity</button>
+      </section>
+    </div>
+
+    <div style="padding:10px var(--gutter) 8px;flex:none">
+      <div class="penline">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2 16h14M3.8 12.6 13.4 3l1.6 1.6-9.6 9.6-2.4.8.8-2.4Z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="penline-word">Ask for something in travel</span>
+        <span class="penline-mic" role="img" aria-label="Microphone">
+          <svg width="17" height="17" viewBox="0 0 17 17" fill="none" aria-hidden="true"><rect x="5.6" y="1.6" width="5.8" height="9.6" rx="2.9" stroke="currentColor" stroke-width="1.4"/><path d="M3.2 8.2a5.3 5.3 0 0 0 10.6 0M8.5 13.5V16" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </span>
+      </div>
+    </div>
+    <span class="home-indicator" aria-hidden="true"></span>
+  </div>
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

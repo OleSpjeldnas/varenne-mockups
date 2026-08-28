@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-17c · Subscriptions — Varenne, The Correspondence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .sub-acts{display:flex;gap:14px;padding:10px 0 14px;flex-wrap:wrap}
+  .sub-acts button{background:none;border:none;font-family:var(--sans);font-size:13.5px;font-weight:500;color:var(--action);min-height:44px;padding:0}
+</style>
+</head>
+<body>
+<main class="stage">
+  <div class="device">
+    <header class="statusbar">
+      <span class="num">9:41</span>
+      <span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="none" aria-hidden="true"><path d="M1 11h2M5 8v3M9 5v6M13 2v9M17 0v11" stroke="#171714" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M1 4.4A10.2 10.2 0 0 1 15 4.4M3.6 7a6.5 6.5 0 0 1 8.8 0M6.2 9.5a2.8 2.8 0 0 1 3.6 0" stroke="#171714" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="11.2" r="1" fill="#171714"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none" aria-hidden="true"><rect x=".7" y=".7" width="20" height="10.6" rx="3" stroke="#171714" stroke-width="1.2"/><rect x="2.5" y="2.5" width="13" height="7" rx="1.6" fill="#171714"/><path d="M22.8 4v4a2.2 2.2 0 0 0 0-4Z" fill="#171714"/></svg>
+      </span>
+    </header>
+
+    <header class="letterhead">
+      <div class="lh-top">
+        <p class="lh-mark">Subscriptions</p>
+        <p class="lh-meta num">Wednesday, September 16<br><span class="pill pill--prepared" style="margin-top:4px">Level 2 · one-time authorization</span></p>
+      </div>
+      <div class="lh-rules"></div>
+    </header>
+
+    <div class="device-scroll" style="padding-bottom:12px">
+      <!-- the recurring-cost list -->
+      <section style="padding:16px var(--gutter) 0">
+        <p class="desk-label"><span>What recurs, and when</span></p>
+        <section class="sheet" style="padding:2px 18px 0">
+          <div class="row" style="align-items:flex-start;flex-direction:column;gap:0">
+            <div style="display:flex;align-items:center;gap:13px;width:100%;padding-top:15px">
+              <span class="row-glyph" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.4 8a5.4 5.4 0 1 1-1.9-4.1M13.4 2.6v3h-3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="row-main">
+                <span class="row-title">Paramount+</span>
+                <span class="row-sub num">Renews Friday, Sep 18 · $22.99 monthly</span>
+              </span>
+              <span class="row-side"><span class="pill pill--exception">Rises soon</span></span>
+            </div>
+            <p class="small" style="margin-top:8px">Last watched 41 days ago.</p>
+            <div class="sub-acts">
+              <button>Cancel</button><button>Pause</button><button>Switch plan</button><button>Negotiate</button>
+            </div>
+          </div>
+          <div class="row">
+            <span class="row-glyph" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.4 8a5.4 5.4 0 1 1-1.9-4.1M13.4 2.6v3h-3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="row-main"><span class="row-title">Netflix</span><span class="row-sub num">Renews Oct 2 · $15.49 monthly</span></span>
+            <span class="row-side"><span class="amount num">$15.49</span></span>
+          </div>
+          <div class="row">
+            <span class="row-glyph" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.4 8a5.4 5.4 0 1 1-1.9-4.1M13.4 2.6v3h-3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="row-main"><span class="row-title">Spotify</span><span class="row-sub num">Renews Sep 28 · $11.99 monthly</span></span>
+            <span class="row-side"><span class="amount num">$11.99</span></span>
+          </div>
+          <div class="row">
+            <span class="row-glyph" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.4 8a5.4 5.4 0 1 1-1.9-4.1M13.4 2.6v3h-3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="row-main"><span class="row-title">The Times</span><span class="row-sub num">Renews Oct 5 · $4.25 weekly</span></span>
+            <span class="row-side"><span class="amount num">$4.25</span></span>
+          </div>
+        </section>
+        <p class="small" style="margin-top:12px">Every action — cancel, pause, switch, negotiate — runs through the same authorization sheet as any purchase.</p>
+      </section>
+
+      <!-- estimated usage: the proactive note, verbatim -->
+      <section style="padding:20px var(--gutter) 0">
+        <p class="desk-label"><span>Quiet observations</span></p>
+        <section class="sheet note" style="padding:16px var(--gutter)">
+          <div class="note-dateline" style="margin-bottom:10px"><span class="who">The concierge</span><span class="num">Sep 16 · 8:02 AM</span></div>
+          <p class="serif-i" style="font-size:17.5px;line-height:1.55;color:var(--ink);max-width:32ch">You appear to pay $22.99 each month for Paramount+. It renews Friday. Cancel it?</p>
+          <div style="height:12px"></div>
+          <button class="ink-link ink-link--under" aria-label="Cancel Paramount+ before it renews, subject to authorization">Answer the note</button>
+        </section>
+      </section>
+
+      <!-- the letter it leads to: same nine blocks, no money moves -->
+      <section style="padding:20px var(--gutter) 0">
+        <p class="desk-label"><span>The letter it leads to</span></p>
+        <section class="auth" aria-label="Cancel Paramount+ authorization">
+          <div class="auth-head">
+            <span class="auth-head-brand">Varenne · for your approval</span>
+            <span class="auth-seal" aria-hidden="true">V</span>
+          </div>
+          <h2 class="auth-title" style="font-size:17px">Cancel Paramount+</h2>
+          <p class="auth-outcome" style="font-size:14px">Access may continue through September 18. No replacement subscription will be created.</p>
+          <div class="auth-block auth-block--amount" style="margin-top:12px;padding:10px 0 9px">
+            <div><p class="auth-label">Maximum total</p><p class="auth-amount num" style="font-size:24px">$0</p></div>
+            <p class="auth-amount-note">Nothing will be charged.<br>Charges stop, they do not start.</p>
+          </div>
+          <div class="auth-block" style="margin-top:11px">
+            <p class="auth-label">Payment</p>
+            <div class="instrument">
+              <span class="instrument-art num" aria-hidden="true">PLATINUM</span>
+              <span class="instrument-name">Amex Platinum ending 1005</span>
+              <span class="instrument-note" style="margin-left:auto">The charge to stop</span>
+            </div>
+          </div>
+          <div class="auth-block" style="margin-top:11px">
+            <p class="auth-label">Allowed without asking</p>
+            <ul class="auth-lines"><li>Confirming the cancellation took effect.</li></ul>
+          </div>
+          <div class="auth-block" style="margin-top:11px">
+            <p class="auth-label">Will ask before</p>
+            <ul class="auth-lines"><li>Any fee, retention offer, or replacement plan.</li></ul>
+          </div>
+          <div class="auth-block" style="margin-top:11px">
+            <p class="auth-label">Duration</p>
+            <p class="auth-line" style="font-size:14px">Takes effect before Friday’s renewal. One-time authorization.</p>
+          </div>
+          <div class="auth-block" style="margin-top:11px">
+            <p class="auth-label">Protection</p>
+            <p class="auth-line" style="font-size:14px">Protected purchase — covered up to the authorized total <em class="pending">[pending partner/legal]</em></p>
+          </div>
+          <div class="auth-actions" style="margin-top:16px">
+            <button class="btn btn--secondary">Keep it</button>
+            <button class="btn btn--primary" aria-label="Cancel subscription: stop the Paramount+ renewal, no charge">Cancel subscription</button>
+          </div>
+          <p class="auth-faceid">Confirmed with Face ID.</p>
+        </section>
+      </section>
+
+      <!-- filtered ledger -->
+      <section style="padding:20px var(--gutter) 0">
+        <p class="desk-label"><span>Subscription record</span></p>
+        <section class="sheet" style="padding:6px 18px">
+          <div class="row">
+            <span class="row-glyph" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.4 8a5.4 5.4 0 1 1-1.9-4.1M13.4 2.6v3h-3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="row-main"><span class="row-title">Paramount+ cancellation</span><span class="row-sub num">Pending your word</span></span>
+            <span class="row-side"><span class="pill pill--prepared">Ready for your approval</span></span>
+          </div>
+          <div class="row">
+            <span class="row-glyph" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.4 8a5.4 5.4 0 1 1-1.9-4.1M13.4 2.6v3h-3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="row-main"><span class="row-title">Movie streaming service</span><span class="row-sub num">Aug 30 · access ended Sep 2</span></span>
+            <span class="row-side"><span class="pill pill--cancelled">Cancelled by you</span></span>
+          </div>
+          <div class="row">
+            <span class="row-glyph" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.4 8a5.4 5.4 0 1 1-1.9-4.1M13.4 2.6v3h-3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="row-main"><span class="row-title">Cloud storage</span><span class="row-sub num">Jul 14 · cancelled on your word</span></span>
+            <span class="row-side"><span class="pill pill--verified">Confirmed</span></span>
+          </div>
+        </section>
+        <button class="ink-link" style="margin-top:6px">The whole subscription record, in Activity</button>
+      </section>
+    </div>
+
+    <div style="padding:10px var(--gutter) 8px;flex:none">
+      <div class="penline">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2 16h14M3.8 12.6 13.4 3l1.6 1.6-9.6 9.6-2.4.8.8-2.4Z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="penline-word">Ask about a subscription</span>
+        <span class="penline-mic" role="img" aria-label="Microphone">
+          <svg width="17" height="17" viewBox="0 0 17 17" fill="none" aria-hidden="true"><rect x="5.6" y="1.6" width="5.8" height="9.6" rx="2.9" stroke="currentColor" stroke-width="1.4"/><path d="M3.2 8.2a5.3 5.3 0 0 0 10.6 0M8.5 13.5V16" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </span>
+      </div>
+    </div>
+    <span class="home-indicator" aria-hidden="true"></span>
+  </div>
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

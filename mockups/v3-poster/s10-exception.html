@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varenne — S-10 · Exception</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<main class="stack">
+<div class="frame">
+<div class="phone">
+
+  <!-- dimmed ground: Home beneath the exception sheet -->
+  <div style="position:absolute;inset:0;z-index:50">
+    <div class="statusbar"><span class="sb-time">9:41</span><span class="sb-icons"><svg width="17" height="12" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="0.5"/><rect x="4.5" y="5" width="3" height="7" rx="0.5"/><rect x="9" y="2.5" width="3" height="9.5" rx="0.5"/><rect x="13.5" y="0" width="3" height="12" rx="0.5"/></svg><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 13 0"/><path d="M4 6.8a6.2 6.2 0 0 1 8 0"/><path d="M6.6 9.3a2.6 2.6 0 0 1 2.8 0"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none" stroke="currentColor" stroke-width="1"><rect x="0.5" y="0.5" width="21" height="11" rx="3"/><rect x="2.5" y="2.5" width="14" height="7" rx="1.5" fill="currentColor" stroke="none"/><path d="M23.5 4v4"/></svg></span></div>
+    <div class="masthead">
+      <a class="wordmark" href="#">Varenne<b>.</b></a>
+      <nav class="navlinks"><a class="navlink active" href="#">Home</a><a class="navlink" href="#">Activity</a><a class="navlink" href="#">Wallet</a></nav>
+    </div>
+    <div class="hero"><h1 class="hero-title" style="font-size:64px">Tuesday</h1><p class="hero-meta"><b>September 15</b> · New York</p></div>
+  </div>
+  <div class="scrim"></div>
+  <div class="notch"></div>
+
+  <!-- ============ C-07 exception sheet · within mandate ============ -->
+  <section class="sheet exc-sheet" role="dialog" aria-label="Exception: salmon is unavailable. Two choices stay within your $120 limit.">
+    <div class="grabber"></div>
+    <div class="marker" style="background:var(--amber);margin-top:12px"></div>
+
+    <h2 class="exc-title">I need your input on one change.</h2>
+
+    <p class="exc-what">Salmon is unavailable.</p>
+    <p class="exc-what-sub">One substitution is needed for Wednesday&rsquo;s dinner. Handling is paused until you choose.</p>
+
+    <div class="exc-opts">
+      <button class="exc-opt primary" aria-label="Cod, same price. Recommended. Stays within your $120 limit.">
+        <span class="glyph white"><svg viewBox="0 0 24 24"><path d="m4 12.5 5.5 5.5L20 6.5"/></svg></span>
+        <span class="exc-opt-name">Cod</span>
+        <span class="exc-opt-delta">Same price</span>
+        <span class="exc-reco">Recommended</span>
+      </button>
+      <button class="exc-opt" aria-label="Chicken, save $14">
+        <span class="exc-opt-name">Chicken</span>
+        <span class="exc-opt-delta">Save $14</span>
+        <span class="glyph graphite sm"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></span>
+      </button>
+    </div>
+
+    <p class="exc-mandate">Either choice stays within your <b class="tnum" style="color:var(--ink)">$120</b> limit.</p>
+
+    <p class="exc-escape"><a class="btn-link" href="#">Choose another option</a></p>
+    <p class="captionline" style="margin-top:8px">A decision resumes handling instantly; nothing above the cap can be approved here.</p>
+  </section>
+
+</div>
+<p class="frame-label">S-10 · Exception (C-07, within mandate) — one change, two choices, one escape · BB §11.4 copy · warning haptic on arrival</p>
+</div>
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

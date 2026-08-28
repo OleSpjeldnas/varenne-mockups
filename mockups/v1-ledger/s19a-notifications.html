@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-19a — Notifications</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r">Notifications</span>
+      </div>
+      <div class="dbl"></div>
+    </header>
+
+    <main class="sheet" style="padding-top:18px">
+
+      <section>
+        <h1 class="doc-title" style="font-size:26px">Four reasons to interrupt</h1>
+        <p class="small" style="padding-top:8px">Fewer notifications after installing Varenne, not more. Approval · exception · completion · proactive. Everything else waits for the weekly brief.</p>
+      </section>
+
+      <!-- the four types, copy verbatim from BB §9.9 -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">Approval</span></div>
+        <div class="notif" style="margin-top:8px">
+          <span class="glyph"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"><path d="M3.5 13.5 21 4l-6.5 17-2.8-7.2L3.5 13.5Z"/></svg></span>
+          <div style="flex:1">
+            <div class="nh"><span>Varenne</span><span>now</span></div>
+            <p class="ntitle">Ready for your approval</p>
+            <p class="nbody">Ready to book: nonstop to Zurich, $1,184.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="sec-head sec-head--warn"><span class="t">Exception</span></div>
+        <div class="notif notif--warn" style="margin-top:8px">
+          <span class="glyph"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--warning-ink)"><path d="M12 4 21 19H3L12 4Z"/><path d="M12 10v4"/><path d="M12 16.5v.5"/></svg></span>
+          <div style="flex:1">
+            <div class="nh"><span>Varenne</span><span>3:07 PM</span></div>
+            <p class="ntitle">The fare changed by $86. Approve or keep looking?</p>
+            <p class="nbody">One decision. Everything else continues.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="sec-head"><span class="t" style="color:var(--moss)">Completion</span></div>
+        <div class="notif notif--ok" style="margin-top:8px">
+          <span class="glyph"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--moss)"><path d="M4 8h16l-1.2 11a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 8Z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg></span>
+          <div style="flex:1">
+            <div class="nh"><span>Varenne</span><span>4:46 PM</span></div>
+            <p class="ntitle">Your request is handled</p>
+            <p class="nbody">Handled. Your groceries arrive 5:00–6:00 PM.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="sec-head"><span class="t">Proactive</span></div>
+        <div class="notif" style="margin-top:8px">
+          <span class="glyph"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5"/><path d="M20 4v4.5h-4.5"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.5"/><path d="M4 20v-4.5h4.5"/></svg></span>
+          <div style="flex:1">
+            <div class="nh"><span>Varenne</span><span>8:02 AM</span></div>
+            <p class="ntitle">A subscription is increasing</p>
+            <p class="nbody">Your streaming plan rises to $29.99 next week. Cancel or keep it?</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" style="margin-bottom:6px">
+        <div class="sec-head sec-head--soft"><span class="t">Everything else</span></div>
+        <div class="kv kv--mut" style="border-top:0"><span class="k">Weekly brief</span><span class="dots"></span><span class="v">Reserved on Home</span></div>
+        <div class="kv kv--mut"><span class="k">Time-sensitive risk</span><span class="dots"></span><span class="v">Sent immediately</span></div>
+        <p class="small" style="padding-top:8px">Subjects follow the plain rules: Ready for your approval · One choice before I continue · Your request is handled · Your booking is confirmed · Your refund has posted · A subscription is increasing · Your flight needs attention.</p>
+      </section>
+
+    </main>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

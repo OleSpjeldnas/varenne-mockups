@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=393">
+<title>X-4 · Connection revoked mid-routine — Varenne (v5 Instrument)</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .ws{padding:12px 16px 16px;display:flex;flex-direction:column;gap:10px}
+  .wmod{border:1px solid var(--border);background:var(--surface)}
+  .wh{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 12px;border-bottom:1px solid var(--hair)}
+  .att{border-color:color-mix(in srgb, var(--brick) 55%, var(--stone))}
+  .att-t{font-size:17px;font-weight:700;padding:12px 12px 4px;line-height:1.3}
+  .att-s{font-size:12.5px;color:var(--graphite);padding:0 12px 10px;line-height:1.5}
+  .rt{display:grid;grid-template-columns:1fr 1fr 1fr;column-gap:8px}
+  .rc{border-top:1px solid var(--hair);padding:7px 12px 8px}
+  .rc .rl{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--graphite)}
+  .rc .rv{font-size:12.5px;font-weight:600;margin-top:2px}
+  .reconn{display:flex;align-items:center;gap:10px;padding:0 12px 12px}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="plate">V5 Instrument · X-4 · Connection revoked mid-routine · Wed Oct 14, 8:30 AM</div>
+  <div class="device">
+    <div class="island"></div>
+    <div class="statusbar"><span>9:41</span>
+      <div class="sicons">
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><rect x="0" y="7" width="2.5" height="4"/><rect x="4" y="5" width="2.5" height="6"/><rect x="8" y="3" width="2.5" height="8"/><rect x="12" y="1" width="2.5" height="10"/></svg>
+        <svg width="15" height="11" viewBox="0 0 15 11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"><path d="M1.5 4.4a9 9 0 0 1 12 0M4 7a5.5 5.5 0 0 1 7 0"/><rect x="6.3" y="9.1" width="2.4" height="1.9" fill="currentColor" stroke="none"/></svg>
+        <svg width="24" height="12" viewBox="0 0 24 12" fill="none" stroke="currentColor"><rect x=".5" y=".5" width="20" height="11" stroke-width="1"/><rect x="2" y="2" width="14" height="8" fill="currentColor" stroke="none"/><path d="M22 4v4" stroke-width="1.4"/></svg>
+      </div>
+    </div>
+
+    <div class="chassis">
+      <span class="id">Varenne <em>· Groceries · Routine</em></span>
+      <span class="datum">Oct 14 · 8:30 AM</span>
+    </div>
+
+    <div class="content ws">
+
+      <!-- needs attention, brick -->
+      <div class="wmod att">
+        <div class="wh"><span class="lg" style="color:var(--brick)">Needs attention</span><span class="lg"><span class="n">routine paused</span></span></div>
+        <div class="att-t">The weekly routine is paused.</div>
+        <div class="att-s">You revoked the Whole Foods connection on Oct 13. The routine cannot place this week's order without it — nothing was purchased and nothing will be, until you reconnect or choose another store.</div>
+        <div class="reconn">
+          <button class="btn btn-pri" style="flex:1" aria-label="Reconnect Whole Foods: grant ceremony with Face ID, same as the original connection">Reconnect Whole Foods</button>
+          <button class="btn btn-sec">Use another store</button>
+        </div>
+      </div>
+
+      <!-- routine card paused -->
+      <div class="wmod">
+        <div class="wh"><span class="lg">Routine · weekly groceries</span><span class="chip chip-attention" style="padding:2px 6px"><span class="led led-brick"></span>Paused</span></div>
+        <div class="rt">
+          <div class="rc"><div class="rl">Cadence</div><div class="rv">Every Wednesday</div><div class="rc rv" style="font-weight:400;color:var(--graphite);font-size:11px">held for Oct 14</div></div>
+          <div class="rc"><div class="rl">Budget</div><div class="rv">Under $120</div><div class="rc rv" style="font-weight:400;color:var(--graphite);font-size:11px">unchanged</div></div>
+          <div class="rc"><div class="rl">Gate</div><div class="rv">Connection</div><div class="rc rv" style="font-weight:400;color:var(--graphite);font-size:11px">required to resume</div></div>
+        </div>
+      </div>
+
+      <!-- one-tap reconnect via C-17 -->
+      <div class="wmod">
+        <div class="wh"><span class="lg">Reconnect path (C-17)</span><span class="lg"><span class="n">one tap</span></span></div>
+        <div class="trow">
+          <svg class="ic glyph"><use href="#i-link"/></svg>
+          <div class="tx"><div class="t">Whole Foods grant ceremony</div><div class="s">Same can/cannot lines as the original grant · Face ID · mid-task, never a checklist</div></div>
+          <svg class="ic xs chev"><use href="#i-chev"/></svg>
+        </div>
+        <div class="trow">
+          <svg class="ic glyph"><use href="#i-repeat"/></svg>
+          <div class="tx"><div class="t">Routine resumes where it stopped</div><div class="s">This week's order runs as usual once the connection is live</div></div>
+          <svg class="ic xs chev"><use href="#i-chev"/></svg>
+        </div>
+      </div>
+
+      <div class="note">Revoking a connection is immediate, one confirmation, no guilt copy — from Wallet or here.</div>
+
+    </div>
+    <div class="homebar"></div>
+  </div>
+</div>
+<svg class="defs" aria-hidden="true"><defs>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.2 4.2 0 0 1 0-6l2.6-2.6a4.2 4.2 0 0 1 6 6L17 13M14 10a4.2 4.2 0 0 1 0 6l-2.6 2.6a4.2 4.2 0 0 1-6-6L7 11"/></symbol>
+<symbol id="i-repeat" viewBox="0 0 24 24"><path d="M4.5 8h13l-3-3M19.5 16h-13l3 3"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 5.5 15.5 12 9 18.5"/></symbol>
+</defs></svg>
+<script defer src="../../slideshow.js"></script></body>
+</html>

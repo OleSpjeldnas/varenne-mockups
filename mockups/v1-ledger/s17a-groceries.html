@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-17a — Groceries</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"><button class="side-link" style="padding:0;min-height:44px;background:none;border:0;font:inherit;color:var(--graphite)">‹ Home</button></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r">Section</span>
+      </div>
+      <div class="dbl"></div>
+    </header>
+
+    <main class="sheet" style="padding-top:18px">
+
+      <!-- workspace header: name, permission level, routine -->
+      <section>
+        <p class="lbl">Domain workspace · lens over the ledger</p>
+        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:8px">
+          <h1 class="doc-title" style="font-size:30px">Groceries</h1>
+          <span class="chip chip--grove">Level 2 · up to $150</span>
+        </div>
+      </section>
+
+      <!-- the routine, once formed (scenario F): cadence, budget, window -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">Standing routine</span><span class="more">Pause</span></div>
+        <div class="kv"><span class="k">Cadence</span><span class="dots"></span><span class="v">Every Wednesday</span></div>
+        <div class="kv"><span class="k">Budget</span><span class="dots"></span><span class="v">Under $120</span></div>
+        <div class="kv"><span class="k">Delivery window</span><span class="dots"></span><span class="v">5:00–6:00 PM</span></div>
+        <div class="kv"><span class="k">Asks only about</span><span class="dots"></span><span class="v">Protein changes</span></div>
+        <div class="btnrow" style="padding-top:8px">
+          <button class="btn btn--quiet" style="flex:1">Edit limits</button>
+          <button class="btn btn--sec" style="flex:1.4">Repeat next Wednesday</button>
+        </div>
+      </section>
+
+      <!-- this week's plan -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">This week</span><span class="more">Open record</span></div>
+        <div class="kv"><span class="k">Plan</span><span class="dots"></span><span class="v">Four balanced dinners</span></div>
+        <div class="kv"><span class="k">Merchant</span><span class="dots"></span><span class="v">Whole Foods</span></div>
+        <div class="kv"><span class="k">Final amount</span><span class="dots"></span><span class="v"><b>$114.82</b></span></div>
+        <div class="kv"><span class="k">Status</span><span class="dots"></span><span class="v"><span class="chip chip--moss">Handled</span></span></div>
+      </section>
+
+      <!-- preferences and substitution rules -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">Preferences and rules</span></div>
+        <div class="blk" style="border-top:0">
+          <div class="bl"><span class="lbl">At the<br>table</span></div>
+          <div class="bv"><p class="val">Balanced meals · household of 2 · standard prep</p></div>
+        </div>
+        <div class="blk">
+          <div class="bl"><span class="lbl">Allowed</span></div>
+          <div class="bv"><p class="val">Equivalent produce and brand substitutions</p></div>
+        </div>
+        <div class="auth-sep"></div>
+        <div class="blk" style="border-top:0">
+          <div class="bl"><span class="lbl">Asks first</span></div>
+          <div class="bv"><p class="val">Changing primary proteins · anything over the cap</p></div>
+        </div>
+        <div class="kv"><span class="k">Pantry assumed</span><span class="dots"></span><span class="v">oil, grains, spices</span></div>
+      </section>
+
+      <!-- filtered ledger of this domain -->
+      <section class="sec" style="margin-bottom:6px">
+        <div class="sec-head"><span class="t">Groceries ledger</span><span class="more">In Activity</span></div>
+        <div class="lrow" style="border-top:0">
+          <div class="grow"><p class="rt">Four balanced dinners</p><p class="dt">Sep 15 · $114.82</p></div>
+          <div class="end"><span class="chip chip--moss">Handled</span></div>
+        </div>
+        <div class="lrow">
+          <div class="grow"><p class="rt">Weekly groceries</p><p class="dt">Sep 9 · $118.06</p></div>
+          <div class="end"><span class="chip chip--moss">Handled</span></div>
+        </div>
+        <div class="lrow">
+          <div class="grow"><p class="rt">Weekly groceries</p><p class="dt">Sep 2 · $121.44</p></div>
+          <div class="end"><span class="chip chip--moss">Handled</span></div>
+        </div>
+        <div class="lrow">
+          <div class="grow"><p class="rt">Weekly groceries</p><p class="dt">Aug 26 · $109.87</p></div>
+          <div class="end"><span class="chip chip--moss">Handled</span></div>
+        </div>
+        <p class="small" style="padding-top:8px">4 of 6 completed grocery orders shown. Same objects as Activity, filtered here — one ledger, many lenses.</p>
+      </section>
+
+    </main>
+
+    <div class="dock">
+      <div class="dock-in">
+        <div class="inputline"><span class="txt" style="color:var(--graphite)">Add to this week's groceries…</span></div>
+        <button class="iconbtn" aria-label="Speak a request"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></button>
+      </div>
+    </div>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

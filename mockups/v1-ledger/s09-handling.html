@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-09 — Being handled</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"><button class="side-link" style="padding:0;min-height:44px;background:none;border:0;font:inherit;color:var(--graphite)">‹ Close</button></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r">G-0915</span>
+      </div>
+      <div class="dbl"></div>
+    </header>
+
+    <main class="sheet" style="padding-top:24px">
+
+      <!-- C-06 status. State changes only: no progress bars, no narration. -->
+      <section>
+        <p class="lbl">Status · after your signature at 2:18 PM</p>
+        <div style="border-top:2px solid var(--graphite);margin-top:10px;padding-top:16px">
+          <p style="font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--graphite)">Being handled</p>
+          <h1 class="doc-title" style="margin-top:8px">Four balanced dinners</h1>
+        </div>
+      </section>
+
+      <section class="sec" style="margin-top:16px">
+        <div class="kv"><span class="k">Authorized maximum</span><span class="dots"></span><span class="v">$120</span></div>
+        <div class="kv"><span class="k">Merchant</span><span class="dots"></span><span class="v">Whole Foods</span></div>
+        <div class="kv"><span class="k">Next expected event</span><span class="dots"></span><span class="v">I'll confirm by 3 PM</span></div>
+        <div class="kv"><span class="k">Delivery window</span><span class="dots"></span><span class="v">Wed 5:00–6:00 PM</span></div>
+        <div class="kv kv--mut"><span class="k">If anything changes</span><span class="dots"></span><span class="v">I come back to you</span></div>
+      </section>
+
+      <!-- the release line: the member may leave (T6) -->
+      <section class="sec">
+        <div style="border-top:1px solid var(--border-strong);border-bottom:1px solid var(--border-strong);padding:14px 0">
+          <p style="font-family:var(--serif);font-size:18px;line-height:1.4;color:var(--ink)">You can leave — I'll notify you when it's done.</p>
+        </div>
+      </section>
+
+      <!-- quiet recourse, one step deep -->
+      <section class="sec">
+        <div class="sec-head sec-head--soft"><span class="t">While this runs</span></div>
+        <button class="act"><span>Change or stop this request<span class="sub">Reversible until the order is placed</span></span><span class="chev">›</span></button>
+        <button class="act"><span>See what was authorized<span class="sub">Mandate G-0915, signed with Face ID</span></span><span class="chev">›</span></button>
+      </section>
+
+      <section class="sec">
+        <p class="small">Also visible as a Live Activity on your lock screen — state changes only, no animation.</p>
+      </section>
+
+    </main>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

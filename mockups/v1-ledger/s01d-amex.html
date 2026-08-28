@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-01d — Continue with American Express</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r">Onboarding</span>
+      </div>
+      <div class="dbl"></div>
+    </header>
+
+    <main class="sheet">
+      <section style="margin-top:20px">
+        <p class="lbl" style="padding-bottom:12px">4 of 5</p>
+        <h1 class="doc-title">Continue with American Express</h1>
+        <p class="lede" style="margin-top:14px">Securely connect your account to add an eligible card and prefill the details you choose to share.</p>
+      </section>
+
+      <!-- equal-confidence lockup (BB §10.5) -->
+      <section class="sec">
+        <div class="dbl dbl--grove" style="margin:0"></div>
+        <div style="display:flex;align-items:center;justify-content:center;gap:14px;padding:26px 0">
+          <span style="font-family:var(--serif);font-size:24px;color:var(--ink)">Varenne</span>
+          <span style="font-size:13px;color:var(--graphite)">×</span>
+          <span style="font-size:16px;font-weight:600;letter-spacing:.06em;color:var(--ink)">AMERICAN EXPRESS</span>
+        </div>
+        <div class="dbl dbl--grove" style="margin:0"></div>
+        <p class="note" style="text-align:center;padding-top:12px">Two signatures, one sheet: Varenne holds the service, American Express holds the payment.</p>
+      </section>
+
+      <!-- what the connection is, in ledger form -->
+      <section class="sec">
+        <div class="blk">
+          <div class="bl"><span class="lbl">Identity</span></div>
+          <div class="bv"><p class="val">Prefilled from your verified American Express account.</p></div>
+        </div>
+        <div class="blk">
+          <div class="bl"><span class="lbl">Payment</span></div>
+          <div class="bv"><p class="val">One eligible card added as a tokenized credential. Varenne never receives your password.</p></div>
+        </div>
+        <div class="blk">
+          <div class="bl"><span class="lbl">Nothing<br>else</span></div>
+          <div class="bv"><p class="val">No other accounts are connected today. Merchant connections are requested only when a task needs them.</p></div>
+        </div>
+      </section>
+    </main>
+
+    <div style="flex:none;padding:0 var(--pad-x) 20px;background:var(--bg)">
+      <button class="btn btn--pri btn--block">Continue with American Express</button>
+      <button class="btn btn--ter btn--block">Set up without Amex</button>
+    </div>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

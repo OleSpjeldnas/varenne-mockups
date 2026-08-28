@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>X-2 — Cancelled by you</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"><button class="side-link" style="padding:0;min-height:44px;background:none;border:0;font:inherit;color:var(--graphite)">‹ Handling</button></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r">G-0915</span>
+      </div>
+      <div class="dbl"></div>
+    </header>
+
+    <main class="sheet" style="padding-top:22px">
+
+      <section>
+        <p class="lbl">Status · cancelled by you, 2:31 PM</p>
+        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:10px">
+          <h1 class="doc-title" style="font-size:27px">Cancelled by you.</h1>
+          <span class="chip chip--graphite">Cancelled by you</span>
+        </div>
+      </section>
+
+      <!-- reversal status stated outright -->
+      <section class="sec">
+        <div style="border-top:2px solid var(--graphite);border-bottom:1px solid var(--border-strong);padding:16px 0">
+          <p style="font-family:var(--serif);font-size:21px;line-height:1.35;color:var(--ink)">No charge was made.</p>
+          <p class="lede lede--mut" style="font-size:14px;margin-top:8px">You stopped the request during handling, before the order was placed. Nothing needs to be undone.</p>
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="sec-head"><span class="t">What stopped, and when</span></div>
+        <ul class="tl" style="margin-top:8px">
+          <li><span class="tt">2:04 PM</span><span class="td">Request received, as quoted</span></li>
+          <li><span class="tt">2:05 PM</span><span class="td">You chose balanced for the menu</span></li>
+          <li><span class="tt">2:18 PM</span><span class="td">Mandate signed: up to $120 · Face ID</span></li>
+          <li><span class="tt">2:31 PM</span><span class="td">You cancelled. Handling stopped; the order was never placed</span></li>
+        </ul>
+      </section>
+
+      <section class="sec">
+        <div class="sec-head"><span class="t">If a charge had existed</span></div>
+        <p class="note">The record would show the reversal instead: the amount, the merchant, and the day the credit posted. Same page, different truth.</p>
+      </section>
+
+      <section class="sec">
+        <div class="sec-head"><span class="t">Prepared next step</span></div>
+        <button class="btn btn--sec btn--block">Restart the request</button>
+        <button class="btn btn--ter btn--block">Close the record</button>
+        <p class="small" style="padding-top:8px">Your preference for balanced menus is remembered. A restart skips the question you already answered.</p>
+      </section>
+
+    </main>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

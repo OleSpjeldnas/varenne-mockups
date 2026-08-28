@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-11 — Handled</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"><button class="side-link" style="padding:0;min-height:44px;background:none;border:0;font:inherit;color:var(--graphite)">‹ Home</button></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r">G-0915</span>
+      </div>
+      <div class="dbl dbl--moss"></div>
+    </header>
+
+    <main class="sheet" style="padding-top:24px">
+
+      <!-- C-08 completion. Quiet transition, no celebration. -->
+      <section>
+        <p class="lbl" style="color:var(--moss)">Completed · Tuesday, September 15, 4:46 PM</p>
+        <h1 class="outcome-word" style="margin-top:10px">Handled.</h1>
+      </section>
+
+      <!-- outcome against the facts -->
+      <section class="sec" style="margin-top:14px">
+        <div class="sec-head"><span class="t">The result</span></div>
+        <div class="kv"><span class="k">Merchant</span><span class="dots"></span><span class="v">Whole Foods</span></div>
+        <div class="kv"><span class="k">Final amount</span><span class="dots"></span><span class="v"><b>$114.82</b></span></div>
+        <div class="kv"><span class="k">Delivery</span><span class="dots"></span><span class="v">Wednesday, 5:00–6:00 PM</span></div>
+      </section>
+
+      <!-- the compliance line: outcome rendered against mandate (T7) -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">Against your mandate</span></div>
+        <p style="font-family:var(--serif);font-size:20px;line-height:1.35;color:var(--moss);padding:6px 0 10px">Within budget. No protein changes.</p>
+        <div class="kv"><span class="k">Authorized maximum</span><span class="dots"></span><span class="v">$120.00</span></div>
+        <div class="kv"><span class="k">Spent</span><span class="dots"></span><span class="v">$114.82</span></div>
+        <div class="kv"><span class="k">Under your maximum</span><span class="dots"></span><span class="v"><b>$5.18</b></span></div>
+      </section>
+
+      <!-- changes log: the one exception, and the decision taken -->
+      <section class="sec">
+        <div class="sec-head sec-head--soft"><span class="t">Changes log</span></div>
+        <div class="blk" style="border-top:0">
+          <div class="bl"><span class="lbl">One<br>change</span></div>
+          <div class="bv"><p class="val">Salmon unavailable. You chose cod at the same price, 3:12 PM. <span class="val val--mut">No effect on the plan or the cap.</span></p></div>
+        </div>
+      </section>
+
+      <!-- proof and follow-through -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">Proof</span></div>
+        <button class="act"><span>Receipt saved in Activity<span class="sub">Whole Foods · $114.82 · Amex Platinum •1005 · Sep 16</span></span><span class="chev">›</span></button>
+        <button class="act"><span>Report a problem<span class="sub">I will prepare the next step</span></span><span class="chev">›</span></button>
+      </section>
+
+      <section class="sec">
+        <div style="border-top:1px solid var(--border-strong);border-bottom:1px solid var(--border-strong);padding:14px 0">
+          <p class="lede lede--mut" style="font-size:14px">I'll confirm when it's delivered.</p>
+          <p class="small" style="padding-top:6px">Follow-through: delivery expected Wednesday, 5:00–6:00 PM. A quiet confirmation follows; no action needed from you.</p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

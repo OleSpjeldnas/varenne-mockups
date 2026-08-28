@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-10 — I need your input on one change</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"><button class="side-link" style="padding:0;min-height:44px;background:none;border:0;font:inherit;color:var(--graphite)">‹ Handling</button></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r" style="color:var(--warning-ink)">G-0915</span>
+      </div>
+      <div class="dbl dbl--amber"></div>
+    </header>
+
+    <main class="sheet" style="padding-top:20px">
+
+      <!-- C-07 exception, within-mandate. Presented inline as an amber
+           notice section of the record — not a modal, not a card. -->
+      <section>
+        <p class="lbl" style="color:var(--warning-ink)">Exception · raised 3:07 PM</p>
+        <h1 class="doc-title" style="margin-top:10px">I need your input on one change.</h1>
+        <p class="lede" style="margin-top:12px">Salmon is unavailable.</p>
+      </section>
+
+      <!-- 2–3 options, each with impact delta; recommended marked -->
+      <section class="sec">
+        <div class="sec-head sec-head--warn"><span class="t">Your options</span></div>
+        <button class="opt act--sel" aria-label="Choose cod: same price, stays within your $120 limit">
+          <span class="ot">Cod<span style="display:block;font-size:12px;font-weight:400;color:var(--graphite);margin-top:2px">Same price · same recipe, Thursday's fish night</span></span>
+          <span style="text-align:right"><span class="od" style="display:block">Same price</span><span class="rec">Recommended</span></span>
+        </button>
+        <button class="opt" aria-label="Choose chicken: save fourteen dollars, stays within your $120 limit">
+          <span class="ot">Chicken<span style="display:block;font-size:12px;font-weight:400;color:var(--graphite);margin-top:2px">One dinner becomes coq au vin</span></span>
+          <span class="od">Save $14</span>
+        </button>
+        <button class="opt" aria-label="Keep looking for another option">
+          <span class="ot">Choose another option</span>
+          <span class="od">Keep looking</span>
+        </button>
+      </section>
+
+      <!-- mandate effect -->
+      <section class="sec">
+        <div class="notice">
+          <p class="nb">Either choice stays within your <span class="n">$120</span> maximum. Handling resumes the moment you decide.</p>
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="kv kv--mut"><span class="k">If you do nothing</span><span class="dots"></span><span class="v">I hold the order</span></div>
+        <div class="kv kv--mut"><span class="k">Nothing above the cap</span><span class="dots"></span><span class="v">Ever, without asking</span></div>
+      </section>
+
+    </main>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

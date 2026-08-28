@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-02 — American Express connection</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <!-- Home beneath the sheet, dimmed -->
+    <div style="filter:grayscale(.2);opacity:.55">
+      <header class="mast">
+        <div class="mast-top">
+          <span class="folio-date">Tuesday, September 15</span>
+          <span class="wordmark">Varenne</span>
+          <span class="side r"></span>
+        </div>
+        <div class="dbl"></div>
+      </header>
+      <div style="padding:20px">
+        <h1 class="doc-title" style="font-size:24px">Home</h1>
+      </div>
+    </div>
+
+    <!-- true modal layer: the only shadowed surface in the collection -->
+    <div class="scrim"></div>
+    <div class="modal">
+
+      <div style="padding:16px var(--pad-x) 0">
+        <!-- equal-confidence lockup (BB §10.5) -->
+        <div style="display:flex;align-items:center;justify-content:center;gap:12px;padding:6px 0 14px">
+          <span style="font-family:var(--serif);font-size:19px;color:var(--ink)">Varenne</span>
+          <span style="font-size:12px;color:var(--graphite)">×</span>
+          <span style="font-size:14px;font-weight:700;letter-spacing:.05em;color:var(--partner-amex)">AMERICAN EXPRESS</span>
+        </div>
+        <div class="dbl" style="margin:0"></div>
+      </div>
+
+      <div style="padding:0 var(--pad-x) 20px;max-height:640px;overflow-y:auto;scrollbar-width:none">
+
+        <!-- I · the mock OAuth consent, with Face ID -->
+        <section style="margin-top:14px">
+          <p class="lbl">I · Confirm it is you</p>
+          <div style="display:flex;align-items:center;gap:14px;padding:16px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+            <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"><path d="M4 8V5a1 1 0 0 1 1-1h3M20 8V5a1 1 0 0 0-1-1h-3M4 16v3a1 1 0 0 0 1 1h3M20 16v3a1 1 0 0 1-1 1h-3"/><path d="M9 10v1M15 10v1"/><path d="M9.5 15c.8.7 1.7 1 2.5 1s1.7-.3 2.5-1"/></svg>
+            <div style="flex:1">
+              <p style="font-size:14px;font-weight:600">Face ID</p>
+              <p class="small">Sign in to American Express to continue</p>
+            </div>
+            <span class="chip chip--moss">Confirmed</span>
+          </div>
+        </section>
+
+        <!-- II · what comes back -->
+        <section style="margin-top:20px">
+          <p class="lbl">II · What American Express shares</p>
+          <div class="blk" style="border-top:0">
+            <div class="bl"><span class="lbl">Identity</span></div>
+            <div class="bv"><p class="val"><b>Alex Morgan</b><br><span class="val val--mut">New York, NY · verified</span></p></div>
+          </div>
+          <div class="blk">
+            <div class="bl"><span class="lbl">Card added</span></div>
+            <div class="bv">
+              <div class="payline">
+                <span class="cardart" aria-hidden="true"></span>
+                <span><span class="pt">Amex Platinum ending 1005</span><br><span class="ps">Tokenized · expires with your consent</span></span>
+              </div>
+            </div>
+          </div>
+          <div class="blk">
+            <div class="bl"><span class="lbl">Address</span></div>
+            <div class="bv">
+              <p class="val">247 West 87th Street, New York, NY 10024</p>
+              <p class="small" style="padding-top:6px">Likely address, suggested for confirmation</p>
+              <div style="display:flex;gap:10px;margin-top:10px">
+                <button class="btn btn--sec" style="flex:1;min-height:44px">Confirm address</button>
+                <button class="btn btn--ter" style="flex:1;min-height:44px">Use another</button>
+              </div>
+            </div>
+          </div>
+          <div class="blk">
+            <div class="bl"><span class="lbl">Nothing<br>else</span></div>
+            <div class="bv"><p class="val">No merchant accounts are connected at onboarding.</p></div>
+          </div>
+        </section>
+
+        <!-- the Amex connection card, exactly as written (BB §10.7) -->
+        <section style="margin-top:20px">
+          <p class="lbl">III · Your connection</p>
+          <div style="border-top:2px solid var(--ink);margin-top:8px;padding-top:10px">
+            <p style="font-size:14px;font-weight:600">American Express</p>
+            <ul class="lines">
+              <li>Can use selected card for approved purchases</li>
+              <li>Cannot access your password</li>
+              <li>Payment authority follows the limits you set</li>
+            </ul>
+          </div>
+        </section>
+
+        <div style="display:flex;gap:10px;padding-top:18px">
+          <button class="btn btn--ter" style="flex:1">Not now</button>
+          <button class="btn btn--pri" style="flex:1.8">Done</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

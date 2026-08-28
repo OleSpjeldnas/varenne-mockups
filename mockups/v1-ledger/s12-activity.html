@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-12 — Activity</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="folio-date">Tuesday, September 15</span>
+        <span class="wordmark">Varenne</span>
+        <button class="side-link side r" style="letter-spacing:.08em;text-transform:uppercase;font-size:11px;font-weight:500">Ask</button>
+      </div>
+      <div class="dbl"></div>
+    </header>
+    <nav class="nav">
+      <a href="s03-home.html">Home</a>
+      <a class="on" href="s12-activity.html">Activity</a>
+      <a href="s14-wallet.html">Wallet</a>
+    </nav>
+
+    <main class="sheet" style="padding-top:14px">
+
+      <!-- search across raw requests and merchants -->
+      <div style="display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--ink);padding:0 0 8px;min-height:44px">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" style="color:var(--graphite)"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        <span style="font-size:14px;color:var(--graphite)">Search requests and merchants</span>
+      </div>
+
+      <!-- filters: the only categorization mechanism. 44-pt hit row;
+           chip visual unchanged -->
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-height:44px;padding:12px 0 5px">
+        <span class="chip chip--ink" style="font-weight:600">All</span>
+        <span class="chip chip--amber">Needs attention</span>
+        <span class="chip chip--graphite">In progress</span>
+        <span class="chip chip--moss">Completed</span>
+        <span class="chip chip--stone">Groceries</span>
+        <span class="chip chip--stone">Travel</span>
+        <span class="chip chip--stone">Subscriptions</span>
+        <span class="chip chip--stone">Bills</span>
+      </div>
+
+      <!-- column heads, financial-statement form -->
+      <div class="cols" style="margin-top:10px"><span class="c1">Request</span><span class="c2">Status</span><span class="c3">Amount</span></div>
+
+      <!-- C-09 ledger rows, reverse-chronological -->
+      <div class="lrow lrow--act">
+        <span class="glyph"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"><path d="M4 8h16l-1.2 11a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 8Z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg></span>
+        <div class="grow"><p class="rt">Four balanced dinners</p><p class="dt">Today, 2:04 PM · Groceries</p></div>
+        <div class="end" style="max-width:150px"><p style="display:flex;justify-content:flex-end;gap:8px;align-items:center"><span class="chip chip--amber">Needs your input</span></p><p class="amt" style="margin-top:4px">$120 max</p></div>
+      </div>
+
+      <div class="lrow lrow--act">
+        <span class="glyph"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"><path d="M3.5 13.5 21 4l-6.5 17-2.8-7.2L3.5 13.5Z"/></svg></span>
+        <div class="grow"><p class="rt">Zurich, Thursday to Sunday</p><p class="dt">Today, 9:20 AM · Travel</p></div>
+        <div class="end" style="max-width:150px"><p style="display:flex;justify-content:flex-end"><span class="chip chip--graphite">Being handled</span></p><p class="amt" style="margin-top:4px">$4,800 max</p></div>
+      </div>
+
+      <div class="lrow">
+        <span class="glyph"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"><path d="M4 8h16l-1.2 11a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 8Z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg></span>
+        <div class="grow"><p class="rt">Weekly groceries</p><p class="dt">Sep 9 · Groceries</p></div>
+        <div class="end" style="max-width:150px"><p style="display:flex;justify-content:flex-end"><span class="chip chip--moss">Handled</span></p><p class="amt" style="margin-top:4px">$118.06</p></div>
+      </div>
+
+      <div class="lrow">
+        <span class="glyph"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z"/><path d="M9.5 8h5M9.5 12h5"/></svg></span>
+        <div class="grow"><p class="rt">Electricity, Con Edison</p><p class="dt">Sep 4 · Bills</p></div>
+        <div class="end" style="max-width:150px"><p style="display:flex;justify-content:flex-end"><span class="chip chip--moss">Resolved</span></p><p class="amt" style="margin-top:4px">$182.00</p></div>
+      </div>
+
+      <div class="lrow">
+        <span class="glyph"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5"/><path d="M20 4v4.5h-4.5"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.5"/><path d="M4 20v-4.5h4.5"/></svg></span>
+        <div class="grow"><p class="rt">Netflix Standard</p><p class="dt">Aug 30 · Subscriptions</p></div>
+        <div class="end" style="max-width:150px"><p style="display:flex;justify-content:flex-end"><span class="chip chip--moss">Cancelled</span></p><p class="amt" style="margin-top:4px">—</p></div>
+      </div>
+
+      <div class="lrow">
+        <span class="glyph"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"><path d="M4 8h16l-1.2 11a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 8Z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg></span>
+        <div class="grow"><p class="rt">Weekly groceries</p><p class="dt">Sep 2 · Groceries</p></div>
+        <div class="end" style="max-width:150px"><p style="display:flex;justify-content:flex-end"><span class="chip chip--moss">Handled</span></p><p class="amt" style="margin-top:4px">$121.44</p></div>
+      </div>
+
+      <div class="lrow">
+        <span class="glyph"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z"/><path d="M9.5 8h5M9.5 12h5"/></svg></span>
+        <div class="grow"><p class="rt">Verizon, August</p><p class="dt">Aug 28 · Bills</p></div>
+        <div class="end" style="max-width:150px"><p style="display:flex;justify-content:flex-end"><span class="chip chip--moss">Paid</span></p><p class="amt" style="margin-top:4px">$84.99</p></div>
+      </div>
+
+      <div class="lrow">
+        <span class="glyph"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"><path d="M4 8h16l-1.2 11a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 8Z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg></span>
+        <div class="grow"><p class="rt">Weekly groceries</p><p class="dt">Aug 26 · Groceries</p></div>
+        <div class="end" style="max-width:150px"><p style="display:flex;justify-content:flex-end"><span class="chip chip--moss">Handled</span></p><p class="amt" style="margin-top:4px">$109.87</p></div>
+      </div>
+
+      <div class="lrow">
+        <span class="glyph"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5"/><path d="M20 4v4.5h-4.5"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.5"/><path d="M4 20v-4.5h4.5"/></svg></span>
+        <div class="grow"><p class="rt">Audible Premium</p><p class="dt">Jul 12 · Subscriptions</p></div>
+        <div class="end" style="max-width:150px"><p style="display:flex;justify-content:flex-end"><span class="chip chip--moss">Cancelled</span></p><p class="amt" style="margin-top:4px">—</p></div>
+      </div>
+
+      <div class="lrow">
+        <span class="glyph"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"><path d="M3.5 13.5 21 4l-6.5 17-2.8-7.2L3.5 13.5Z"/></svg></span>
+        <div class="grow"><p class="rt">Trip to London</p><p class="dt">Aug 21 · Travel</p></div>
+        <div class="end" style="max-width:150px"><p style="display:flex;justify-content:flex-end"><span class="chip chip--moss">Confirmed</span></p><p class="amt" style="margin-top:4px">$2,940</p></div>
+      </div>
+
+      <div class="lrow">
+        <span class="glyph"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z"/><path d="M9.5 8h5M9.5 12h5"/></svg></span>
+        <div class="grow"><p class="rt">Gym membership, cancel</p><p class="dt">Jul 2 · Subscriptions</p></div>
+        <div class="end" style="max-width:150px"><p style="display:flex;justify-content:flex-end"><span class="chip chip--brick">Needs attention</span></p><p class="amt" style="margin-top:4px">—</p></div>
+      </div>
+
+      <p class="small" style="padding-top:16px">The ledger is the system of record: every request, its mandate, decisions, and proof — one list, filtered, never forked.</p>
+
+    </main>
+
+    <div class="footerline">
+      <span class="f">Varenne · Activity</span>
+      <span class="f" style="font-variant-numeric:tabular-nums">11 entries</span>
+    </div>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

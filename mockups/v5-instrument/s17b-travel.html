@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=393">
+<title>S-17b · Travel workspace — Varenne (v5 Instrument)</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .ws{padding:8px 16px 12px;display:flex;column-gap:0;flex-direction:column;gap:8px}
+  .wmod{border:1px solid var(--border);background:var(--surface)}
+  .wh{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:5px 12px;border-bottom:1px solid var(--hair)}
+  .ack{font-size:12.5px;color:var(--graphite);line-height:1.45;padding:8px 16px 0}
+  .ack b{color:var(--ink);font-weight:600}
+  .opt-t{font-size:13.5px;font-weight:700}
+  .opt-m{font-size:11.5px;color:var(--graphite);line-height:1.4;margin-top:2px}
+  .opt-p{font-size:13.5px;font-weight:700;text-align:right}
+  .opt-f{font-size:11px;color:var(--graphite);text-align:right;margin-top:1px}
+  .orow{display:flex;align-items:center;gap:10px;padding:8px 12px;border-top:1px solid var(--hair);min-height:46px}
+  .orow:first-of-type{border-top:0}
+  .decl{display:flex;align-items:center;gap:8px;padding:8px 12px;border-top:1px solid var(--hair);background:var(--tint-parch)}
+  .doc{border:1px solid var(--ink);background:var(--transactional-surface)}
+  .mrow{display:flex;align-items:center;gap:10px;min-height:30px;padding:4px 12px;border-top:1px solid var(--hair);font-size:12px}
+  .mrow:first-of-type{border-top:0}
+  .mrow .mt{font-weight:600;color:var(--ink)}
+  .mrow .mv{margin-left:auto;color:var(--graphite);font-size:11px;text-align:right}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="plate">V5 Instrument · S-17b · Travel workspace + recommendation (C-03) · Sat Sep 12, 9:39 PM</div>
+  <div class="device">
+    <div class="island"></div>
+    <div class="statusbar"><span>9:41</span>
+      <div class="sicons">
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><rect x="0" y="7" width="2.5" height="4"/><rect x="4" y="5" width="2.5" height="6"/><rect x="8" y="3" width="2.5" height="8"/><rect x="12" y="1" width="2.5" height="10"/></svg>
+        <svg width="15" height="11" viewBox="0 0 15 11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"><path d="M1.5 4.4a9 9 0 0 1 12 0M4 7a5.5 5.5 0 0 1 7 0"/><rect x="6.3" y="9.1" width="2.4" height="1.9" fill="currentColor" stroke="none"/></svg>
+        <svg width="24" height="12" viewBox="0 0 24 12" fill="none" stroke="currentColor"><rect x=".5" y=".5" width="20" height="11" stroke-width="1"/><rect x="2" y="2" width="14" height="8" fill="currentColor" stroke="none"/><path d="M22 4v4" stroke-width="1.4"/></svg>
+      </div>
+    </div>
+
+    <div class="chassis">
+      <span class="id">Varenne <em>· Travel</em></span>
+      <span class="datum">Sep 12 · 9:39 PM</span>
+    </div>
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 16px;border-bottom:1px solid var(--hair)">
+      <span class="chip chip-plain"><span class="led led-grove"></span>Permission level 2 · one-time</span>
+      <span class="chip chip-prepared"><span class="led led-grove"></span>Ready for your approval</span>
+    </div>
+
+    <div class="content ws">
+      <div class="ack">“Get me to Zurich next Thursday evening and back Sunday. Business class, preferably Swiss.” — <b>I found three nonstop options. I recommend the 6:10 PM departure: it is the best schedule and remains changeable.</b></div>
+
+      <!-- C-03 options, recommended first -->
+      <div class="wmod">
+        <div class="wh"><span class="lg">Options (C-03)</span><span class="lg"><span class="n">3 nonstop · JFK → ZRH</span></span></div>
+        <div class="orow" style="border-left:none">
+          <span style="flex:1">
+            <span class="opt-t">Thu 6:10 PM → Fri 8:25 AM</span>
+            <span class="rec-flag" style="margin-left:8px">Recommended</span>
+            <span class="opt-m" style="display:block">Swiss Business · return Sun 1:05 PM · fully changeable, refundable</span>
+          </span>
+          <span><span class="opt-p">$4,418</span><span class="opt-f" style="display:block">total</span></span>
+        </div>
+        <div class="orow">
+          <span style="flex:1"><span class="opt-t">Thu 4:30 PM → Fri 6:05 AM</span><span class="opt-m" style="display:block">Swiss Business · return Sun 10:40 AM · changeable, fee applies</span></span>
+          <span><span class="opt-p" style="color:var(--graphite);font-weight:600">$4,552</span><span class="opt-f" style="display:block">total</span></span>
+        </div>
+        <div class="orow" style="opacity:.85">
+          <span style="flex:1"><span class="opt-t">Thu 10:20 PM → Fri 11:55 AM</span><span class="opt-m" style="display:block">Swiss Business · return Sun 6:30 PM · non-refundable fare</span></span>
+          <span><span class="opt-p" style="color:var(--graphite);font-weight:600">$4,180</span><span class="opt-f" style="display:block">total</span></span>
+        </div>
+        <div class="decl">
+          <svg class="ic sm" style="color:var(--graphite)"><use href="#i-link"/></svg>
+          <span class="note" style="color:var(--text-primary)">Connect United to apply your status on the return leg? <b>Not now</b> — declined. The booking continues; only the benefit is forfeited.</span>
+        </div>
+        <div style="display:flex;gap:8px;padding:8px 12px">
+          <button class="btn btn-sec" style="flex:1;min-height:44px;font-size:13px">Edit dates</button>
+          <button class="btn btn-sec" style="flex:1;min-height:44px;font-size:13px" aria-label="Continue: review the authorization sheet before anything is booked">Continue</button>
+        </div>
+      </div>
+
+      <!-- inline authorization document (C-05 anatomy, travel) -->
+      <div class="doc">
+        <div class="wh" style="border-color:var(--hair)"><span class="lg">Next · authorization (C-05)</span><span class="lg"><span class="n">identical anatomy, every domain</span></span></div>
+        <div class="c05-title" style="font-size:18px;padding:10px 16px 2px">Ready to book</div>
+        <div class="c05-outcome" style="padding-bottom:8px">New York to Zurich, Thursday, September 17 · Swiss Business · return Sunday, September 20.</div>
+        <div class="blk expo" style="padding:8px 16px">
+          <div class="blk-lg">Maximum total</div>
+          <div class="cap" style="font-size:30px"><small>$</small>4,800</div>
+        </div>
+        <div class="blk" style="padding:7px 16px">
+          <div class="blk-lg">Payment</div>
+          <div class="pay"><span class="cardart"></span><div class="pn">Amex Platinum ending 1005</div></div>
+        </div>
+        <div class="blk" style="padding:7px 16px">
+          <div class="blk-lg">Allowed without asking</div>
+          <div class="blk-tx"><ul><li>Equivalent seats and preferences within the same cabin</li></ul></div>
+        </div>
+        <div class="blk" style="padding:7px 16px">
+          <div class="blk-lg">Will ask before</div>
+          <div class="blk-tx"><ul><li>Changing airline, cabin, dates, or total</li></ul></div>
+        </div>
+        <div class="blk" style="padding:7px 16px">
+          <div class="blk-lg">Duration</div>
+          <div class="blk-tx">One-time authorization. Expires when booked or tonight, whichever comes first.</div>
+        </div>
+        <div class="blk" style="padding:7px 16px">
+          <div class="protect">
+            <svg class="ic sm" style="color:var(--graphite)"><use href="#i-check"/></svg>
+            <div class="tx">Protected purchase — covered up to the authorized total</div>
+            <span class="pl">[pending partner/legal]</span>
+          </div>
+        </div>
+        <div class="c05-actions" style="padding:8px 16px 12px">
+          <button class="btn btn-sec" style="flex:1">Edit</button>
+          <button class="btn btn-pri" style="flex:1" aria-label="Delegate: authorize up to $4,800 for this Zurich booking, Swiss Business, September 17 to 20">Delegate</button>
+        </div>
+      </div>
+
+      <!-- labeled completion plate (C-08) — BB §11.5: the ending this task owns -->
+      <div class="wmod">
+        <div class="wh"><span class="lg">After Delegate · completion (C-08)</span><span class="lg"><span class="n">outcome vs. mandate</span></span></div>
+        <div style="display:flex;align-items:center;gap:12px;padding:8px 12px 4px">
+          <span class="bigword" style="color:var(--moss)">Booked.</span>
+          <span class="chip chip-complete" style="margin-left:auto"><span class="led led-moss"></span>Confirmed</span>
+        </div>
+        <div style="padding:0 12px 8px;font-size:12.5px;line-height:1.45;color:var(--ink)">Your itinerary, seats, fare terms, and receipt are in Activity. I will watch for schedule changes.</div>
+        <div class="mrow" style="background:var(--tint-moss)"><svg class="ic sm" style="color:var(--moss)"><use href="#i-check"/></svg><span class="mt" style="color:var(--moss)">Swiss Business · JFK → ZRH · Sep 17–20</span><span class="mv" style="color:var(--moss)"><b>$4,418</b> final · $382 under your maximum</span></div>
+        <div class="mrow"><svg class="ic sm" style="color:var(--graphite)"><use href="#i-receipt"/></svg><span class="mt">Receipt — itinerary, seats, fare terms</span><span class="mv">saved in Activity</span></div>
+      </div>
+
+      <!-- workspace blocks -->
+      <div class="wmod">
+        <div class="wh"><span class="lg">Itinerary &amp; monitors</span><span class="lg"><span class="n">disruption: none</span></span></div>
+        <div class="mrow"><svg class="ic sm" style="color:var(--graphite)"><use href="#i-plane"/></svg><span class="mt">Zurich · Sep 17–20 · business</span><span class="mv">pending authorization</span></div>
+        <div class="mrow"><svg class="ic sm" style="color:var(--graphite)"><use href="#i-clock"/></svg><span class="mt">Fare watch · this itinerary</span><span class="mv">active until departure</span></div>
+        <div class="mrow"><svg class="ic sm" style="color:var(--graphite)"><use href="#i-person"/></svg><span class="mt">Traveler · Alex Morgan</span><span class="mv">nonstop preferred · aisle</span></div>
+        <div class="mrow"><svg class="ic sm" style="color:var(--graphite)"><use href="#i-link"/></svg><span class="mt">Loyalty · United declined</span><span class="mv">offer stands, never required</span></div>
+      </div>
+
+      <div class="wmod">
+        <div class="mrow"><svg class="ic sm" style="color:var(--graphite)"><use href="#i-ledger"/></svg><span class="mt">Travel ledger · 1 record</span><span class="mv">filtered view of Activity</span></div>
+      </div>
+    </div>
+
+    <div class="dock">
+      <div class="cmdbar">
+        <span class="tick"></span>
+        <span class="ph">Ask for anything — groceries, flights, bills, subscriptions</span>
+        <span class="mic"><svg class="ic"><use href="#i-mic"/></svg></span>
+      </div>
+      <nav class="rail">
+        <a class="on"><svg class="ic"><use href="#i-home"/></svg><span class="rail-lb"><i class="rail-led"></i>Home</span></a>
+        <a><svg class="ic"><use href="#i-ledger"/></svg><span class="rail-lb"><i class="rail-led"></i>Activity</span></a>
+        <a><svg class="ic"><use href="#i-wallet"/></svg><span class="rail-lb"><i class="rail-led"></i>Wallet</span></a>
+      </nav>
+    </div>
+    <div class="homebar" style="bottom:6px"></div>
+  </div>
+</div>
+<svg class="defs" aria-hidden="true"><defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11.4 12 4.2l8 7.2M6.4 10.2V19.8H17.6V10.2"/></symbol>
+<symbol id="i-ledger" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h7"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3.5 7.5h17v11h-17zM15 13h5.5M3.5 7.5 15 4"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><path d="M9 4.5h6v8a3 3 0 0 1-6 0zM6 11.5a6 6 0 0 0 12 0M12 17.5V20M9 20h6"/></symbol>
+<symbol id="i-plane" viewBox="0 0 24 24"><path d="M3.5 19.5 20.5 4.5M14 4.5h6.5V11"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><path d="M12 7.5V12l3.2 2.2"/></symbol>
+<symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20c.5-4 3.5-5.8 7.5-5.8s7 1.8 7.5 5.8"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.2 4.2 0 0 1 0-6l2.6-2.6a4.2 4.2 0 0 1 6 6L17 13M14 10a4.2 4.2 0 0 1 0 6l-2.6 2.6a4.2 4.2 0 0 1-6-6L7 11"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5 9.5 17.5 19.5 6.5"/></symbol>
+<symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6.5 4h11v16l-2.5-1.6-2.5 1.6-2.5-1.6L7.5 20l-1-.7zM9.5 9h5M9.5 12.5h5"/></symbol>
+</defs></svg>
+<script defer src="../../slideshow.js"></script></body>
+</html>

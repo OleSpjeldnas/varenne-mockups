@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varenne · S-17a Groceries</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .brow{display:flex;align-items:center;gap:10px;min-height:32px}
+  .brow+.brow{border-top:1px solid var(--line-strong)}
+</style>
+</head>
+<body>
+<main class="stage">
+  <div class="panel">
+    <p class="cap"><b>S-17a · Groceries workspace</b> — a lens over the same record, not a separate product (T2).</p>
+    <div class="phone">
+      <div class="island"></div>
+      <div class="sbar"><span class="tnum">4:32 PM</span>
+        <span class="sicons">
+          <svg width="18" height="12" viewBox="0 0 18 12" fill="var(--ink)"><rect x="0" y="7.5" width="3" height="4.5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2.5" width="3" height="9.5" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+          <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.2a11 11 0 0 1 14 0"/><path d="M4.2 7a7 7 0 0 1 8.6 0"/><path d="M7 9.6a3.2 3.2 0 0 1 3 0"/></svg>
+          <svg width="26" height="13" viewBox="0 0 26 13" fill="none"><rect x="1" y="1" width="20" height="11" rx="3.5" stroke="var(--ink)" stroke-opacity=".4"/><rect x="3" y="3" width="13" height="7" rx="1.8" fill="var(--ink)"/><path d="M23.5 4.5v4" stroke="var(--ink)" stroke-opacity=".5" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </span>
+      </div>
+      <div class="screen">
+        <div class="push-h">
+          <button class="iconbtn" aria-label="Back to Home"><svg class="ic ic-s" viewBox="0 0 24 24"><path d="M14.5 6.5 9 12l5.5 5.5"/></svg></button>
+          <span class="h1">Groceries</span>
+          <span class="chip chip-grove" style="margin-left:auto"><span class="dot"></span>Standing routine</span>
+        </div>
+        <div class="content" style="padding:0 24px">
+          <div class="card">
+            <div class="spread">
+              <p class="sect">This week’s plan</p>
+              <span class="chip chip-handling"><span class="dot"></span>Being handled</span>
+            </div>
+            <p class="h2 mt8" style="font:400 22px/1.25 var(--serif)">Four balanced dinners</p>
+            <p class="micro mt6 tnum">Standard prep · delivery today 5:00–6:00 PM · up to $120</p>
+          </div>
+
+          <div class="card card--sm mt10">
+            <div class="spread">
+              <p class="sect">Routine</p>
+              <button class="linkrow" style="font-size:12px">Edit<svg class="ic ic-xs chev" viewBox="0 0 24 24"><path d="M9.5 6.5 15 12l-5.5 5.5"/></svg></button>
+            </div>
+            <p class="h3 mt6" style="font-size:15px">Weekly groceries</p>
+            <p class="micro mt4 tnum">Every Wednesday · under $120 · 5:00–6:00 PM · ask before protein changes</p>
+            <div class="rowline mt10" style="gap:8px">
+              <button class="btn btn-secondary btn-sm">Pause routine</button>
+              <button class="btn-ghost btn-sm" style="min-height:36px">Skip next week</button>
+            </div>
+          </div>
+
+          <div class="card card--sm mt10">
+            <p class="sect">Preferences &amp; substitutions</p>
+            <div class="rowline mt8" style="gap:6px;flex-wrap:wrap">
+              <span class="chip chip-quiet">Balanced meals</span>
+              <span class="chip chip-quiet">Household of 2</span>
+              <span class="chip chip-quiet">One brand avoided</span>
+            </div>
+            <hr class="hr mt10">
+            <p class="micro mt8">Equivalent produce and brand substitutions are allowed without asking. Primary proteins always come to you first.</p>
+          </div>
+
+          <p class="sect mt12">Grocery record</p>
+          <div class="mt6">
+            <div class="brow">
+              <span style="flex:1;font:500 13px/1.3 var(--sans)">This week’s groceries</span>
+              <span class="chip chip-handling" style="min-height:20px;font-size:11.5px;padding:0 9px"><span class="dot" style="width:6px;height:6px"></span>Being handled</span>
+            </div>
+            <div class="brow">
+              <span style="flex:1;font:500 13px/1.3 var(--sans)">Weekly groceries <span style="color:var(--graphite)">· Sep 2</span></span>
+              <span class="micro tnum">$109.14 · Handled</span>
+            </div>
+            <div class="brow">
+              <span style="flex:1;font:500 13px/1.3 var(--sans)">Weekly groceries <span style="color:var(--graphite)">· Sep 9</span></span>
+              <span class="micro tnum">$114.82 · Confirmed</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="askbar" style="margin-top:auto">
+          <span class="ask-ph">Repeat last week’s structure?</span>
+          <button class="micbtn" aria-label="Speak a request"><svg class="ic ic-s" viewBox="0 0 24 24"><rect x="9.25" y="3" width="5.5" height="10.5" rx="2.75"/><path d="M6 11.5a6 6 0 0 0 12 0"/><path d="M12 17.5V21"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <p class="cap"><b>S-17a · Routine offer</b> — scenario F: after the steady-state completion, one offer turns the week into a standing routine. Same ceremony, standing type (Level 3 → 4).</p>
+    <div class="phone">
+      <div class="island"></div>
+      <div class="sbar"><span class="tnum">6:20 PM</span>
+        <span class="sicons">
+          <svg width="18" height="12" viewBox="0 0 18 12" fill="var(--ink)"><rect x="0" y="7.5" width="3" height="4.5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2.5" width="3" height="9.5" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+          <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.2a11 11 0 0 1 14 0"/><path d="M4.2 7a7 7 0 0 1 8.6 0"/><path d="M7 9.6a3.2 3.2 0 0 1 3 0"/></svg>
+          <svg width="26" height="13" viewBox="0 0 26 13" fill="none"><rect x="1" y="1" width="20" height="11" rx="3.5" stroke="var(--ink)" stroke-opacity=".4"/><rect x="3" y="3" width="13" height="7" rx="1.8" fill="var(--ink)"/><path d="M23.5 4.5v4" stroke="var(--ink)" stroke-opacity=".5" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </span>
+      </div>
+      <div class="screen">
+        <section class="ceremony" aria-label="Make this a weekly routine">
+          <div class="cz-top">
+            <button class="iconbtn iconbtn--quiet" aria-label="Back to the record"><svg class="ic ic-s" viewBox="0 0 24 24"><path d="M14.5 6.5 9 12l5.5 5.5"/></svg></button>
+            <span class="cz-brand">Varenne</span>
+            <span class="iconbtn iconbtn--quiet" style="visibility:hidden" aria-hidden="true"></span>
+          </div>
+          <div class="cz-grab" aria-hidden="true"></div>
+          <p class="cz-kicker" style="color:var(--grove)">Offered once, after the third quiet week</p>
+          <h1 class="cz-title">Make this a weekly routine?</h1>
+          <p class="cz-outcome">I’ll handle it every Wednesday under $120 and ask only about protein changes.</p>
+          <div class="cz-amount">
+            <span class="cz-amount-label">Maximum per week</span>
+            <span class="cz-amount-val tnum">$120</span>
+            <span class="cz-amount-note">A standing cap, not a standing charge.</span>
+          </div>
+          <div class="cz-pay">
+            <span class="cz-cardart" aria-hidden="true"></span>
+            <span class="cz-pay-name">Amex Platinum ending 1005</span>
+            <span class="cz-pay-lock"><svg class="ic ic-xs" viewBox="0 0 24 24"><rect x="5.5" y="10.5" width="13" height="9.5" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>Tokenized</span>
+          </div>
+          <dl class="cz-blocks">
+            <div class="cz-b">
+              <dt class="cz-lab lab-grove">Allowed without asking</dt>
+              <dd class="cz-txt">The weekly order: equivalent substitutions, your usual brands.</dd>
+            </div>
+            <div class="cz-b">
+              <dt class="cz-lab lab-amber">Will ask before</dt>
+              <dd class="cz-txt">Protein changes, anything above $120, skipping a week.</dd>
+            </div>
+            <div class="cz-b">
+              <dt class="cz-lab">Duration</dt>
+              <dd class="cz-txt">Standing routine. Pause or stop anytime — one tap, no questions.</dd>
+            </div>
+          </dl>
+          <button class="cz-protect" aria-label="Protected routine. Details pending partner and legal review.">
+            <svg class="ic ic-s" viewBox="0 0 24 24" style="color:var(--grove)"><path d="M12 3.5 19 6v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6l7-2.5z"/><path d="M9.2 11.8l2 2 3.6-3.8"/></svg>
+            <span class="cz-protect-t">Every week protected up to its authorized total</span>
+            <span class="legal">pending partner/legal</span>
+            <svg class="ic ic-xs chev" viewBox="0 0 24 24"><path d="M9.5 6.5 15 12l-5.5 5.5"/></svg>
+          </button>
+          <div class="cz-actions">
+            <button class="btn btn-secondary" aria-label="Not now — keep placing one-time orders">Not now</button>
+            <button class="btn btn-primary" aria-label="Start routine — a standing weekly maximum of one hundred twenty dollars, asking only about protein changes.">Start routine</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

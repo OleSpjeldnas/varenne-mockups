@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varenne — S-12 · Activity</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .lg-row{display:flex;align-items:center;gap:12px;padding:6px 0;border-bottom:1px solid var(--border)}
+  .lg-t{font-size:14.5px;font-weight:600;line-height:1.2}
+  .lg-chip{margin-top:3px}
+  .lg-r{flex:none;text-align:right}
+</style>
+</head>
+<body>
+<main class="stack">
+<div class="frame">
+<div class="phone">
+  <div class="statusbar"><span class="sb-time">9:41</span><span class="sb-icons"><svg width="17" height="12" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="0.5"/><rect x="4.5" y="5" width="3" height="7" rx="0.5"/><rect x="9" y="2.5" width="3" height="9.5" rx="0.5"/><rect x="13.5" y="0" width="3" height="12" rx="0.5"/></svg><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 13 0"/><path d="M4 6.8a6.2 6.2 0 0 1 8 0"/><path d="M6.6 9.3a2.6 2.6 0 0 1 2.8 0"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none" stroke="currentColor" stroke-width="1"><rect x="0.5" y="0.5" width="21" height="11" rx="3"/><rect x="2.5" y="2.5" width="14" height="7" rx="1.5" fill="currentColor" stroke="none"/><path d="M23.5 4v4"/></svg></span></div>
+  <div class="notch"></div>
+
+  <div class="masthead">
+    <a class="wordmark" href="#">Varenne<b>.</b></a>
+    <div style="display:flex;align-items:center;gap:12px">
+      <nav class="navlinks"><a class="navlink" href="#">Home</a><a class="navlink active" href="#">Activity</a><a class="navlink" href="#">Wallet</a></nav>
+      <a class="nav-ask" href="#" aria-label="Ask the concierge"><span class="glyph"><svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3Z"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18.5V21"/></svg></span></a>
+    </div>
+  </div>
+
+  <div class="hero" style="padding-top:16px;padding-bottom:0">
+    <h1 class="hero-title" style="font-size:46px">Activity</h1>
+  </div>
+
+  <div class="section" style="margin-top:12px">
+    <div class="search">
+      <span class="glyph graphite sm"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg></span>
+      Search requests and merchants
+    </div>
+    <div class="filters" style="margin-top:10px">
+      <a class="pill active" href="#">All</a><a class="pill warn" href="#">Needs attention</a><a class="pill" href="#">In progress</a><a class="pill" href="#">Completed</a><a class="pill" href="#">Groceries</a><a class="pill" href="#">Travel</a><a class="pill" href="#">Subscriptions</a><a class="pill" href="#">Bills</a>
+    </div>
+  </div>
+
+  <div class="section" style="margin-top:12px;flex:1">
+    <div class="lg-row" style="padding-top:4px">
+      <span class="glyph sm"><svg viewBox="0 0 24 24"><path d="M4 9.5h16l-1.4 9.5a2 2 0 0 1-2 1.7H7.4a2 2 0 0 1-2-1.7L4 9.5Z"/><path d="M8.5 9.5a3.5 3.5 0 0 1 7 0"/><path d="M9.7 13.5v3.5M14.3 13.5v3.5"/></svg></span>
+      <div style="flex:1;min-width:0"><p class="lg-t">Four balanced dinners for the week</p><div class="lg-chip"><span class="chip chip-handling"><span class="dot"></span>Being handled</span></div></div>
+      <div class="lg-r"><p class="amount" style="color:var(--graphite);font-size:14px">Up to $120</p><p class="date">Today</p></div>
+    </div>
+    <div class="lg-row">
+      <span class="glyph sm"><svg viewBox="0 0 24 24"><path d="M21 4 3.5 10.5l6 2.5 2.5 6L21 4Z"/></svg></span>
+      <div style="flex:1;min-width:0"><p class="lg-t">Zurich, Thursday to Sunday</p><div class="lg-chip"><span class="chip chip-completed"><span class="dot"></span>Booked</span></div></div>
+      <div class="lg-r"><p class="amount" style="font-size:14px">$4,418</p><p class="date">Sep 12</p></div>
+    </div>
+    <div class="lg-row">
+      <span class="glyph sm"><svg viewBox="0 0 24 24"><path d="M18.4 7A7 7 0 1 0 19 12"/><path d="M19 3.5v4.2h-4.2"/></svg></span>
+      <div style="flex:1;min-width:0"><p class="lg-t">Cancel Paramount+</p><div class="lg-chip"><span class="chip chip-verified"><span class="dot"></span>Confirmed · no renewal charge</span></div></div>
+      <div class="lg-r"><p class="amount" style="font-size:14px">$0</p><p class="date">Sep 11</p></div>
+    </div>
+    <div class="lg-row">
+      <span class="glyph sm"><svg viewBox="0 0 24 24"><path d="M4 9.5h16l-1.4 9.5a2 2 0 0 1-2 1.7H7.4a2 2 0 0 1-2-1.7L4 9.5Z"/><path d="M8.5 9.5a3.5 3.5 0 0 1 7 0"/></svg></span>
+      <div style="flex:1;min-width:0"><p class="lg-t">Groceries for the week</p><div class="lg-chip"><span class="chip chip-verified"><span class="dot"></span>Confirmed · delivered</span></div></div>
+      <div class="lg-r"><p class="amount" style="font-size:14px">$118.40</p><p class="date">Sep 9</p></div>
+    </div>
+    <div class="lg-row">
+      <span class="glyph sm"><svg viewBox="0 0 24 24"><path d="M6 4h12v17l-2-1.4L14 21l-2-1.4L10 21l-2-1.4L6 21V4Z"/><path d="M9.5 8.5h5M9.5 12h5"/></svg></span>
+      <div style="flex:1;min-width:0"><p class="lg-t">Electricity, revised</p><div class="lg-chip"><span class="chip chip-completed"><span class="dot"></span>Paid</span></div></div>
+      <div class="lg-r"><p class="amount" style="font-size:14px">$182.00</p><p class="date">Sep 3</p></div>
+    </div>
+    <div class="lg-row">
+      <span class="glyph sm"><svg viewBox="0 0 24 24"><path d="M18.4 7A7 7 0 1 0 19 12"/><path d="M19 3.5v4.2h-4.2"/></svg></span>
+      <div style="flex:1;min-width:0"><p class="lg-t">Cancel streaming plan</p><div class="lg-chip"><span class="chip chip-cancelled"><span class="dot"></span>Cancelled by you</span></div></div>
+      <div class="lg-r"><p class="amount" style="color:var(--graphite);font-size:14px">No charge</p><p class="date">Aug 20</p></div>
+    </div>
+  </div>
+
+  <div class="spacer"></div>
+  <div class="safebar"></div>
+
+</div>
+<p class="frame-label">S-12 · Activity ledger — C-09 rows across lifecycle states (partial sample of 14 records), filter row, search · filters are the only categorization · money in progress reads as a cap, never as a charge</p>
+</div>
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

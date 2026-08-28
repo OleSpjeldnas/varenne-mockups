@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=393">
+<title>X-3 · Cap breach → fresh authorization — Varenne (v5 Instrument)</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .flow{padding:8px 12px 12px;display:flex;flex-direction:column;gap:10px}
+  .seqtag{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--graphite);border:1px solid var(--stone);background:var(--tint-parch);padding:2px 6px;align-self:flex-start}
+  .panel{border:1px solid var(--ink);background:var(--transactional-surface)}
+  .exc-title{padding:8px 14px 2px;font-size:17px;font-weight:700;line-height:1.25}
+  .exc-sub{padding:2px 14px 8px;font-size:12.5px;color:var(--graphite);line-height:1.5}
+  .mandate-line{display:flex;align-items:center;gap:8px;padding:8px 14px;border-top:1px solid var(--hair);background:var(--tint-brick);color:var(--brick);font-size:11.5px;font-weight:600;line-height:1.4}
+  .opts{padding:0 14px 8px}
+  .opt{min-height:46px;padding:7px 10px}
+  .blk.x{padding:7px 14px}
+  .flow-note{font-size:11px;color:var(--graphite);line-height:1.5;padding:0 4px}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="plate">V5 Instrument · X-3 · Cap breach: Exception → fresh C-05 · never silently exceeded (T8)</div>
+  <div class="device">
+    <div class="island"></div>
+    <div class="statusbar"><span>9:41</span>
+      <div class="sicons">
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><rect x="0" y="7" width="2.5" height="4"/><rect x="4" y="5" width="2.5" height="6"/><rect x="8" y="3" width="2.5" height="8"/><rect x="12" y="1" width="2.5" height="10"/></svg>
+        <svg width="15" height="11" viewBox="0 0 15 11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"><path d="M1.5 4.4a9 9 0 0 1 12 0M4 7a5.5 5.5 0 0 1 7 0"/><rect x="6.3" y="9.1" width="2.4" height="1.9" fill="currentColor" stroke="none"/></svg>
+        <svg width="24" height="12" viewBox="0 0 24 12" fill="none" stroke="currentColor"><rect x=".5" y=".5" width="20" height="11" stroke-width="1"/><rect x="2" y="2" width="14" height="8" fill="currentColor" stroke="none"/><path d="M22 4v4" stroke-width="1.4"/></svg>
+      </div>
+    </div>
+
+    <div class="chassis">
+      <span class="id">Varenne <em>· Groceries · Cap breach flow</em></span>
+      <span class="datum">Aug 5 · 6:20 PM</span>
+    </div>
+
+    <div class="content flow">
+
+      <!-- STEP 1 · exception, exceeds mandate -->
+      <span class="seqtag">Step 1 of 2 · Exception — exceeds mandate (C-07)</span>
+      <div class="panel" style="border-color:color-mix(in srgb,var(--amber) 60%,var(--ink))">
+        <div style="display:flex;align-items:center;gap:8px;padding:6px 14px 0">
+          <i class="led led-amber"></i><span class="lg" style="color:var(--amber)">Exception · exceeds your limit</span>
+        </div>
+        <div class="exc-title">I need your input on one change.</div>
+        <div class="exc-sub">Adding the household items you asked for puts the order at <b>$138</b> — above your $120 maximum.</div>
+        <div class="opts">
+          <div class="opt-wrap">
+            <button class="opt recommended" aria-label="Drop the household items, order stays at 118 dollars, within your 120 dollar limit">
+              <span class="mark"></span>
+              <span style="flex:1"><span class="ot">Hold the household items</span> <span class="rec-flag" style="margin-left:6px">Within mandate</span><span class="os" style="display:block">Groceries only — $118, resumes immediately</span></span>
+              <span class="delta">$118</span>
+            </button>
+            <button class="opt" aria-label="Include household items: requires a new authorization up to 150 dollars">
+              <span class="mark"></span>
+              <span style="flex:1"><span class="ot">Include everything</span><span class="os" style="display:block">Opens a fresh authorization at a higher maximum</span></span>
+              <span class="delta" style="color:var(--brick)">$138</span>
+            </button>
+          </div>
+        </div>
+        <div class="mandate-line">
+          <svg class="ic xs"><use href="#i-arrow"/></svg>
+          Including everything requires a new authorization — the limit is never raised silently
+        </div>
+      </div>
+
+      <!-- STEP 2 · fresh C-05 -->
+      <span class="seqtag">Step 2 of 2 · Fresh authorization (C-05) — same nine blocks</span>
+      <div class="panel">
+        <div class="c05-title" style="font-size:17px;padding:8px 14px 2px">Authorize the full order</div>
+        <div class="c05-outcome" style="padding-bottom:6px">Four balanced dinners plus household items, delivered Wednesday.</div>
+        <div class="blk x expo">
+          <div class="blk-lg">Maximum total</div>
+          <div class="cap" style="font-size:28px"><small>$</small>150</div>
+        </div>
+        <div class="blk x"><div class="blk-lg">Payment</div><div class="pay"><span class="cardart"></span><div class="pn">Amex Platinum ending 1005</div></div></div>
+        <div class="blk x"><div class="blk-lg">Allowed without asking</div><div class="blk-tx"><ul><li>Equivalent produce and brand substitutions</li></ul></div></div>
+        <div class="blk x"><div class="blk-lg">Will ask before</div><div class="blk-tx"><ul><li>Changing primary proteins</li><li>Exceeding $150</li></ul></div></div>
+        <div class="blk x"><div class="blk-lg">Duration</div><div class="blk-tx">One-time authorization. Expires tonight.</div></div>
+        <div class="blk x">
+          <div class="protect">
+            <svg class="ic sm" style="color:var(--graphite)"><use href="#i-check"/></svg>
+            <div class="tx">Protected purchase — covered up to the authorized total</div>
+            <span class="pl">[pending partner/legal]</span>
+          </div>
+        </div>
+        <div class="c05-actions" style="padding:8px 14px 10px">
+          <button class="btn btn-sec" style="flex:1">Edit</button>
+          <button class="btn btn-pri" style="flex:1" aria-label="Delegate: authorize up to $150 including household items, expires tonight">Delegate</button>
+        </div>
+      </div>
+
+      <div class="flow-note">Both steps shown in sequence. The first sheet's mandate stays on record; the second is a new, separately approved envelope. Face ID gates step 2 exactly as the first authorization did.</div>
+
+    </div>
+    <div class="homebar"></div>
+  </div>
+</div>
+<svg class="defs" aria-hidden="true"><defs>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5 9.5 17.5 19.5 6.5"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5"/></symbol>
+</defs></svg>
+<script defer src="../../slideshow.js"></script></body>
+</html>

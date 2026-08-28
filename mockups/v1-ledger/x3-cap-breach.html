@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>X-3 — Cap breach</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"><button class="side-link" style="padding:0;min-height:44px;background:none;border:0;font:inherit;color:var(--graphite)">‹ Handling</button></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r" style="color:var(--warning-ink)">G-0915</span>
+      </div>
+      <div class="dbl dbl--amber"></div>
+    </header>
+
+    <main class="sheet" style="padding-top:20px">
+
+      <!-- step I: the exception that exceeds the mandate (C-07) -->
+      <section>
+        <p class="lbl" style="color:var(--warning-ink)">I · Exception · exceeds mandate · 3:40 PM</p>
+        <h1 class="doc-title" style="margin-top:10px">I need your input on one change.</h1>
+        <p class="lede" style="margin-top:12px;font-size:14px">The basket reached <b class="n">$138</b> — above your <b class="n">$120</b> maximum. I stopped there. Nothing above the cap is ever spent silently.</p>
+      </section>
+
+      <section class="sec">
+        <div class="sec-head sec-head--warn"><span class="t">Your options</span></div>
+        <button class="opt">
+          <span class="ot">Hold the plan at $120<span style="display:block;font-size:12px;font-weight:400;color:var(--graphite);margin-top:2px">I trim $18 of equivalent produce — no protein changes</span></span>
+          <span class="od">Stays within cap</span>
+        </button>
+        <button class="opt act--sel">
+          <span class="ot">Authorize up to $150<span style="display:block;font-size:12px;font-weight:400;color:var(--graphite);margin-top:2px">The full basket, everything as planned</span></span>
+          <span style="text-align:right"><span class="od" style="display:block">New signature</span><span class="rec">Your choice</span></span>
+        </button>
+      </section>
+
+      <section class="sec">
+        <div class="notice">
+          <p class="nb">A higher cap is a new authorization, never a quiet raise. The original <span class="n">$120</span> mandate stands unchanged in the record.</p>
+        </div>
+      </section>
+
+      <!-- step II: the fresh C-05 that the decision chains to -->
+      <section class="sec" style="margin-top:26px">
+        <p class="lbl">II · The fresh signature</p>
+        <div style="background:var(--transactional-surface);border-top:2px solid var(--ink);margin-top:8px;padding:0 16px 14px">
+          <h1 class="auth-title" style="padding-top:14px;font-size:24px">Authorize this grocery order</h1>
+          <p class="auth-outcome">The same four dinners, at the full basket, delivered Wednesday, September 16, 5:00–6:00 PM.</p>
+          <div class="auth-total" style="padding:10px 0"><span class="cap-lbl">Maximum<br>total</span><span class="amt" style="font-size:26px">$150</span></div>
+          <p class="small" style="padding-top:8px">Raised from <span class="n">$120</span> — the earlier mandate is closed, not amended.</p>
+          <div class="blk" style="border-top:1px solid var(--border);margin-top:10px">
+            <div class="bl"><span class="lbl">Payment</span></div>
+            <div class="bv"><div class="payline"><span class="cardart"></span><span class="pt">Amex Platinum ending 1005</span></div></div>
+          </div>
+          <div class="blk">
+            <div class="bl"><span class="lbl">Allowed<br>without asking</span></div>
+            <div class="bv"><ul class="lines"><li>Equivalent produce and brand substitutions</li></ul></div>
+          </div>
+          <div class="auth-sep"></div>
+          <div class="blk" style="border-top:0">
+            <div class="bl"><span class="lbl">Will ask<br>before</span></div>
+            <div class="bv"><ul class="lines"><li>Changing primary proteins or exceeding $150</li></ul></div>
+          </div>
+          <div class="blk">
+            <div class="bl"><span class="lbl">Duration</span></div>
+            <div class="bv"><p class="val">One-time authorization. Expires tonight.</p></div>
+          </div>
+          <div class="blk">
+            <div class="bl"><span class="lbl">Protection</span></div>
+            <div class="bv"><p class="val">Protected purchase — covered up to the authorized total <span class="legal-mark">[pending partner/legal]</span></p></div>
+          </div>
+          <div class="auth-actions" style="padding-bottom:4px">
+            <button class="btn btn--sec" style="flex:1">Edit</button>
+            <button class="btn btn--pri" style="flex:1.8" aria-label="Delegate: authorize up to one hundred fifty dollars, expires tonight">Delegate</button>
+          </div>
+        </div>
+        <p class="small" style="padding-top:10px">Both signatures remain in the record, with the exception and your decision between them.</p>
+      </section>
+
+    </main>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

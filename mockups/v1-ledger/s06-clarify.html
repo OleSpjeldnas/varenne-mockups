@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-06 — One choice before I continue</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"><button class="side-link" style="padding:0;min-height:44px;background:none;border:0;font:inherit;color:var(--graphite)">‹ Request</button></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r">Groceries</span>
+      </div>
+      <div class="dbl"></div>
+    </header>
+
+    <main class="sheet" style="padding-top:20px">
+
+      <!-- the ritual, verbatim (BB §11.4), then the one question -->
+      <section>
+        <p class="lbl">Clarifying · 2:05 PM</p>
+        <div style="border-top:2px solid var(--ink);margin-top:10px;padding-top:14px">
+          <p style="font-family:var(--serif);font-size:20px;line-height:1.3;color:var(--ink)">I can take care of that. Which direction feels right?</p>
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="sec-head"><span class="t">Direction of the menu</span></div>
+        <button class="opt"><span class="ot">Fish-forward</span></button>
+        <button class="opt act--sel"><span class="ot">Balanced</span><span class="rec">Your pick</span></button>
+        <button class="opt"><span class="ot">Mostly vegetarian</span></button>
+      </section>
+
+      <!-- the escape: concierge decides from known preferences -->
+      <section class="sec">
+        <button class="btn btn--ter btn--block">You decide</button>
+        <p class="small" style="text-align:center;padding-top:4px">I will use what I already know about your table.</p>
+      </section>
+
+      <section class="sec">
+        <div class="kv kv--mut"><span class="k">This question appears</span><span class="dots"></span><span class="v">Once</span></div>
+        <div class="kv kv--mut"><span class="k">Next time, your answer</span><span class="dots"></span><span class="v">Becomes the default</span></div>
+      </section>
+
+    </main>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-19b — Live Activity · handling</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone" style="background:var(--tint-grove)">
+  <div class="screen" style="background:var(--tint-grove)">
+
+    <!-- lock screen, light mode. Native clock set in SF Pro (system font
+         for native controls); wallpaper is the tonal plate. -->
+    <div style="padding:64px var(--pad-x) 0;text-align:center">
+      <p style="font-size:13px;font-weight:500;color:var(--graphite);font-variant-numeric:tabular-nums">Tuesday, September 15</p>
+      <p style="font-family:-apple-system,'SF Pro Display','Instrument Sans',sans-serif;font-size:76px;font-weight:500;letter-spacing:-.02em;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums">14:52</p>
+    </div>
+
+    <div style="padding:36px var(--pad-x) 0">
+
+      <!-- Dynamic Island, compact -->
+      <div style="display:flex;justify-content:center;margin-bottom:18px">
+        <div style="width:124px;height:36px;background:var(--ink);border-radius:18px;display:flex;align-items:center;justify-content:space-between;padding:0 12px">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#F7F5F0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16l-1.2 11a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 8Z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg>
+          <span style="font-size:11px;font-weight:600;color:#F7F5F0">Handling</span>
+        </div>
+      </div>
+
+      <!-- the Live Activity: one compact surface per active request -->
+      <div style="border:1px solid var(--border-strong);background:var(--white)">
+        <div style="border-bottom:1px solid var(--border);padding:10px 14px;display:flex;justify-content:space-between;align-items:center">
+          <span class="nh" style="font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--graphite)">Varenne · Groceries</span>
+          <span class="chip chip--graphite">Being handled</span>
+        </div>
+        <div style="padding:12px 14px">
+          <div class="kv" style="min-height:34px;padding:4px 0"><span class="k">Order</span><span class="dots"></span><span class="v">Four balanced dinners</span></div>
+          <div class="kv" style="min-height:34px;padding:4px 0"><span class="k">Next</span><span class="dots"></span><span class="v">Confirmation by 3 PM</span></div>
+          <div class="kv" style="min-height:34px;padding:4px 0"><span class="k">Cap</span><span class="dots"></span><span class="v">$120 · Amex •1005</span></div>
+        </div>
+        <div style="border-top:1px solid var(--border);padding:8px 14px">
+          <p class="small">State changes only. No animation, no running count. Tap to open the record.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="position:absolute;bottom:0;left:0;right:0;padding:16px var(--pad-x) 22px;display:flex;justify-content:space-between;align-items:center">
+      <span class="small" style="padding:0">Flashlight</span>
+      <span class="small" style="padding:0">Camera</span>
+    </div>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

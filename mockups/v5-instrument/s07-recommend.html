@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=393">
+<title>S-07 · Recommendation — Varenne (v5 Instrument)</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .grant-chip{display:flex;align-items:center;gap:10px;margin:0 0 12px}
+  .grant-chip .gc{display:inline-flex;align-items:center;gap:6px;border:1px solid color-mix(in srgb,var(--moss) 40%,var(--stone));background:var(--tint-moss);color:var(--moss);font-size:11px;font-weight:600;padding:4px 8px}
+  .plan-h{display:flex;align-items:baseline;justify-content:space-between;padding:12px;border-bottom:1px solid var(--hair)}
+  .plan-h .pt{font-size:16px;font-weight:700}
+  .dinners{display:grid;grid-template-columns:1fr 1fr;column-gap:12px;row-gap:8px;margin-top:12px}
+  .dn{border:1px solid var(--hair);padding:8px 10px}
+  .dn .dn1{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--graphite)}
+  .dn .dn2{font-size:12px;color:var(--ink);margin-top:3px;line-height:1.4}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="plate">V5 Instrument · S-07 · Recommendation (grocery plan) · Wed Aug 5, 2:33 PM</div>
+  <div class="device">
+    <div class="island"></div>
+    <div class="statusbar"><span>9:41</span>
+      <div class="sicons">
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><rect x="0" y="7" width="2.5" height="4"/><rect x="4" y="5" width="2.5" height="6"/><rect x="8" y="3" width="2.5" height="8"/><rect x="12" y="1" width="2.5" height="10"/></svg>
+        <svg width="15" height="11" viewBox="0 0 15 11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"><path d="M1.5 4.4a9 9 0 0 1 12 0M4 7a5.5 5.5 0 0 1 7 0"/><rect x="6.3" y="9.1" width="2.4" height="1.9" fill="currentColor" stroke="none"/></svg>
+        <svg width="24" height="12" viewBox="0 0 24 12" fill="none" stroke="currentColor"><rect x=".5" y=".5" width="20" height="11" stroke-width="1"/><rect x="2" y="2" width="14" height="8" fill="currentColor" stroke="none"/><path d="M22 4v4" stroke-width="1.4"/></svg>
+      </div>
+    </div>
+
+    <div class="chassis">
+      <span class="id">Varenne <em>· Recommendation · Groceries</em></span>
+      <span class="datum">Aug 5 · 2:33 PM</span>
+    </div>
+
+    <div class="content">
+      <div class="sec" style="margin-top:14px">
+        <div style="display:flex;align-items:center;gap:8px">
+          <i class="led led-grove"></i>
+          <span class="chip chip-prepared"><span class="led led-grove"></span>Ready for your approval</span>
+          <span class="lg" style="margin-left:auto"><span class="n">State 3 of 10</span></span>
+        </div>
+        <div style="margin-top:10px;font-size:13px;color:var(--graphite);line-height:1.5">
+          I have planned four balanced dinners and kept the basket under $120. Ready for your approval.
+        </div>
+
+        <div class="grant-chip" style="margin-top:12px">
+          <span class="gc"><svg class="ic xs"><use href="#i-check"/></svg>Whole Foods connected for this order</span>
+          <span class="note">Requested just now, inside this task — nothing else was connected</span>
+        </div>
+
+        <div class="mod">
+          <div class="plan-h">
+            <span class="pt">Four balanced dinners</span>
+            <span class="lg"><span class="n">Plan · not a basket</span></span>
+          </div>
+          <div class="mod-b">
+            <dl class="kv" style="grid-template-columns:104px 1fr">
+              <dt>Prep</dt><dd>Standard prep</dd>
+              <dt>Delivery</dt><dd>Wednesday before 6:30 PM</dd>
+              <dt>Budget</dt><dd>Around <b>$120</b> · estimated $118.40</dd>
+            </dl>
+            <div class="dinners">
+              <div class="dn"><div class="dn1">Wed</div><div class="dn2">Baked salmon, greens, rice</div></div>
+              <div class="dn"><div class="dn1">Thu</div><div class="dn2">Chicken thighs, carrots, couscous</div></div>
+              <div class="dn"><div class="dn1">Fri</div><div class="dn2">Black bean tacos, slaw</div></div>
+              <div class="dn"><div class="dn1">Sat</div><div class="dn2">Cod, potatoes, salad</div></div>
+            </div>
+          </div>
+          <div class="trow">
+            <svg class="ic glyph"><use href="#i-basket"/></svg>
+            <div class="tx"><div class="t">Edit the item-level basket</div><div class="s">Default view is the plan; items are one tap deep</div></div>
+            <svg class="ic xs chev"><use href="#i-chev"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="sec">
+        <div class="btn-row">
+          <button class="btn btn-sec" style="flex:1" aria-label="Edit: open the item-level basket">Edit</button>
+          <button class="btn btn-pri" style="flex:1" aria-label="Continue: review the authorization sheet before anything is spent">Continue</button>
+        </div>
+        <div class="note" style="margin-top:10px">Continue opens the authorization sheet. Money is only committed there — never on this screen.</div>
+      </div>
+    </div>
+
+    <div class="dock">
+      <div class="cmdbar">
+        <span class="tick"></span>
+        <span class="ph">Ask for anything — groceries, flights, bills, subscriptions</span>
+        <span class="mic"><svg class="ic"><use href="#i-mic"/></svg></span>
+      </div>
+      <nav class="rail">
+        <a class="on"><svg class="ic"><use href="#i-home"/></svg><span class="rail-lb"><i class="rail-led"></i>Home</span></a>
+        <a><svg class="ic"><use href="#i-ledger"/></svg><span class="rail-lb"><i class="rail-led"></i>Activity</span></a>
+        <a><svg class="ic"><use href="#i-wallet"/></svg><span class="rail-lb"><i class="rail-led"></i>Wallet</span></a>
+      </nav>
+    </div>
+    <div class="homebar" style="bottom:6px"></div>
+  </div>
+</div>
+<svg class="defs" aria-hidden="true"><defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11.4 12 4.2l8 7.2M6.4 10.2V19.8H17.6V10.2"/></symbol>
+<symbol id="i-ledger" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h7"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3.5 7.5h17v11h-17zM15 13h5.5M3.5 7.5 15 4"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><path d="M9 4.5h6v8a3 3 0 0 1-6 0zM6 11.5a6 6 0 0 0 12 0M12 17.5V20M9 20h6"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 5.5 15.5 12 9 18.5"/></symbol>
+<symbol id="i-basket" viewBox="0 0 24 24"><path d="M4 9h16l-2 10.5H6zM8.4 9 12 4.4 15.6 9M9.4 12.5v4M14.6 12.5v4"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5 9.5 17.5 19.5 6.5"/></symbol>
+</defs></svg>
+<script defer src="../../slideshow.js"></script></body>
+</html>

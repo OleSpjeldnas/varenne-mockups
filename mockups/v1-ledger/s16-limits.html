@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-16 — Limits and approvals</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"><button class="side-link" style="padding:0;min-height:44px;background:none;border:0;font:inherit;color:var(--graphite)">‹ Wallet</button></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r">Limits</span>
+      </div>
+      <div class="dbl"></div>
+    </header>
+
+    <main class="sheet" style="padding-top:18px">
+
+      <section>
+        <h1 class="doc-title" style="font-size:26px">Limits and approvals</h1>
+        <p class="small" style="padding-top:6px">How much authority the concierge holds, per part of life. Level names are plain; changing one opens a new authorization.</p>
+      </section>
+
+      <!-- groceries: expanded, C-14 stepper + C-13 cap -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">Groceries</span><span class="chip chip--grove">Level 2</span></div>
+        <p class="small" style="padding:8px 0 10px">One-time authorization — the concierge may complete one clearly defined action up to a fixed amount.</p>
+        <div class="steps"><span>I</span><span class="cur">II</span><span>III</span><span>IV</span><span>V</span></div>
+        <div class="blk" style="border-top:0;margin-top:12px">
+          <div class="bl"><span class="lbl">Can handle<br>without asking</span></div>
+          <div class="bv"><ul class="lines"><li>One defined order inside the cap</li><li>Produce and brand substitutions</li></ul></div>
+        </div>
+        <div class="auth-sep"></div>
+        <div class="blk" style="border-top:0">
+          <div class="bl"><span class="lbl">Will ask<br>before</span></div>
+          <div class="bv"><ul class="lines"><li>Protein changes</li><li>Anything above the cap</li></ul></div>
+        </div>
+        <div class="kv" style="border-top:1px solid var(--border)"><span class="k">Weekly cap</span><span class="dots"></span><span class="v"><b>$150</b> · edit ›</span></div>
+        <div class="btnrow" style="padding-top:10px">
+          <button class="btn btn--quiet" style="flex:1">Lower</button>
+          <button class="btn btn--sec" style="flex:1.6">Raise level or cap</button>
+        </div>
+        <p class="small" style="padding-top:8px">Raising anything signs a new mandate. Lowering takes effect immediately.</p>
+      </section>
+
+      <!-- the ladder, rendered once, in plain words (BB §9.6) -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">The ladder</span></div>
+        <div class="blk" style="border-top:0"><div class="bl"><span class="lbl">I · Prepare</span></div><div class="bv"><p class="val val--mut">Researches and prepares. You complete checkout.</p></div></div>
+        <div class="blk" style="background:var(--tint-grove)"><div class="bl"><span class="lbl">II · One-time<br>authorization</span></div><div class="bv"><p class="val">One clearly defined action, up to a fixed amount. <b>You are here.</b></p></div></div>
+        <div class="blk"><div class="bl"><span class="lbl">III · Domain<br>authorization</span></div><div class="bv"><p class="val val--mut">A familiar category within set limits, such as weekly groceries under $150.</p></div></div>
+        <div class="blk"><div class="bl"><span class="lbl">IV · Standing<br>routine</span></div><div class="bv"><p class="val val--mut">Repeats a known task, subject to exception rules.</p></div></div>
+        <div class="blk"><div class="bl"><span class="lbl">V · Proactive<br>handling</span></div><div class="bv"><p class="val val--mut">Identifies and resolves agreed problems, such as cancelling a price increase or rebooking a disrupted flight.</p></div></div>
+      </section>
+
+      <!-- other domains, collapsed rows -->
+      <section class="sec" style="margin-bottom:6px">
+        <div class="sec-head"><span class="t">Other domains</span></div>
+        <button class="act" style="border-top:0"><span>Travel<span class="sub">Level 2 · asks before airline, cabin, dates, total</span></span><span class="chev">›</span></button>
+        <button class="act"><span>Subscriptions<span class="sub">Level 2 · cancels only what you sign</span></span><span class="chev">›</span></button>
+        <button class="act"><span>Bills<span class="sub">Level 2 · pays only what you sign</span></span><span class="chev">›</span></button>
+      </section>
+
+    </main>
+
+    <div class="footerline">
+      <span class="f">Varenne · Wallet</span>
+      <span class="f">Authority is visible</span>
+    </div>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

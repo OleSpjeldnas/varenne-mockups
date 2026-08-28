@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-17b — Travel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"><button class="side-link" style="padding:0;min-height:44px;background:none;border:0;font:inherit;color:var(--graphite)">‹ Home</button></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r">Section</span>
+      </div>
+      <div class="dbl"></div>
+    </header>
+
+    <main class="sheet" style="padding-top:18px">
+
+      <section>
+        <p class="lbl">Domain workspace · lens over the ledger</p>
+        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:8px">
+          <h1 class="doc-title" style="font-size:30px">Travel</h1>
+          <span class="chip chip--grove">Level 2</span>
+        </div>
+      </section>
+
+      <!-- C-08 completion, scenario B (BB §11.5 verbatim) -->
+      <section>
+        <p class="lbl" style="color:var(--moss)">Completed · Tuesday, September 15, 10:24 AM</p>
+        <h1 class="outcome-word" style="margin-top:10px">Booked.</h1>
+        <p style="font-family:var(--serif);font-size:18px;line-height:1.45;padding:8px 0 0">Your itinerary, seats, fare terms, and receipt are in Activity. I will watch for schedule changes.</p>
+      </section>
+
+      <section class="sec">
+        <div class="sec-head"><span class="t">Against your mandate</span></div>
+        <div class="kv" style="border-top:0"><span class="k">Authorized maximum</span><span class="dots"></span><span class="v">$4,800.00</span></div>
+        <div class="kv"><span class="k">Spent</span><span class="dots"></span><span class="v">$4,418.00</span></div>
+        <div class="kv"><span class="k">Under your maximum</span><span class="dots"></span><span class="v"><b>$382.00</b></span></div>
+      </section>
+
+      <!-- upcoming trip as itinerary table -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">Upcoming · Zurich</span><span class="more">Open record</span></div>
+        <div class="kv"><span class="k">Out</span><span class="dots"></span><span class="v">JFK 6:10 PM → ZRH 8:40 AM</span></div>
+        <div class="kv"><span class="k">Back</span><span class="dots"></span><span class="v">ZRH 11:05 AM → JFK 2:15 PM</span></div>
+        <div class="kv"><span class="k">Cabin</span><span class="dots"></span><span class="v">Swiss Business, nonstop</span></div>
+        <div class="kv"><span class="k">Paid</span><span class="dots"></span><span class="v"><b>$4,418</b> of $4,800 max</span></div>
+        <div class="kv"><span class="k">Watch</span><span class="dots"></span><span class="v"><span class="chip chip--moss">Booked</span> schedule watched</span></div>
+      </section>
+
+      <!-- traveler, loyalty, watches, disruption -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">Traveler</span></div>
+        <div class="kv" style="border-top:0"><span class="k">Profile</span><span class="dots"></span><span class="v">Alex Morgan · nonstop preferred · aisle</span></div>
+        <div class="kv"><span class="k">Loyalty</span><span class="dots"></span><span class="v">United — offered, declined Sep 12</span></div>
+        <div class="kv"><span class="k">Fare watch</span><span class="dots"></span><span class="v">ZRH–JFK, alerts under $1,400</span></div>
+        <div class="kv"><span class="k">Disruption</span><span class="dots"></span><span class="v">No schedule changes</span></div>
+      </section>
+
+      <!-- C-03: exactly three options, recommended first, distinguished
+           by a reason line — not by chrome -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">Prepared · three nonstop options</span></div>
+        <p class="lede lede--mut" style="font-size:13.5px;padding:4px 0 8px">I found three nonstop options. I recommend the 6:10 PM departure: it is the best schedule and remains changeable.</p>
+
+        <div style="border-top:2px solid var(--grove);padding-top:10px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px">
+            <p class="rt" style="font-size:15px">Swiss 53 · dep 6:10 PM, arr 8:40 AM</p>
+            <p class="amt" style="font-weight:600;font-variant-numeric:tabular-nums">$4,418</p>
+          </div>
+          <p class="rs" style="margin-top:2px">Business · changeable · Thursday Sep 17 – Sunday Sep 20</p>
+          <p class="rec" style="margin-top:6px;color:var(--grove)">Recommended · best schedule, remains changeable</p>
+        </div>
+        <div class="lrow">
+          <div class="grow"><p class="rt" style="font-size:15px">Swiss 17 · dep 4:45 PM, arr 7:15 AM</p><p class="rs">Business · non-changeable fare · same days</p></div>
+          <div class="end"><p class="amt">$4,096</p></div>
+        </div>
+        <div class="lrow">
+          <div class="grow"><p class="rt" style="font-size:15px">Swiss 57 · dep 9:30 PM, arr 12:05 PM</p><p class="rs">Business · changeable · arrives after your morning meeting</p></div>
+          <div class="end"><p class="amt">$4,502</p></div>
+        </div>
+      </section>
+
+      <!-- the travel authorization, identical anatomy to S-08 -->
+      <section class="sec" style="margin-bottom:6px">
+        <div class="sec-head"><span class="t">The signature</span></div>
+        <div style="background:var(--transactional-surface);border-top:2px solid var(--ink);padding:0 16px 14px">
+          <h1 class="auth-title" style="padding-top:14px;font-size:24px">Ready to book</h1>
+          <p class="auth-outcome">New York to Zurich, Swiss Business — out Thursday, September 17, 6:10 PM, back Sunday, September 20, 11:05 AM.</p>
+          <div class="auth-total" style="padding:10px 0"><span class="cap-lbl">Maximum<br>total</span><span class="amt" style="font-size:26px">$4,800</span></div>
+          <div class="blk" style="border-top:1px solid var(--border)">
+            <div class="bl"><span class="lbl">Payment</span></div>
+            <div class="bv"><div class="payline"><span class="cardart"></span><span class="pt">Amex Platinum ending 1005</span></div></div>
+          </div>
+          <div class="blk">
+            <div class="bl"><span class="lbl">Allowed<br>without asking</span></div>
+            <div class="bv"><ul class="lines"><li>Equivalent seats within the same cabin</li></ul></div>
+          </div>
+          <div class="auth-sep"></div>
+          <div class="blk" style="border-top:0">
+            <div class="bl"><span class="lbl">Will ask<br>before</span></div>
+            <div class="bv"><ul class="lines"><li>Changing airline, cabin, dates, or total</li></ul></div>
+          </div>
+          <div class="blk">
+            <div class="bl"><span class="lbl">Duration</span></div>
+            <div class="bv"><p class="val">One-time authorization. Expires tonight.</p></div>
+          </div>
+          <div class="blk">
+            <div class="bl"><span class="lbl">Protection</span></div>
+            <div class="bv"><p class="val">Protected purchase — covered up to the authorized total <span class="legal-mark">[pending partner/legal]</span></p></div>
+          </div>
+          <div class="auth-actions" style="padding-bottom:4px">
+            <button class="btn btn--sec" style="flex:1">Edit</button>
+            <button class="btn btn--pri" style="flex:1.8" aria-label="Delegate: authorize up to four thousand eight hundred dollars for this booking, expires tonight">Delegate</button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <div class="dock">
+      <div class="dock-in">
+        <div class="inputline"><span class="txt" style="color:var(--graphite)">Move the flight, watch a fare, arrange a trip…</span></div>
+        <button class="iconbtn" aria-label="Speak a request"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></button>
+      </div>
+    </div>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

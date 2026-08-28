@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Varenne — Component library</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .comp{margin-top:30px}
+  .comp-head{border-top:2px solid var(--ink);padding-top:8px;display:flex;justify-content:space-between;align-items:baseline}
+  .comp-head .cid{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+  .comp-head .states{font-size:11px;color:var(--graphite)}
+  .st{margin-top:14px}
+  .st .stl{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--graphite);padding-bottom:6px}
+  .mini{border:1px solid var(--border-strong);background:var(--transactional-surface);padding:12px 14px}
+  .mini .mt{font-family:var(--serif);font-size:19px;line-height:1.15}
+  .mini .mo{font-size:12.5px;line-height:1.5;color:var(--ink);margin-top:5px}
+  .mini .mtot{border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);padding:8px 0;display:flex;justify-content:space-between;align-items:baseline;margin-top:10px}
+  .mini .mamt{font-size:22px;font-weight:600;font-variant-numeric:tabular-nums}
+  .mini .mb{display:flex;border-top:1px solid var(--border);margin-top:8px;padding:7px 0}
+  .mini .mbl{width:86px;flex:none}
+  .mini .mbv{flex:1;border-left:1px solid var(--border);padding-left:10px;font-size:12.5px;line-height:1.5}
+  .mini .msep{border-top:1px solid var(--ink);margin:8px 0 0}
+  .mact{display:flex;gap:8px;padding-top:10px}
+  .mact .btn{min-height:44px;font-size:13.5px}
+</style>
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="folio-date">Library</span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r">v1 Ledger</span>
+      </div>
+      <div class="dbl"></div>
+    </header>
+
+    <main class="sheet" style="padding-top:16px">
+      <section>
+        <h1 class="doc-title" style="font-size:26px">Components</h1>
+        <p class="small" style="padding-top:6px">Every component in every required state. The system: rules, not cards; columns, not tiles; square corners; tabular figures for money, dates, times.</p>
+      </section>
+
+      <!-- ============ C-01 ============ -->
+      <section class="comp">
+        <div class="comp-head"><span class="cid">C-01 · Concierge entry</span><span class="states">4 states</span></div>
+        <div class="st">
+          <p class="stl">Idle</p>
+          <div class="dock" style="position:static;padding:0"><div class="dock-in">
+            <div class="inputline"><span class="txt" style="color:var(--graphite)">Plan groceries for four dinners this week</span></div>
+            <button class="iconbtn"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></button>
+          </div></div>
+          <p class="small">Placeholder rotates through the seed set: “Plan groceries for four dinners this week” · “Get me to Zurich by Friday morning” · “Cancel Paramount+ before it renews” · “Pay the electricity bill”.</p>
+        </div>
+        <div class="st">
+          <p class="stl">Focused</p>
+          <div style="border:1px solid var(--ink);padding:8px 12px"><div class="inputline" style="border-bottom-color:var(--grove)"><span class="txt">Buy groceries for four healthy din</span><span style="width:1px;height:18px;background:var(--grove)"></span></div></div>
+        </div>
+        <div class="st">
+          <p class="stl">Listening</p>
+          <div style="border:1px solid var(--grove);padding:8px 12px;display:flex;align-items:center;gap:10px;min-height:44px">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="var(--grove)" stroke-width="1.5" stroke-linecap="round"><path d="M5 9v6M9 6v12M13 8v8M17 10v4M21 11v2"/></svg>
+            <span class="txt" style="font-size:14px">Listening… say it the way you would to a person</span>
+          </div>
+          <p class="small">A single static level mark — no waveform dance, no blinking.</p>
+        </div>
+        <div class="st">
+          <p class="stl">Submitted</p>
+          <div class="dock" style="position:static;padding:0"><div class="dock-in">
+            <div class="inputline"><span class="txt">Buy groceries for four healthy dinners this week. Keep it around $120.</span></div>
+            <button class="iconbtn"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></button>
+          </div></div>
+        </div>
+      </section>
+
+      <!-- ============ C-02 ============ -->
+      <section class="comp">
+        <div class="comp-head"><span class="cid">C-02 · Preference card</span><span class="states">3 states</span></div>
+        <div class="st">
+          <p class="stl">Default</p>
+          <p class="lede" style="font-size:15px">Which direction feels right?</p>
+          <button class="opt"><span class="ot">Fish-forward</span></button>
+          <button class="opt"><span class="ot">Balanced</span></button>
+          <button class="opt"><span class="ot">Mostly vegetarian</span></button>
+        </div>
+        <div class="st">
+          <p class="stl">Selected</p>
+          <button class="opt act--sel"><span class="ot">Balanced</span><span class="rec">Selected</span></button>
+          <p class="small">Selection advances immediately; there is no send step.</p>
+        </div>
+        <div class="st">
+          <p class="stl">Skipped · steady state</p>
+          <p class="lede" style="font-size:15px">Which direction feels right? — <span style="color:var(--graphite)">answered once, remembered</span></p>
+          <button class="btn btn--ter btn--block" style="justify-content:flex-start">You decide · I will use what I already know</button>
+        </div>
+      </section>
+
+      <!-- ============ C-03 ============ -->
+      <section class="comp">
+        <div class="comp-head"><span class="cid">C-03 · Option card</span><span class="states">4 states</span></div>
+        <div class="st">
+          <p class="stl">Default</p>
+          <div class="lrow" style="border-top:1px solid var(--border-strong)"><div class="grow"><p class="rt" style="font-size:15px">Swiss 17 · dep 4:45 PM, arr 7:15 AM</p><p class="rs">Business · non-changeable fare</p></div><div class="end"><p class="amt">$4,096</p></div></div>
+        </div>
+        <div class="st">
+          <p class="stl">Recommended</p>
+          <div style="border-top:2px solid var(--grove);padding-top:10px">
+            <div style="display:flex;justify-content:space-between;align-items:baseline"><p class="rt" style="font-size:15px">Swiss 53 · dep 6:10 PM, arr 8:40 AM</p><p class="amt" style="font-weight:600">$4,418</p></div>
+            <p class="rs">Business · changeable</p>
+            <p class="rec" style="margin-top:6px;color:var(--grove)">Recommended · best schedule, remains changeable</p>
+          </div>
+          <p class="small">Distinguished by a reason line and a heavier rule — never by chrome or a badge alone.</p>
+        </div>
+        <div class="st">
+          <p class="stl">Selected</p>
+          <div style="border-top:1px solid var(--grove);border-bottom:1px solid var(--grove);padding:10px 0;display:flex;justify-content:space-between;align-items:baseline">
+            <p class="rt" style="font-size:15px">Swiss 53 · dep 6:10 PM</p><span class="chip chip--grove">Selected</span>
+          </div>
+        </div>
+        <div class="st">
+          <p class="stl">Unavailable</p>
+          <div class="lrow" style="opacity:.55"><div class="grow"><p class="rt" style="font-size:15px;text-decoration:line-through">Swiss 55 · dep 5:20 PM</p><p class="rs">Fare closed while preparing</p></div><div class="end"><p class="dt">—</p></div></div>
+        </div>
+      </section>
+
+      <!-- ============ C-04 ============ -->
+      <section class="comp">
+        <div class="comp-head"><span class="cid">C-04 · Assumptions chip</span><span class="states">2 states</span></div>
+        <div class="st">
+          <p class="stl">Collapsed</p>
+          <div style="border:1px solid var(--border-strong);padding:10px 14px;display:flex;gap:10px;align-items:baseline;min-height:44px">
+            <span style="font-size:13px;flex:1">Using your usual: balanced, Wednesday delivery, under $120</span>
+            <span style="font-size:13px;font-weight:600;color:var(--grove);text-decoration:underline;text-underline-offset:3px">change</span>
+          </div>
+        </div>
+        <div class="st">
+          <p class="stl">Expanded · reopens C-02</p>
+          <p class="lede" style="font-size:15px">Which direction feels right?</p>
+          <button class="opt act--sel"><span class="ot">Balanced</span><span class="rec">Your usual</span></button>
+          <button class="opt"><span class="ot">Fish-forward</span></button>
+          <button class="opt"><span class="ot">Mostly vegetarian</span></button>
+        </div>
+      </section>
+
+      <!-- ============ C-05 ============ -->
+      <section class="comp">
+        <div class="comp-head"><span class="cid">C-05 · Authorization instrument</span><span class="states">6 states</span></div>
+        <p class="small" style="padding-top:8px">Nine blocks, always in order: title · outcome · total · payment · allowed · will ask · duration · protection · actions. The block set and labels are identical in every domain and for connection grants; domain specifics fold into the outcome line, the total's note, and the allowed/will-ask entries — never into new or renamed blocks.</p>
+
+        <div class="st"><p class="stl">Default</p>
+          <div class="mini">
+            <p class="mt">Authorize this grocery order</p><p class="mo">Four balanced dinners delivered Wednesday, 5:00–6:00 PM.</p>
+            <div class="mtot"><span class="lbl">Maximum total</span><span class="mamt">$120</span></div>
+            <div class="mb"><span class="lbl mbl">Payment</span><span class="mbv">Amex Platinum ending 1005</span></div>
+            <div class="mb"><span class="lbl mbl">Allowed without asking</span><span class="mbv">Produce and brand substitutions</span></div>
+            <div class="msep"></div>
+            <div class="mb" style="border-top:0"><span class="lbl mbl">Will ask before</span><span class="mbv">Protein changes, over cap</span></div>
+            <div class="mb"><span class="lbl mbl">Duration</span><span class="mbv">One-time. Expires tonight.</span></div>
+            <div class="mb"><span class="lbl mbl">Protection</span><span class="mbv">Covered to authorized total <span class="legal-mark">[pending partner/legal]</span></span></div>
+            <div class="mact"><button class="btn btn--sec" style="flex:1">Edit</button><button class="btn btn--pri" style="flex:1.8" aria-label="Delegate: authorize up to one hundred twenty dollars, expires tonight">Delegate</button></div>
+          </div>
+        </div>
+
+        <div class="st"><p class="stl">Editing</p>
+          <div class="mini">
+            <p class="mt">Authorize this grocery order</p>
+            <div class="mtot"><span class="lbl">Maximum total</span><span class="mamt" style="border-bottom:2px solid var(--grove);padding:0 2px">$1</span></div>
+            <p class="small">Cap field editable in place; every edit re-renders the sheet, then returns here for signature.</p>
+            <div class="mact"><button class="btn btn--sec" style="flex:1">Cancel</button><button class="btn btn--pri" style="flex:1.8" aria-label="Review changes to the cap before signing">Review changes</button></div>
+          </div>
+        </div>
+
+        <div class="st"><p class="stl">Face ID prompt</p>
+          <div class="mini">
+            <div class="mtot"><span class="lbl">Maximum total</span><span class="mamt">$120</span></div>
+            <div style="display:flex;align-items:center;gap:12px;border-top:1px solid var(--border);margin-top:10px;padding:12px 0">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--grove)"><path d="M4 8V5a1 1 0 0 1 1-1h3M20 8V5a1 1 0 0 0-1-1h-3M4 16v3a1 1 0 0 0 1 1h3M20 16v3a1 1 0 0 1-1 1h-3"/><path d="M9 10v1M15 10v1"/><path d="M9.5 15c.8.7 1.7 1 2.5 1s1.7-.3 2.5-1"/></svg>
+              <p class="mo" style="margin:0"><b>Confirm to delegate</b><br><span style="color:var(--graphite);font-size:12px">Authorize up to $120, expires tonight</span></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="st"><p class="stl">Confirmed</p>
+          <div class="mini" style="background:var(--tint-moss);border-top:2px solid var(--moss)">
+            <p class="mt" style="color:var(--moss)">Delegated.</p>
+            <p class="mo">Approved September 15, 2:18 PM, Face ID. Handling has begun; you can leave.</p>
+            <p class="small" style="padding-top:8px">Filed to Activity with grant provenance.</p>
+          </div>
+        </div>
+
+        <div class="st"><p class="stl">Expired</p>
+          <div class="mini" style="opacity:.85">
+            <p class="mt" style="color:var(--graphite)">Authorization expired.</p>
+            <p class="mo">Nothing was purchased. The mandate closed at 11:59 PM, undrawn.</p>
+            <div class="mact"><button class="btn btn--ter" style="flex:1">Close</button><button class="btn btn--sec" style="flex:1.4" aria-label="Prepare a fresh authorization for the same order">Prepare again</button></div>
+          </div>
+        </div>
+
+        <div class="st"><p class="stl">Declined</p>
+          <div class="mini">
+            <p class="mt">Authorize this grocery order</p>
+            <div class="mtot"><span class="lbl">Maximum total</span><span class="mamt">$120</span></div>
+            <p class="mo" style="border-top:1px solid var(--border-strong);margin-top:10px;padding-top:10px">Face ID did not match. Nothing was spent. The sheet stays exactly as it was.</p>
+            <div class="mact"><button class="btn btn--sec" style="flex:1">Cancel</button><button class="btn btn--pri" style="flex:1.8" aria-label="Delegate: authorize up to one hundred twenty dollars, expires tonight">Try Delegate again</button></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ C-06 ============ -->
+      <section class="comp">
+        <div class="comp-head"><span class="cid">C-06 · Status line</span><span class="states">3 states</span></div>
+        <div class="st"><p class="stl">Handling</p>
+          <div class="lrow lrow--act" style="border-top:2px solid var(--graphite)">
+            <div class="grow"><p class="rt">Four balanced dinners</p><p class="rs"><span class="chip chip--graphite">Being handled</span>&ensp;Max $120 · next: I'll confirm by 3 PM</p></div><span class="chev">›</span>
+          </div>
+        </div>
+        <div class="st"><p class="stl">Needs input</p>
+          <div class="lrow lrow--act" style="border-top:2px solid var(--warning)">
+            <div class="grow"><p class="rt">Four balanced dinners</p><p class="rs"><span class="chip chip--amber">Needs your input</span>&ensp;Salmon unavailable · 2 options, both within $120</p></div><span class="chev">›</span>
+          </div>
+        </div>
+        <div class="st"><p class="stl">Needs attention</p>
+          <div class="lrow lrow--act" style="border-top:2px solid var(--brick)">
+            <div class="grow"><p class="rt">Cancel gym membership</p><p class="rs"><span class="chip chip--brick">Needs attention</span>&ensp;Phone verification required · prepared next step</p></div><span class="chev">›</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ C-07 ============ -->
+      <section class="comp">
+        <div class="comp-head"><span class="cid">C-07 · Exception</span><span class="states">2 states</span></div>
+        <div class="st"><p class="stl">Within mandate</p>
+          <div class="notice">
+            <p class="nt">I need your input on one change.</p>
+            <p class="nb">Salmon is unavailable. Cod, same price, or chicken, save $14.</p>
+            <p class="nb" style="color:var(--graphite)">Either choice stays within your $120 limit. Handling resumes on decision.</p>
+          </div>
+        </div>
+        <div class="st"><p class="stl">Exceeds mandate · chains to C-05</p>
+          <div class="notice">
+            <p class="nt">The basket reached $138.</p>
+            <p class="nb">Above your $120 maximum. Hold the plan at $120, or authorize up to $150 — a fresh signature, never a silent raise.</p>
+            <button class="go" aria-label="Open the new authorization: up to one hundred fifty dollars, a fresh signature">Open the new authorization ›</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ C-08 ============ -->
+      <section class="comp">
+        <div class="comp-head"><span class="cid">C-08 · Completion</span><span class="states">2 states</span></div>
+        <div class="st"><p class="stl">Completed</p>
+          <div style="border-top:2px solid var(--moss);padding-top:10px">
+            <p class="outcome-word" style="font-size:28px">Handled.</p>
+            <div class="kv" style="border-top:0"><span class="k">Whole Foods</span><span class="dots"></span><span class="v"><b>$114.82</b></span></div>
+            <div class="kv"><span class="k">Delivery</span><span class="dots"></span><span class="v">Wednesday, 5:00–6:00 PM</span></div>
+            <div class="kv"><span class="k">Against mandate</span><span class="dots"></span><span class="v">Within budget. No protein changes.</span></div>
+            <div class="kv"><span class="k">Receipt</span><span class="dots"></span><span class="v">Saved in Activity ›</span></div>
+            <p class="small" style="padding-top:4px">I'll confirm when it's delivered.</p>
+          </div>
+        </div>
+        <div class="st"><p class="stl">Verified</p>
+          <div style="border-top:2px solid var(--moss);padding-top:10px">
+            <p class="outcome-word" style="font-size:28px">Handled.</p>
+            <div class="kv" style="border-top:0"><span class="k">Follow-through</span><span class="dots"></span><span class="v"><span class="chip chip--moss">Confirmed</span></span></div>
+            <div class="kv"><span class="k">Delivered</span><span class="dots"></span><span class="v">Sep 16, 5:58 PM</span></div>
+            <div class="kv"><span class="k">Receipt</span><span class="dots"></span><span class="v">WF-88412 · filed</span></div>
+            <p class="small" style="padding-top:4px">A quiet confirmation; no action asked of you.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ C-09 ============ -->
+      <section class="comp">
+        <div class="comp-head"><span class="cid">C-09 · Ledger row</span><span class="states">10 lifecycle states</span></div>
+        <div class="lrow lrow--act" style="border-top:1px solid var(--border-strong)"><div class="grow"><p class="rt">Composing</p><p class="dt">— · entry open</p></div><div class="end"><p class="dt">not yet filed</p></div></div>
+        <div class="lrow lrow--act"><div class="grow"><p class="rt">One choice before I continue</p><p class="dt">Groceries</p></div><div class="end"><span class="chip chip--ink">Clarifying</span></div></div>
+        <div class="lrow lrow--act"><div class="grow"><p class="rt">Four balanced dinners</p><p class="dt">Ready for your approval</p></div><div class="end"><span class="chip chip--grove">Prepared</span></div></div>
+        <div class="lrow lrow--act"><div class="grow"><p class="rt">Zurich, Thursday to Sunday</p><p class="dt">Today, 9:20 AM</p></div><div class="end"><span class="chip chip--graphite">Being handled</span><p class="amt" style="margin-top:4px">$4,800 max</p></div></div>
+        <div class="lrow lrow--act"><div class="grow"><p class="rt">Four balanced dinners</p><p class="dt">Exception at 3:07 PM</p></div><div class="end"><span class="chip chip--amber">Needs your input</span></div></div>
+        <div class="lrow lrow--act"><div class="grow"><p class="rt">Weekly groceries</p><p class="dt">Sep 9</p></div><div class="end"><span class="chip chip--moss">Handled</span><p class="amt" style="margin-top:4px">$118.06</p></div></div>
+        <div class="lrow lrow--act"><div class="grow"><p class="rt">Trip to London</p><p class="dt">Aug 21</p></div><div class="end"><span class="chip chip--moss">Confirmed</span><p class="amt" style="margin-top:4px">$2,940</p></div></div>
+        <div class="lrow lrow--act"><div class="grow"><p class="rt">Cancel gym membership</p><p class="dt">Jul 2</p></div><div class="end"><span class="chip chip--brick">Needs attention</span></div></div>
+        <div class="lrow lrow--act"><div class="grow"><p class="rt">Order stopped during handling</p><p class="dt">Sep 15, 2:31 PM</p></div><div class="end"><span class="chip chip--graphite">Cancelled by you</span></div></div>
+        <div class="lrow lrow--act" style="border-bottom:1px solid var(--border-strong)"><div class="grow"><p class="rt">Grocery order, unsigned</p><p class="dt">Lapsed 11:59 PM</p></div><div class="end"><span class="chip chip--stone">Authorization expired</span></div></div>
+      </section>
+
+      <!-- ============ C-10 ============ -->
+      <section class="comp">
+        <div class="comp-head"><span class="cid">C-10 · Timeline</span><span class="states">4 combinations</span></div>
+        <div class="st"><p class="stl">With exception and follow-through</p>
+          <ul class="tl">
+            <li><span class="tt">2:04 PM</span><span class="td">Request received</span></li>
+            <li><span class="tt">3:07 PM</span><span class="td"><span class="mark" style="color:var(--warning-ink)">Exception</span> — salmon unavailable</span></li>
+            <li><span class="tt">3:12 PM</span><span class="td">You chose cod, same price</span></li>
+            <li><span class="tt">Sep 16</span><span class="td"><span class="mark" style="color:var(--moss)">Verified</span> — delivered 5:58 PM</span></li>
+          </ul>
+        </div>
+        <div class="st"><p class="stl">Without either · clean run</p>
+          <ul class="tl">
+            <li><span class="tt">9:20 AM</span><span class="td">Request received</span></li>
+            <li><span class="tt">9:41 AM</span><span class="td">Mandate signed, Face ID</span></li>
+            <li><span class="tt">10:02 AM</span><span class="td">Booked — Swiss, $4,418</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ C-11 ============ -->
+      <section class="comp">
+        <div class="comp-head"><span class="cid">C-11 · Connection</span><span class="states">4 states</span></div>
+        <div class="kv" style="border-top:0"><span class="k">Whole Foods · <span class="chip chip--moss">Active</span></span><span class="dots"></span><span class="v">last used today</span></div>
+        <div class="kv"><span class="k">United · <span class="chip chip--stone">Paused</span></span><span class="dots"></span><span class="v">resumes on your word</span></div>
+        <div class="kv"><span class="k">Netflix · <span class="chip chip--brick">Revoked</span></span><span class="dots"></span><span class="v">since Aug 30</span></div>
+        <div class="kv"><span class="k">Instacart · <span class="chip chip--graphite">Never used</span></span><span class="dots"></span><span class="v">no history</span></div>
+        <p class="small" style="padding-top:8px">Every card states capabilities, not just a status: can · cannot · last used.</p>
+      </section>
+
+      <!-- ============ C-12 ============ -->
+      <section class="comp">
+        <div class="comp-head"><span class="cid">C-12 · Instrument</span><span class="states">2 states</span></div>
+        <div class="st"><p class="stl">Default · in Wallet</p>
+          <div class="payline" style="border-top:1px solid var(--border);padding:12px 0"><span class="cardart cardart--lg"></span><span><span class="pt">Amex Platinum ending 1005</span><br><span class="ps">Tokenized · cannot access your password</span></span></div>
+        </div>
+        <div class="st"><p class="stl">Selected · inside C-05</p>
+          <div class="payline" style="border:1px solid var(--grove);padding:10px 12px"><span class="cardart"></span><span><span class="pt">Amex Platinum ending 1005</span><br><span class="ps">Charged only up to the authorized total</span></span><span class="chip chip--grove" style="margin-left:auto">Selected</span></div>
+        </div>
+      </section>
+
+      <!-- ============ C-13 ============ -->
+      <section class="comp">
+        <div class="comp-head"><span class="cid">C-13 · Limit control</span><span class="states">2 states</span></div>
+        <div class="st"><p class="stl">View</p>
+          <div class="kv" style="border-top:0"><span class="k">Weekly groceries cap</span><span class="dots"></span><span class="v"><b>$150</b> · edit ›</span></div>
+        </div>
+        <div class="st"><p class="stl">Editing · chains to C-05</p>
+          <div style="display:flex;gap:10px;align-items:center;border:1px solid var(--grove);padding:8px 12px;min-height:44px">
+            <span class="lbl">Weekly cap</span>
+            <span style="font-size:18px;font-weight:600;font-variant-numeric:tabular-nums;border-bottom:2px solid var(--grove);padding:0 3px">$150</span>
+            <span class="small" style="margin-left:auto">Save opens a new authorization</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ C-14 ============ -->
+      <section class="comp">
+        <div class="comp-head"><span class="cid">C-14 · Permission-level stepper</span><span class="states">per level · changing</span></div>
+        <div class="st"><p class="stl">Level II current</p>
+          <div class="steps"><span>I</span><span class="cur">II</span><span>III</span><span>IV</span><span>V</span></div>
+          <div class="kv" style="border-top:0"><span class="k">II · One-time authorization</span><span class="dots"></span><span class="v">current</span></div>
+        </div>
+        <div class="st"><p class="stl">Changing · to III, gated by ceremony</p>
+          <div class="steps"><span>I</span><span>II</span><span class="cur">III</span><span>IV</span><span>V</span></div>
+          <div class="kv" style="border-top:0"><span class="k">III · Domain authorization</span><span class="dots"></span><span class="v">weekly under $150</span></div>
+          <div class="mact"><button class="btn btn--sec" style="flex:1">Keep II</button><button class="btn btn--pri" style="flex:1.6">Authorize the change</button></div>
+        </div>
+        <div class="st"><p class="stl">Level labels, plain (BB §9.6)</p>
+          <div class="kv" style="border-top:0"><span class="k">I</span><span class="dots"></span><span class="v">Prepare</span></div>
+          <div class="kv"><span class="k">II</span><span class="dots"></span><span class="v">One-time authorization</span></div>
+          <div class="kv"><span class="k">III</span><span class="dots"></span><span class="v">Domain authorization</span></div>
+          <div class="kv"><span class="k">IV</span><span class="dots"></span><span class="v">Standing routine</span></div>
+          <div class="kv"><span class="k">V</span><span class="dots"></span><span class="v">Proactive handling</span></div>
+        </div>
+      </section>
+
+      <!-- ============ C-15 ============ -->
+      <section class="comp">
+        <div class="comp-head"><span class="cid">C-15 · Status chip</span><span class="states">10 states · label + color, never color alone</span></div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;padding-top:10px">
+          <span class="chip chip--ink">Clarifying</span>
+          <span class="chip chip--grove">Ready for your approval</span>
+          <span class="chip chip--graphite">Being handled</span>
+          <span class="chip chip--amber">Needs your input</span>
+          <span class="chip chip--moss">Handled</span>
+          <span class="chip chip--moss">Booked</span>
+          <span class="chip chip--moss">Cancelled</span>
+          <span class="chip chip--moss">Paid</span>
+          <span class="chip chip--moss">Resolved</span>
+          <span class="chip chip--moss">Confirmed</span>
+          <span class="chip chip--brick">Needs attention</span>
+          <span class="chip chip--graphite">Cancelled by you</span>
+          <span class="chip chip--stone">Authorization expired</span>
+        </div>
+      </section>
+
+      <!-- ============ C-16 ============ -->
+      <section class="comp">
+        <div class="comp-head"><span class="cid">C-16 · Proactive</span><span class="states">3 states</span></div>
+        <div class="st"><p class="stl">Default · one clear action</p>
+          <p class="pull" style="font-size:18px">You appear to pay $22.99 each month for Paramount+. It renews Friday. Cancel it?</p>
+          <div class="btnrow" style="padding-top:8px"><button class="btn btn--quiet" style="flex:1">Keep it</button><button class="btn btn--pri" style="flex:1.4">Cancel it</button></div>
+        </div>
+        <div class="st"><p class="stl">Acted</p>
+          <div class="kv" style="border-top:0"><span class="k">Paramount+</span><span class="dots"></span><span class="v"><span class="chip chip--moss">Cancellation signed</span></span></div>
+          <p class="small">At most one suggestion on Home, ever; acting opens the standard signature.</p>
+        </div>
+        <div class="st"><p class="stl">Dismissed</p>
+          <div class="kv kv--mut" style="border-top:0"><span class="k">Paramount+ renews Friday</span><span class="dots"></span><span class="v">kept · noted</span></div>
+          <p class="small">Dismissal is a preference, remembered quietly.</p>
+        </div>
+      </section>
+
+      <!-- ============ C-17 ============ -->
+      <section class="comp">
+        <div class="comp-head"><span class="cid">C-17 · Grant ceremony</span><span class="states">4 states</span></div>
+        <div class="st"><p class="stl">Proposed</p>
+          <div class="mini"><p class="mt">Connect United</p><p class="mo">Use your MileagePlus status and manage this trip.</p>
+            <div class="mb" style="border-top:1px solid var(--border);margin-top:10px"><span class="lbl mbl">Can</span><span class="mbv">View and manage trips</span></div>
+            <div class="msep"></div>
+            <div class="mb" style="border-top:0"><span class="lbl mbl">Cannot</span><span class="mbv">Redeem miles without approval</span></div>
+            <div class="mb"><span class="lbl mbl">Duration</span><span class="mbv">Until you revoke it</span></div>
+            <div class="mact"><button class="btn btn--ter" style="flex:1">Not now</button><button class="btn btn--pri" style="flex:1.6">Connect United</button></div>
+          </div>
+        </div>
+        <div class="st"><p class="stl">Merchant approval · the hop</p>
+          <div class="mini" style="border-style:dashed"><p style="font-size:13px;font-weight:700;letter-spacing:.04em">UNITED</p><p class="mo">United would like to: view and manage trips. Confirm with Face ID.</p>
+            <div class="mact"><button class="btn btn--quiet" style="flex:1">Cancel</button><button class="btn btn--pri" style="flex:1.4">Approve</button></div>
+          </div>
+        </div>
+        <div class="st"><p class="stl">Confirmed</p>
+          <div style="border-top:2px solid var(--moss);background:var(--tint-moss);padding:10px 0"><p class="val"><span class="chip chip--moss">Connected</span>&ensp;United can view and manage trips. Status applies to the return leg.</p></div>
+        </div>
+        <div class="st"><p class="stl">Declined · task unblocked</p>
+          <div style="border-top:1px solid var(--border-strong);padding:10px 0"><p class="val val--mut">Not now, noted Sep 12. The Zurich booking proceeds unaffected; you simply carry your own status on the return leg.</p></div>
+        </div>
+      </section>
+
+      <!-- ============ C-18 ============ -->
+      <section class="comp">
+        <div class="comp-head"><span class="cid">C-18 · Human handoff</span><span class="states">3 states</span></div>
+        <div class="st"><p class="stl">Offered</p>
+          <div style="border-top:1px solid var(--border-strong);border-bottom:1px solid var(--border-strong);padding:12px 0">
+            <p style="font-family:var(--serif);font-size:18px;line-height:1.35">I am bringing in a specialist. They will have the full context.</p>
+            <p class="small" style="padding-top:6px">Context preserved: request · mandate · timeline · receipt</p>
+          </div>
+        </div>
+        <div class="st"><p class="stl">Connecting</p>
+          <div style="border:1px solid var(--border-strong);padding:10px 14px;display:flex;justify-content:space-between;align-items:center;min-height:44px"><span style="font-size:14px;font-weight:600">Equinox member services</span><span class="chip chip--graphite">Connecting</span></div>
+        </div>
+        <div class="st"><p class="stl">Connected</p>
+          <div style="border:1px solid var(--border-strong);background:var(--tint-moss);padding:10px 14px;display:flex;justify-content:space-between;align-items:center;min-height:44px"><span style="font-size:14px;font-weight:600">Specialist, Equinox</span><span class="chip chip--moss">Connected</span></div>
+        </div>
+      </section>
+
+      <!-- ============ C-19 ============ -->
+      <section class="comp" style="margin-bottom:10px">
+        <div class="comp-head"><span class="cid">C-19 · Empty states</span><span class="states">one per surface</span></div>
+        <div class="st"><p class="stl">Home · new member</p>
+          <p class="lede" style="font-size:14px">Good evening, Alex. <span style="color:var(--graphite)">Start with one small thing.</span></p>
+          <button class="act" style="border-top:0"><span>Plan this week's groceries</span><span class="chev">›</span></button>
+          <button class="act"><span>Ask for something else</span><span class="chev">›</span></button>
+        </div>
+        <div class="st"><p class="stl">Activity · nothing filed</p>
+          <p class="lede lede--mut" style="font-size:14px">Nothing handled yet. Your first request opens the ledger.</p>
+        </div>
+        <div class="st"><p class="stl">Groceries · no routine</p>
+          <p class="lede lede--mut" style="font-size:14px">No weekly routine yet. Ask once; the second week will ask less.</p>
+        </div>
+        <div class="st"><p class="stl">Travel · no trips</p>
+          <p class="lede lede--mut" style="font-size:14px">No trips on file. Say where and when; three options come back.</p>
+        </div>
+        <div class="st"><p class="stl">Subscriptions · none found</p>
+          <p class="lede lede--mut" style="font-size:14px">No recurring costs detected on the connected card yet.</p>
+        </div>
+        <div class="st"><p class="stl">Bills · nothing due</p>
+          <p class="lede lede--mut" style="font-size:14px">Nothing due in the next 30 days. Paid lines stay filed in Activity.</p>
+        </div>
+      </section>
+
+    </main>
+
+    <div class="footerline">
+      <span class="f">Varenne · Library</span>
+      <span class="f">C-01 … C-19</span>
+    </div>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-12 · Activity — Varenne, The Correspondence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<main class="stage">
+  <div class="device">
+    <header class="statusbar">
+      <span class="num">9:41</span>
+      <span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="none" aria-hidden="true"><path d="M1 11h2M5 8v3M9 5v6M13 2v9M17 0v11" stroke="#171714" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M1 4.4A10.2 10.2 0 0 1 15 4.4M3.6 7a6.5 6.5 0 0 1 8.8 0M6.2 9.5a2.8 2.8 0 0 1 3.6 0" stroke="#171714" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="11.2" r="1" fill="#171714"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none" aria-hidden="true"><rect x=".7" y=".7" width="20" height="10.6" rx="3" stroke="#171714" stroke-width="1.2"/><rect x="2.5" y="2.5" width="13" height="7" rx="1.6" fill="#171714"/><path d="M22.8 4v4a2.2 2.2 0 0 0 0-4Z" fill="#171714"/></svg>
+      </span>
+    </header>
+
+    <header class="letterhead">
+      <div class="lh-top">
+        <p class="lh-mark">Varenne</p>
+        <p class="lh-meta num">The record · Wednesday, September 16</p>
+      </div>
+      <div class="lh-rules"></div>
+    </header>
+
+    <!-- compact concierge entry, always at hand (PRD §6.1) -->
+    <div style="flex:none;display:flex;align-items:center;gap:10px;padding:10px var(--gutter) 4px">
+      <div class="searchline" style="flex:1">
+        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true"><circle cx="6.8" cy="6.8" r="4.9" stroke="currentColor" stroke-width="1.4"/><path d="m10.5 10.5 3 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        Search requests and merchants
+      </div>
+      <span class="penline-mic" role="img" aria-label="Write to your concierge">
+        <svg width="17" height="17" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2 16h14M3.8 12.6 13.4 3l1.6 1.6-9.6 9.6-2.4.8.8-2.4Z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+    </div>
+
+    <div class="device-scroll">
+      <!-- filters are the only categorization -->
+      <div style="padding:10px var(--gutter) 6px">
+        <div class="filterbar">
+          <span class="filter filter--on">All</span>
+          <span class="filter">Needs attention</span>
+          <span class="filter">In progress</span>
+          <span class="filter">Completed</span>
+          <span class="filter">Groceries</span>
+          <span class="filter">Travel</span>
+          <span class="filter">Subscriptions</span>
+          <span class="filter">Bills</span>
+        </div>
+      </div>
+
+      <!-- the ledger: every row is a request object, most recent first -->
+      <section class="sheet" style="margin:8px var(--gutter) 0;padding:6px 18px 8px">
+        <a class="row" href="s13-record.html" aria-label="Weekly groceries, being handled">
+          <span class="row-glyph" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 5.2h8l-.8 8.4H4.8L4 5.2ZM6.2 5.2V4a1.8 1.8 0 0 1 3.6 0v1.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="row-main">
+            <span class="row-title">Weekly groceries for four dinners</span>
+            <span class="row-sub num">Sep 15 · delivering today 5:00–6:00 PM</span>
+          </span>
+          <span class="row-side"><span class="amount num">$114.82</span><span class="pill pill--handling">Being handled</span></span>
+        </a>
+        <a class="row" href="s13-record.html" aria-label="Gym cancellation, needs attention">
+          <span class="row-glyph" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6.2 2.2h3.6v2H6.2v-2ZM4.9 4.2h6.2v9.6H4.9V4.2ZM6.8 7h2.4M6.8 9.4h2.4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="row-main">
+            <span class="row-title">Cancel my gym membership</span>
+            <span class="row-sub num">Yesterday, 8:20 AM</span>
+          </span>
+          <span class="row-side"><span class="pill pill--attention">Needs attention</span></span>
+        </a>
+        <a class="row" href="s13-record.html" aria-label="Zurich trip, booked">
+          <span class="row-glyph" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.2 8.8 13.8 2.4 10 14l-2.3-4-5.5-1.2ZM7.7 10 13.8 2.4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="row-main">
+            <span class="row-title">Zurich, Thursday to Sunday</span>
+            <span class="row-sub num">Sep 12 · departs tomorrow</span>
+          </span>
+          <span class="row-side"><span class="amount num">$4,418</span><span class="pill pill--completed">Booked</span></span>
+        </a>
+        <a class="row" href="s13-record.html" aria-label="Groceries, handled">
+          <span class="row-glyph" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 5.2h8l-.8 8.4H4.8L4 5.2ZM6.2 5.2V4a1.8 1.8 0 0 1 3.6 0v1.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="row-main">
+            <span class="row-title">Groceries, four dinners</span>
+            <span class="row-sub num">Sep 9</span>
+          </span>
+          <span class="row-side"><span class="amount num">$118.40</span><span class="pill pill--completed">Handled</span></span>
+        </a>
+        <a class="row" href="s13-record.html" aria-label="Electricity bill, resolved and paid">
+          <span class="row-glyph" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 1.8h8v12.4l-1.6-1-1.6 1-1.6-1-1.6 1L4 14.2V1.8ZM6.2 5h4M6.2 7.8h4M6.2 10.6h2.4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="row-main">
+            <span class="row-title">Electricity bill question and payment</span>
+            <span class="row-sub num">Sep 3 · credit confirmed Sep 8</span>
+          </span>
+          <span class="row-side"><span class="amount num">$182.00</span><span class="pill pill--verified">Confirmed</span></span>
+        </a>
+        <a class="row" href="s13-record.html" aria-label="Streaming service, cancelled by you">
+          <span class="row-glyph" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.4 8a5.4 5.4 0 1 1-1.9-4.1M13.4 2.6v3h-3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="row-main">
+            <span class="row-title">Cancel the movie streaming service</span>
+            <span class="row-sub num">Aug 30 · access ended Sep 2</span>
+          </span>
+          <span class="row-side"><span class="pill pill--cancelled">Cancelled by you</span></span>
+        </a>
+        <a class="row" href="s13-record.html" aria-label="Hotel research, authorization expired">
+          <span class="row-glyph" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.4 13.6V4.2h6.4l.8 1.4h4v8H2.4Z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="row-main">
+            <span class="row-title">Kyoto hotel for November</span>
+            <span class="row-sub num">Aug 21 · nothing was purchased</span>
+          </span>
+          <span class="row-side"><span class="pill pill--expired">Authorization expired</span></span>
+        </a>
+      </section>
+
+      <button class="ink-link" style="margin:10px auto 0;display:flex">Earlier requests</button>
+
+      <p class="small" style="padding:14px var(--gutter) 24px;text-align:center">Six grocery orders, one trip, two cancellations, and four bills, all filed here since August.</p>
+    </div>
+
+    <nav class="rail" aria-label="Home, Activity, Wallet">
+      <a href="s03-home.html">
+        <svg width="21" height="21" viewBox="0 0 21 21" fill="none" aria-hidden="true"><rect x="2.2" y="4.6" width="16.6" height="11.8" rx="1.4" stroke="currentColor" stroke-width="1.5"/><path d="m2.8 5.6 7.7 6 7.7-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="rail-word">Home</span>
+      </a>
+      <a href="s12-activity.html" class="is-active" aria-current="page">
+        <svg width="21" height="21" viewBox="0 0 21 21" fill="none" aria-hidden="true"><path d="M3.2 10.6h3.3l1.6 2.8h4.8l1.6-2.8h3.3M3.2 10.6 5.6 4h9.8l2.4 6.6M3.2 10.6V17h14.6v-6.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="rail-word">Activity</span>
+      </a>
+      <a href="s14-wallet.html">
+        <svg width="21" height="21" viewBox="0 0 21 21" fill="none" aria-hidden="true"><rect x="2.4" y="5.4" width="16.2" height="10.8" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M2.4 8.8h16.2" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span class="rail-word">Wallet</span>
+      </a>
+    </nav>
+    <span class="home-indicator" aria-hidden="true"></span>
+  </div>
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

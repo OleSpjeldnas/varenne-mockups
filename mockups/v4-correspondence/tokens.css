@@ -1,0 +1,521 @@
+/* ============================================================
+   VARENNE — Collection v4 “The Correspondence”
+   Personal stationery / grand-hotel correspondence.
+   Every update is a dated note. No bubbles, no transcript.
+   Interim wordmark: Varenne (scaffolding only).
+
+   Tokens per BB §7.5 (source hexes, never re-specified elsewhere).
+   Derived tones are color-mix() of a BB hex with Porcelain/White/Ink.
+   ============================================================ */
+
+:root{
+  /* -- source palette (BB §7.5) -------------------------------- */
+  --porcelain:#F7F5F0;
+  --parchment:#ECE7DE;
+  --ink:#171714;
+  --graphite:#4B4A45;
+  --stone:#CFC8BC;
+  --grove:#263A31;
+  --moss:#3E5B49;
+  --oxblood:#6A4038;
+  --amber:#9A681F;
+  --brick:#863D35;
+  --white:#FFFFFF;
+
+  /* -- semantic aliases (weighting is this approach's decision) - */
+  --bg:var(--parchment);                 /* the desk */
+  --surface:var(--porcelain);            /* stationery sheet */
+  --transactional-surface:var(--white);  /* high-clarity paper */
+  --text-primary:var(--ink);
+  --text-secondary:var(--graphite);
+  --border:var(--stone);
+  --action:var(--grove);
+  --success:var(--moss);
+  --warning:var(--amber);
+  --danger:var(--brick);
+
+  /* -- derived tones (color-mix only) --------------------------- */
+  --rule:color-mix(in srgb,var(--stone) 60%,var(--white));
+  --rule-strong:color-mix(in srgb,var(--stone) 80%,var(--ink));
+  --desk-deep:color-mix(in srgb,var(--parchment) 82%,var(--ink));
+  --sheet-veil:color-mix(in srgb,var(--porcelain) 55%,var(--white));
+  --ink-40:color-mix(in srgb,var(--ink) 40%,var(--white));
+  --ink-65:color-mix(in srgb,var(--ink) 65%,var(--white));
+  --graphite-tint:color-mix(in srgb,var(--graphite) 7%,var(--white));
+  --grove-tint:color-mix(in srgb,var(--grove) 7%,var(--white));
+  --grove-line:color-mix(in srgb,var(--grove) 28%,var(--white));
+  --grove-deep:color-mix(in srgb,var(--grove) 88%,var(--ink));
+  --moss-tint:color-mix(in srgb,var(--moss) 9%,var(--white));
+  --moss-ink:color-mix(in srgb,var(--moss) 80%,var(--ink));
+  --amber-tint:color-mix(in srgb,var(--amber) 11%,var(--white));
+  --amber-line:color-mix(in srgb,var(--amber) 38%,var(--white));
+  --amber-ink:color-mix(in srgb,var(--amber) 72%,var(--ink));
+  --brick-tint:color-mix(in srgb,var(--brick) 9%,var(--white));
+  --brick-line:color-mix(in srgb,var(--brick) 36%,var(--white));
+  --stone-tint:color-mix(in srgb,var(--stone) 22%,var(--white));
+  --stone-ink:color-mix(in srgb,var(--stone) 34%,var(--ink));
+  --oxblood-tint:color-mix(in srgb,var(--oxblood) 8%,var(--white));
+
+  /* -- shape ---------------------------------------------------- */
+  --r-sheet:3px;      /* stationery is nearly square */
+  --r-inner:2px;
+  --r-btn:4px;
+  --r-pill:999px;
+
+  /* -- type ----------------------------------------------------- */
+  --sans:'Instrument Sans',-apple-system,'SF Pro Text','Helvetica Neue',sans-serif;
+  --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
+
+  /* -- rhythm (8-pt floor) -------------------------------------- */
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:40px; --s6:48px;
+  --gutter:24px;
+
+  /* -- motion intent (documented; nothing animates in statics) -- */
+  --t-feedback:180ms; --t-standard:320ms; --t-major:520ms;
+}
+
+/* ============================================================
+   Page stage + device canvas (393 × 852, light mode)
+   ============================================================ */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:color-mix(in srgb,var(--parchment) 45%,var(--white))}
+body{
+  font-family:var(--sans);
+  font-size:16px;line-height:1.6;
+  color:var(--text-primary);
+  font-variant-numeric:tabular-nums;          /* every figure tabular */
+  -webkit-font-smoothing:antialiased;
+}
+.stage{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px 20px}
+.device{
+  width:393px;height:852px;flex:none;position:relative;
+  background:var(--bg);
+  border-radius:54px;
+  outline:1px solid var(--rule-strong);
+  box-shadow:0 0 0 10px color-mix(in srgb,var(--porcelain) 60%,var(--white)),
+             0 0 0 11px var(--rule);
+  display:flex;flex-direction:column;
+  overflow:hidden;
+}
+.device-scroll{flex:1;overflow-y:auto;overscroll-behavior:contain}
+
+/* status bar */
+.statusbar{
+  flex:none;height:54px;display:flex;align-items:flex-end;justify-content:space-between;
+  padding:0 28px 6px;font-size:15px;font-weight:600;letter-spacing:.01em;
+}
+.statusbar .sb-icons{display:flex;align-items:center;gap:7px}
+.statusbar svg{display:block}
+
+/* home indicator */
+.home-indicator{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);
+  width:139px;height:5px;border-radius:var(--r-pill);background:var(--ink);opacity:.9;z-index:40}
+
+/* ============================================================
+   Letterhead — every screen is a piece of correspondence
+   ============================================================ */
+.letterhead{padding:14px var(--gutter) 0;flex:none}
+.lh-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.lh-mark{font-family:var(--serif);font-size:23px;line-height:1.1;color:var(--ink)}
+.lh-mark small{font-family:var(--sans);font-size:10.5px;font-weight:500;color:var(--graphite);letter-spacing:.08em;vertical-align:super;margin-left:6px}
+.lh-meta{font-size:12px;color:var(--text-secondary);text-align:right;line-height:1.5}
+.lh-rules{margin-top:10px;border-top:1.5px solid var(--ink);position:relative}
+.lh-rules::after{content:"";position:absolute;left:0;right:0;top:3px;border-top:1px solid var(--stone)}
+
+/* small section label on the desk (sentence case, never caps) */
+.desk-label{
+  display:flex;align-items:center;gap:10px;
+  font-size:13px;font-weight:500;color:var(--text-secondary);
+  margin:0 0 12px;
+}
+.desk-label::after{content:"";flex:1;border-top:1px solid var(--rule)}
+
+/* ============================================================
+   Sheets (stationery) — the only container type in the system
+   ============================================================ */
+.sheet{
+  background:var(--surface);
+  border:1px solid var(--rule);
+  border-radius:var(--r-sheet);
+}
+.sheet--white{background:var(--transactional-surface)}
+
+/* a note: a sheet carrying correspondence from the concierge */
+.note{padding:20px var(--gutter) 22px;position:relative}
+.note-dateline{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  font-size:12px;color:var(--text-secondary);margin-bottom:14px;
+}
+.note-dateline .who{display:flex;align-items:center;gap:8px}
+.note-body{max-width:36ch}          /* generous reading measure */
+.note-body--wide{max-width:44ch}
+
+/* serif correspondence voice */
+.salutation{font-family:var(--serif);font-size:27px;line-height:1.3;color:var(--ink);letter-spacing:.002em}
+.salutation--lg{font-size:34px}
+.lede{font-size:16px;line-height:1.65;color:var(--text-primary)}
+
+/* member's verbatim words, always quoted, always serif italic */
+.quotation{
+  font-family:var(--serif);font-style:italic;font-size:20px;line-height:1.5;
+  color:var(--ink);padding:2px 0 2px 16px;
+  border-left:1px solid var(--rule-strong);
+}
+
+/* postmark stamp ---------------------------------------------- */
+.postmark{width:62px;height:62px;color:var(--graphite);flex:none}
+.postmark--sent{color:var(--oxblood)}      /* rare editorial accent */
+.postmark--amber{color:var(--amber-ink)}
+.postmark--moss{color:var(--moss)}
+.postmark--brick{color:var(--brick)}
+.postmark--stone{color:color-mix(in srgb,var(--stone) 45%,var(--ink))}
+.postmark svg{width:100%;height:100%;display:block}
+.pm-slot{position:absolute;top:14px;right:var(--gutter)}
+
+/* ============================================================
+   Type helpers
+   ============================================================ */
+.num{font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1}
+.meta{font-size:13px;color:var(--text-secondary);line-height:1.55}
+.meta--strong{color:var(--text-primary);font-weight:500}
+.small{font-size:12px;color:var(--text-secondary)}
+.amount{font-size:17px;font-weight:600;color:var(--text-primary)}
+.amount--lg{font-size:30px;font-weight:600;letter-spacing:-.01em}
+.serif-i{font-family:var(--serif);font-style:italic}
+
+/* ============================================================
+   Buttons — letterpress, nearly square, 44 pt minimum
+   ============================================================ */
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:9px;
+  min-height:50px;padding:12px 22px;
+  font-family:var(--sans);font-size:16px;font-weight:500;line-height:1.2;
+  border-radius:var(--r-btn);border:1px solid transparent;
+  cursor:default;text-align:center;
+}
+.btn--primary{background:var(--action);color:var(--white)}
+.btn--secondary{background:transparent;color:var(--ink);border-color:var(--ink-65)}
+.btn--paper{background:var(--transactional-surface);color:var(--ink);border-color:var(--rule-strong)}
+.btn--danger{background:var(--danger);color:var(--white)}
+.btn--quiet{background:transparent;color:var(--graphite);min-height:44px}
+.btn-row{display:flex;gap:12px}
+.btn-row .btn{flex:1}
+
+/* tappable list row used for choices / options (C-02, C-03, C-07) */
+.choice{
+  display:flex;align-items:center;gap:14px;width:100%;
+  min-height:56px;padding:14px 16px;text-align:left;
+  background:var(--transactional-surface);
+  border:1px solid var(--rule);border-radius:var(--r-inner);
+  font-family:var(--sans);font-size:16px;color:var(--text-primary);
+}
+.choice .choice-mark{
+  width:20px;height:20px;flex:none;border-radius:50%;
+  border:1.5px solid var(--ink-65);position:relative;
+}
+.choice--recommended .choice-mark::after{
+  content:"";position:absolute;inset:4px;border-radius:50%;background:var(--action);
+}
+.choice--recommended{border-color:var(--grove-line);background:var(--grove-tint)}
+.choice--selected{border-color:var(--action);background:var(--grove-tint)}
+.choice--unavailable{opacity:.55}
+.choice-side{margin-left:auto;text-align:right;flex:none}
+.choice-caption{font-size:13px;color:var(--text-secondary)}
+
+/* inline quiet link */
+.ink-link{
+  display:inline-flex;align-items:center;gap:6px;min-height:44px;
+  font-size:15px;font-weight:500;color:var(--action);
+  background:none;border:none;cursor:default;padding:0;
+}
+.ink-link--under{border-bottom:1px solid var(--grove-line)}
+.ink-link svg{flex:none}
+
+/* ============================================================
+   Status pill — label + dot, never color alone (C-15)
+   ============================================================ */
+.pill{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:3px 11px 3px 9px;border-radius:var(--r-pill);
+  font-size:12.5px;font-weight:500;line-height:1.5;white-space:nowrap;
+  border:1px solid transparent;
+}
+.pill::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;flex:none}
+.pill--clarifying{color:var(--ink);background:var(--graphite-tint);border-color:var(--ink-40)}
+.pill--prepared{color:var(--grove-deep);background:var(--grove-tint);border-color:var(--grove-line)}
+.pill--handling{color:var(--graphite);background:var(--graphite-tint);border-color:color-mix(in srgb,var(--graphite) 26%,var(--white))}
+.pill--exception{color:var(--amber-ink);background:var(--amber-tint);border-color:var(--amber-line)}
+.pill--completed{color:var(--moss-ink);background:var(--moss-tint);border-color:color-mix(in srgb,var(--moss) 30%,var(--white))}
+.pill--verified{color:var(--moss-ink);background:var(--moss-tint);border-color:color-mix(in srgb,var(--moss) 30%,var(--white))}
+.pill--attention{color:var(--brick);background:var(--brick-tint);border-color:var(--brick-line)}
+.pill--cancelled{color:var(--graphite);background:var(--graphite-tint);border-color:color-mix(in srgb,var(--graphite) 26%,var(--white))}
+.pill--expired{color:var(--stone-ink);background:var(--stone-tint);border-color:color-mix(in srgb,var(--stone) 55%,var(--white))}
+
+/* ============================================================
+   Bottom file rail — Home / Activity / Wallet
+   ============================================================ */
+.rail{
+  flex:none;display:flex;align-items:stretch;
+  border-top:1px solid var(--rule);
+  background:color-mix(in srgb,var(--parchment) 55%,var(--white));
+  padding:6px 10px 22px;
+}
+.rail a{
+  flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;
+  padding:7px 0 3px;text-decoration:none;
+  font-size:11px;font-weight:500;color:var(--text-secondary);
+}
+.rail svg{display:block;color:var(--graphite)}
+.rail .is-active{color:var(--ink)}
+.rail .is-active svg{color:var(--ink)}
+.rail .is-active .rail-word{border-bottom:1.5px solid var(--ink);padding-bottom:2px}
+
+/* ============================================================
+   Concierge pen line (C-01) — writing to the concierge
+   ============================================================ */
+.penline{
+  display:flex;align-items:center;gap:11px;
+  min-height:52px;padding:8px 10px 8px 14px;
+  background:var(--transactional-surface);
+  border:1px solid var(--rule-strong);border-radius:var(--r-sheet);
+}
+.penline svg{flex:none;color:var(--graphite)}
+.penline-word{flex:1;font-size:15.5px;color:var(--graphite);min-width:0}
+.penline-word--typed{color:var(--ink)}
+.penline-mic{
+  width:44px;height:44px;flex:none;display:flex;align-items:center;justify-content:center;
+  border-radius:var(--r-pill);background:var(--surface);
+  border:1px solid var(--rule);color:var(--ink);
+}
+.penline--listening{border-color:var(--grove);background:var(--grove-tint)}
+
+/* ============================================================
+   Ledger rows (C-09) — dense data surface: sans only
+   ============================================================ */
+.row{
+  display:flex;align-items:center;gap:13px;
+  padding:15px 0;border-bottom:1px solid var(--rule);
+  text-decoration:none;color:inherit;
+}
+.row:last-child{border-bottom:none}
+.row-glyph{
+  width:34px;height:34px;flex:none;display:flex;align-items:center;justify-content:center;
+  border:1px solid var(--rule);border-radius:var(--r-inner);color:var(--graphite);
+}
+.row-main{flex:1;min-width:0}
+.row-title{font-size:15px;font-weight:500;color:var(--text-primary);line-height:1.4}
+.row-sub{font-size:12.5px;color:var(--text-secondary);margin-top:2px}
+.row-side{text-align:right;flex:none}
+.row-side .amount{display:block;font-size:15px}
+
+/* simple dated line (Coming up) */
+.dated-row{
+  display:flex;align-items:baseline;gap:16px;
+  padding:11px 0;border-bottom:1px solid var(--rule);
+}
+.dated-row:last-child{border-bottom:none}
+.dated-when{width:92px;flex:none;font-size:13px;color:var(--text-secondary)}
+.dated-what{flex:1;font-size:15px;color:var(--text-primary)}
+
+/* ============================================================
+   C-05 · The letter of authorization (nine blocks, fixed order)
+   Presented inline as a document on the desk, or raised as a
+   modal (add .auth--raised). Anatomy is identical at every use.
+   ============================================================ */
+.auth{
+  background:var(--transactional-surface);
+  border:1px solid var(--rule-strong);
+  border-radius:var(--r-sheet);
+  padding:18px var(--gutter) 22px;
+}
+.auth--raised{border-color:transparent;box-shadow:0 18px 44px color-mix(in srgb,var(--ink) 20%,var(--white))}
+.auth-head{
+  display:flex;align-items:center;justify-content:space-between;
+  padding-bottom:12px;border-bottom:1px solid var(--rule);
+}
+.auth-head-brand{display:flex;align-items:center;gap:9px;font-size:12px;color:var(--text-secondary)}
+.auth-seal{
+  width:30px;height:30px;flex:none;border:1px solid var(--grove-line);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--serif);font-size:16px;color:var(--grove-deep);
+}
+/* block 1 */
+.auth-title{font-size:20px;font-weight:600;line-height:1.3;color:var(--ink);margin-top:16px}
+/* block 2 */
+.auth-outcome{font-size:15.5px;line-height:1.55;color:var(--text-primary);margin-top:8px;max-width:40ch}
+/* block 3 */
+.auth-block--amount{
+  margin-top:18px;padding:16px 0 15px;
+  border-top:1.5px solid var(--ink);border-bottom:1px solid var(--rule);
+  display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;
+}
+.auth-amount{font-size:34px;font-weight:600;letter-spacing:-.01em;color:var(--ink)}
+.auth-amount-note{font-size:12.5px;color:var(--text-secondary)}
+/* blocks 4–8 */
+.auth-block{margin-top:16px}
+.auth-label{font-size:12.5px;color:var(--text-secondary);margin-bottom:6px}
+.auth-line{font-size:15.5px;line-height:1.55;color:var(--text-primary);max-width:42ch}
+.auth-lines li{list-style:none;font-size:15.5px;line-height:1.55;color:var(--text-primary);
+  padding-left:15px;position:relative;max-width:42ch}
+.auth-lines li+li{margin-top:4px}
+.auth-lines li::before{content:"";position:absolute;left:2px;top:.72em;width:5px;height:1.5px;background:var(--graphite)}
+/* payment instrument inset (block 4) */
+.instrument{
+  display:flex;align-items:center;gap:12px;
+  border:1px solid var(--rule);border-radius:var(--r-inner);
+  background:var(--surface);padding:10px 12px;
+}
+.instrument-art{
+  width:40px;height:27px;flex:none;border-radius:2px;
+  background:var(--grove);border:1px solid var(--grove-deep);
+  display:flex;align-items:center;justify-content:center;
+  font-size:7.5px;font-weight:600;color:color-mix(in srgb,var(--white) 82%,var(--grove));
+  letter-spacing:.05em;
+}
+.instrument-name{font-size:14.5px;font-weight:500;color:var(--text-primary);line-height:1.35}
+.instrument-note{font-size:12px;color:var(--text-secondary);margin-top:1px}
+/* protection disclosure (block 8) */
+.auth-protection{
+  display:flex;align-items:center;gap:10px;width:100%;text-align:left;
+  background:none;border:none;padding:11px 12px;min-height:44px;
+  border:1px solid var(--rule);border-radius:var(--r-inner);
+  font-family:var(--sans);font-size:14px;line-height:1.45;color:var(--text-primary);
+}
+.auth-protection svg{flex:none;color:var(--graphite)}
+.pending{font-style:normal;font-size:11.5px;color:var(--brick);
+  border:1px solid var(--brick-line);border-radius:var(--r-pill);
+  padding:1px 7px;margin-left:8px;white-space:nowrap;font-weight:500}
+/* block 9 */
+.auth-actions{display:flex;gap:12px;margin-top:20px}
+.auth-actions .btn{flex:1}
+.auth-faceid{margin-top:12px;font-size:12.5px;color:var(--text-secondary);text-align:center}
+/* editing state */
+.auth--editing .auth-field{
+  border:1px solid var(--grove-line);background:var(--grove-tint);
+  border-radius:var(--r-inner);padding:8px 12px;outline:none;
+}
+/* notice line (price moved) */
+.auth-notice{
+  margin-top:14px;padding:10px 12px;border-radius:var(--r-inner);
+  background:var(--amber-tint);border:1px solid var(--amber-line);
+  font-size:13.5px;line-height:1.5;color:var(--amber-ink);max-width:44ch;
+}
+
+/* ============================================================
+   Photographic plate — the “mounted photograph” placeholder
+   Tonal block, double keyline, album corners, BB §8.9 caption
+   ============================================================ */
+.plate{position:relative;background:color-mix(in srgb,var(--grove) 15%,var(--porcelain))}
+.plate::before{content:"";position:absolute;inset:7px;border:1px solid color-mix(in srgb,var(--porcelain) 55%,var(--grove))}
+.plate-caption{
+  font-family:var(--serif);font-style:italic;font-size:12.5px;line-height:1.5;
+  color:var(--text-secondary);margin-top:8px;max-width:40ch;
+}
+.corner{position:absolute;width:14px;height:14px;border-color:color-mix(in srgb,var(--porcelain) 40%,var(--grove));border-style:solid;border-width:0}
+.corner--tl{top:10px;left:10px;border-top-width:1px;border-left-width:1px}
+.corner--tr{top:10px;right:10px;border-top-width:1px;border-right-width:1px}
+.corner--bl{bottom:10px;left:10px;border-bottom-width:1px;border-left-width:1px}
+.corner--br{bottom:10px;right:10px;border-bottom-width:1px;border-right-width:1px}
+
+/* ============================================================
+   Timeline (C-10) — the record’s day-book
+   ============================================================ */
+.timeline{border-left:1px solid var(--rule-strong);padding-left:0;list-style:none}
+.timeline li{position:relative;padding:0 0 18px 20px}
+.timeline li:last-child{padding-bottom:2px}
+.timeline li::before{
+  content:"";position:absolute;left:-3.5px;top:7px;width:6px;height:6px;border-radius:50%;
+  background:var(--transactional-surface);border:1.5px solid var(--graphite);
+}
+.timeline li.tl--exception::before{border-color:var(--amber-ink);background:var(--amber-tint)}
+.timeline li.tl--ok::before{border-color:var(--moss);background:var(--moss-tint)}
+.tl-when{font-size:12px;color:var(--text-secondary)}
+.tl-what{font-size:14.5px;color:var(--text-primary);line-height:1.5;margin-top:1px}
+
+/* ============================================================
+   Notification banner (S-19a)
+   ============================================================ */
+.notif{
+  display:flex;gap:12px;padding:13px 14px;
+  background:var(--transactional-surface);
+  border:1px solid var(--rule);border-radius:14px;
+}
+.notif-avatar{
+  width:38px;height:38px;flex:none;border-radius:9px;
+  border:1px solid var(--grove-line);background:var(--grove-tint);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--serif);font-size:19px;color:var(--grove-deep);
+}
+.notif-head{display:flex;align-items:baseline;gap:8px}
+.notif-app{font-size:13.5px;font-weight:600}
+.notif-time{font-size:11.5px;color:var(--text-secondary);margin-left:auto}
+.notif-title{font-size:14px;font-weight:500;margin-top:1px}
+.notif-body{font-size:14px;color:var(--text-primary);line-height:1.45;margin-top:1px}
+
+/* ============================================================
+   Live Activity (S-19b–d) — lock-screen card, light
+   ============================================================ */
+.lockwrap{flex:1;display:flex;flex-direction:column;padding:64px 18px 26px}
+.lock-clock{font-family:var(--serif);font-size:74px;line-height:1;color:var(--ink);text-align:center}
+.lock-date{text-align:center;font-size:14.5px;color:var(--text-primary);margin-top:6px}
+.island{
+  margin:26px auto 0;width:328px;height:37px;border-radius:20px;
+  background:var(--ink);display:flex;align-items:center;justify-content:space-between;
+  padding:0 14px;color:color-mix(in srgb,var(--white) 92%,var(--ink));
+}
+.island .isl-txt{font-size:12.5px;font-weight:500}
+.island svg{color:color-mix(in srgb,var(--white) 85%,var(--ink))}
+.la{
+  margin-top:14px;background:var(--transactional-surface);
+  border:1px solid var(--rule);border-radius:22px;padding:16px;
+}
+.la--exception{border-color:var(--amber-line);background:color-mix(in srgb,var(--amber) 7%,var(--white))}
+.la-head{display:flex;align-items:center;gap:9px}
+.la-app{font-size:13px;font-weight:600}
+.la-time{margin-left:auto;font-size:11.5px;color:var(--text-secondary)}
+.la-line{font-size:15px;font-weight:500;margin-top:8px}
+.la-sub{font-size:13px;color:var(--text-secondary);margin-top:2px}
+.la-cta{
+  margin-top:12px;display:flex;align-items:center;justify-content:center;gap:8px;
+  min-height:44px;border-radius:var(--r-pill);
+  background:var(--action);color:var(--white);font-size:15px;font-weight:500;
+}
+.la-cta--amber{background:var(--amber);color:var(--white)}
+
+/* ============================================================
+   Misc
+   ============================================================ */
+.divider{border:none;border-top:1px solid var(--rule)}
+.filterbar{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px}
+.filter{
+  flex:none;display:inline-flex;align-items:center;min-height:36px;
+  padding:6px 14px;border-radius:var(--r-pill);
+  border:1px solid var(--rule-strong);background:none;
+  font-size:13.5px;font-weight:500;color:var(--text-secondary);white-space:nowrap;
+}
+.filter--on{background:var(--ink);border-color:var(--ink);color:var(--white)}
+.searchline{
+  display:flex;align-items:center;gap:10px;min-height:44px;
+  background:var(--transactional-surface);border:1px solid var(--rule);
+  border-radius:var(--r-pill);padding:0 16px;color:var(--text-secondary);font-size:15px;
+}
+.searchline svg{flex:none}
+.cap-word{font-family:var(--serif);font-size:38px;line-height:1.15;color:var(--ink)}
+.fieldset-label{font-size:12.5px;color:var(--text-secondary);margin-bottom:8px}
+.kv{display:flex;gap:16px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--rule)}
+.kv:last-child{border-bottom:none}
+.kv-key{width:112px;flex:none;font-size:13px;color:var(--text-secondary)}
+.kv-val{flex:1;font-size:14.5px;color:var(--text-primary);line-height:1.5}
+.steppe{display:flex;gap:6px;align-items:center}
+.steppe i{width:26px;height:4px;border-radius:2px;background:var(--stone-tint);border:1px solid var(--rule)}
+.steppe i.on{background:var(--grove);border-color:var(--grove)}
+.chip{
+  display:inline-flex;align-items:center;gap:7px;min-height:32px;
+  padding:4px 13px;border-radius:var(--r-pill);
+  background:var(--transactional-surface);border:1px solid var(--rule-strong);
+  font-size:13px;color:var(--text-primary);
+}
+.dismiss{
+  width:44px;height:44px;display:flex;align-items:center;justify-content:center;
+  background:none;border:none;color:var(--graphite);
+}

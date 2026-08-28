@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varenne · S-09 Handling</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<main class="stage">
+  <div class="panel">
+    <p class="cap"><b>S-09 · Handling</b> — one status card, state only. No progress bars, no narration (T6).</p>
+    <div class="phone">
+      <div class="island"></div>
+      <div class="sbar"><span class="tnum">2:59 PM</span>
+        <span class="sicons">
+          <svg width="18" height="12" viewBox="0 0 18 12" fill="var(--ink)"><rect x="0" y="7.5" width="3" height="4.5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2.5" width="3" height="9.5" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+          <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.2a11 11 0 0 1 14 0"/><path d="M4.2 7a7 7 0 0 1 8.6 0"/><path d="M7 9.6a3.2 3.2 0 0 1 3 0"/></svg>
+          <svg width="26" height="13" viewBox="0 0 26 13" fill="none"><rect x="1" y="1" width="20" height="11" rx="3.5" stroke="var(--ink)" stroke-opacity=".4"/><rect x="3" y="3" width="13" height="7" rx="1.8" fill="var(--ink)"/><path d="M23.5 4.5v4" stroke="var(--ink)" stroke-opacity=".5" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </span>
+      </div>
+      <div class="screen">
+        <div class="topline">
+          <button class="iconbtn" aria-label="Back"><svg class="ic ic-s" viewBox="0 0 24 24"><path d="M14.5 6.5 9 12l5.5 5.5"/></svg></button>
+          <span class="ttl">This week’s groceries</span>
+        </div>
+        <div class="content" style="justify-content:center;padding:0 30px">
+          <div class="card" style="text-align:center;padding:30px 24px 22px">
+            <span class="glyph" style="width:60px;height:60px;margin:0 auto">
+              <svg class="ic" style="width:26px;height:26px" viewBox="0 0 24 24"><path d="M5.5 8.5h13l-1.2 11a1.8 1.8 0 0 1-1.8 1.6H8.5a1.8 1.8 0 0 1-1.8-1.6l-1.2-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg>
+            </span>
+            <div class="mt12"><span class="chip chip-handling"><span class="dot"></span>Being handled</span></div>
+            <h2 class="h2 mt10" style="font-size:19px">Whole Foods is preparing the order</h2>
+            <p class="sub mt6">Delivery today, 5:00–6:00 PM</p>
+            <div class="mt14" style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap">
+              <span class="chip chip-quiet tnum">Up to $120</span>
+              <span class="chip chip-quiet tnum">Authorized 2:58 PM, Face ID</span>
+            </div>
+            <hr class="hr mt16">
+            <p class="rowline mt14" style="justify-content:center;gap:8px;color:var(--graphite)">
+              <svg class="ic ic-s" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.2V12l3.2 1.9"/></svg>
+              <span style="font:500 14px/1.4 var(--sans)">Next: I’ll confirm by 3 PM</span>
+            </p>
+          </div>
+          <p class="micro mt18" style="text-align:center">You can leave — I’ll notify you when it’s done.</p>
+          <div class="mt18" style="text-align:center">
+            <button class="btn btn-ghost">View record</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

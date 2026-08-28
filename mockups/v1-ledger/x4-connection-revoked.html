@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>X-4 — Connection revoked mid-routine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"><button class="side-link" style="padding:0;min-height:44px;background:none;border:0;font:inherit;color:var(--graphite)">‹ Home</button></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r" style="color:var(--brick)">Routine</span>
+      </div>
+      <div class="dbl dbl--thin" style="border-top-color:var(--danger)"></div>
+    </header>
+
+    <main class="sheet" style="padding-top:20px">
+
+      <!-- Brick attention: the routine paused, not deleted -->
+      <section>
+        <p class="lbl" style="color:var(--brick)">Needs attention · Wednesday routine</p>
+        <h1 class="doc-title" style="margin-top:10px;font-size:27px">Your weekly routine is paused.</h1>
+        <div class="notice notice--brick" style="margin-top:14px">
+          <p class="nt">The Whole Foods connection was revoked in Wallet.</p>
+          <p class="nb" style="margin-top:4px">Wednesday's order cannot be placed without it. Nothing was spent. Your routine, budget, and rules are untouched and waiting.</p>
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="sec-head"><span class="t">The routine, held</span></div>
+        <div class="kv" style="border-top:0"><span class="k">Cadence</span><span class="dots"></span><span class="v">Every Wednesday</span></div>
+        <div class="kv"><span class="k">Budget</span><span class="dots"></span><span class="v">Under $120</span></div>
+        <div class="kv"><span class="k">Next run</span><span class="dots"></span><span class="v">Held, Sep 16</span></div>
+        <div class="kv"><span class="k">Status</span><span class="dots"></span><span class="v"><span class="chip chip--brick">Needs attention</span></span></div>
+      </section>
+
+      <!-- one-tap reconnect through the ceremony (C-17) -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">One tap to resume</span></div>
+        <div style="background:var(--transactional-surface);border-top:2px solid var(--ink);padding:0 16px 14px">
+          <h1 class="auth-title" style="padding-top:14px;font-size:24px">Reconnect Whole Foods</h1>
+          <p class="auth-outcome">Resume placing your weekly grocery order under the same rules.</p>
+          <div class="blk" style="border-top:1px solid var(--border)">
+            <div class="bl"><span class="lbl">Can</span></div>
+            <div class="bv"><ul class="lines"><li>Use purchase history and place grocery orders under $150</li></ul></div>
+          </div>
+          <div class="auth-sep"></div>
+          <div class="blk" style="border-top:0">
+            <div class="bl"><span class="lbl">Cannot</span></div>
+            <div class="bv"><ul class="lines"><li>Anything beyond the limits you set</li></ul></div>
+          </div>
+          <div class="blk">
+            <div class="bl"><span class="lbl">Duration</span></div>
+            <div class="bv"><p class="val">Until you revoke it again.</p></div>
+          </div>
+          <div class="auth-actions" style="padding-bottom:4px">
+            <button class="btn btn--ter" style="flex:1">Keep paused</button>
+            <button class="btn btn--pri" style="flex:1.8">Reconnect</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" style="margin-bottom:6px">
+        <p class="note">Alternatively, end the routine cleanly: one confirmation, no guilt copy, and the record keeps every past run.</p>
+        <button class="btn btn--quiet btn--block">End the routine</button>
+      </section>
+
+    </main>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

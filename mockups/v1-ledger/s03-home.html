@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-03 — Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <!-- running head -->
+    <header class="mast">
+      <div class="mast-top">
+        <span class="folio-date">Tuesday, September 15</span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r"></span>
+      </div>
+      <div class="dbl"></div>
+    </header>
+    <nav class="nav">
+      <a class="on" href="s03-home.html">Home</a>
+      <a href="s12-activity.html">Activity</a>
+      <a href="s14-wallet.html">Wallet</a>
+    </nav>
+
+    <main class="sheet" style="padding-top:4px">
+
+      <!-- 1 · needs your attention — the only Amber on Home -->
+      <section class="sec" style="margin-top:20px">
+        <div class="sec-head sec-head--warn"><span class="t">Needs your input</span><span class="dt" style="font-size:11px;font-weight:500;color:var(--graphite);font-variant-numeric:tabular-nums">Raised 3:07 PM</span></div>
+        <div class="notice">
+          <p class="nt">I need your input on one change.</p>
+          <p class="nb">Salmon is unavailable, in the order being handled now. Two ways forward, both inside your <span class="n">$120</span> maximum.</p>
+          <button class="go">Review the change ›</button>
+        </div>
+      </section>
+
+      <!-- 2 · being handled — C-06 compact status lines -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">Being handled</span></div>
+        <div class="lrow lrow--act">
+          <span class="glyph"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"><path d="M4 8h16l-1.2 11a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 8Z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/><path d="M9.5 12.5v1M14.5 12.5v1"/></svg></span>
+          <div class="grow">
+            <p class="rt">Four balanced dinners</p>
+            <p class="rs"><span class="chip chip--graphite">Being handled</span>&ensp;Max <span class="n">$120</span> · Whole Foods · delivery Wed 5:00–6:00 PM</p>
+          </div>
+          <span class="chev">›</span>
+        </div>
+        <div class="lrow lrow--act">
+          <span class="glyph"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"><path d="M3.5 13.5 21 4l-6.5 17-2.8-7.2L3.5 13.5Z"/></svg></span>
+          <div class="grow">
+            <p class="rt">Watch Zurich flights</p>
+            <p class="rs"><span class="chip chip--graphite">Being handled</span>&ensp;Fare watch, no spending authority · reports by 6 PM</p>
+          </div>
+          <span class="chev">›</span>
+        </div>
+      </section>
+
+      <!-- 3 · coming up — quiet ruled list with dates right -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">Coming up</span><span class="more">Calendar</span></div>
+        <div class="kv"><span class="k">Groceries delivered</span><span class="dots"></span><span class="v">Wed Sep 16, 5–6 PM</span></div>
+        <div class="kv"><span class="k">Zurich, Swiss Business</span><span class="dots"></span><span class="v">Dep Sep 17, 6:10 PM</span></div>
+        <div class="kv"><span class="k">Return, ZRH–JFK</span><span class="dots"></span><span class="v">Sun Sep 20, 11:05 AM</span></div>
+        <div class="kv kv--mut"><span class="k">Verizon bill</span><span class="dots"></span><span class="v">Sep 28, autopay</span></div>
+      </section>
+
+      <!-- 4 · one suggestion — at most one, C-16 -->
+      <section class="sec">
+        <div class="sec-head sec-head--soft"><span class="t">One suggestion</span><span class="more">Not now</span></div>
+        <p class="pull" style="padding:6px 0 8px">You appear to pay $22.99 each month for Paramount+. It renews Friday. Cancel it?</p>
+        <div style="display:flex;gap:10px;padding-top:6px">
+          <button class="btn btn--quiet" style="flex:1">Keep it</button>
+          <button class="btn btn--pri" style="flex:1.4">Cancel it</button>
+        </div>
+      </section>
+
+      <!-- 5 · recently handled — compact Moss rows -->
+      <section class="sec" style="margin-bottom:8px">
+        <div class="sec-head"><span class="t">Recently handled</span><a class="more" href="s12-activity.html">See all</a></div>
+        <div class="lrow">
+          <span class="glyph"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--moss)"><path d="M4 8h16l-1.2 11a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 8Z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg></span>
+          <div class="grow"><p class="rt">Weekly groceries</p><p class="rs">Whole Foods · 4 dinners</p></div>
+          <div class="end"><p class="amt">$118.06</p><p class="dt"><span class="chip chip--moss">Handled</span></p></div>
+        </div>
+        <div class="lrow">
+          <span class="glyph"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--moss)"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z"/><path d="M9.5 8h5M9.5 12h5"/></svg></span>
+          <div class="grow"><p class="rt">Electricity, Con Edison</p><p class="rs">Revised after $96 adjustment removed</p></div>
+          <div class="end"><p class="amt">$182.00</p><p class="dt"><span class="chip chip--moss">Paid</span></p></div>
+        </div>
+        <div class="lrow">
+          <span class="glyph"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--moss)"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5"/><path d="M20 4v4.5h-4.5"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.5"/><path d="M4 20v-4.5h4.5"/></svg></span>
+          <div class="grow"><p class="rt">Netflix Standard</p><p class="rs">Cancelled before renewal</p></div>
+          <div class="end"><p class="amt">—</p><p class="dt"><span class="chip chip--moss">Cancelled</span></p></div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- concierge entry, docked (C-01) -->
+    <div class="dock">
+      <div class="dock-in">
+        <div class="inputline"><span class="txt" style="color:var(--graphite)">Plan groceries for four dinners this week</span></div>
+        <button class="iconbtn" aria-label="Speak a request"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></button>
+      </div>
+    </div>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

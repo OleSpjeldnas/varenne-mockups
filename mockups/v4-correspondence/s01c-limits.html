@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-01c · You set the limits — Varenne</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  /* the C-05 preview at ~70% scale, deliberately non-interactive */
+  .auth-mini{padding:14px 16px 16px}
+  .auth-mini .auth-title{font-size:14px;margin-top:8px}
+  .auth-mini .auth-outcome{font-size:12.5px;margin-top:4px}
+  .auth-mini .auth-amount{font-size:22px}
+  .auth-mini .auth-block--amount{margin-top:10px;padding:9px 0 8px}
+  .auth-mini .auth-block{margin-top:10px}
+  .auth-mini .auth-line,.auth-mini .auth-lines li{font-size:12.5px}
+  .auth-mini .auth-label{font-size:11px}
+  .auth-mini .auth-head-brand{font-size:11px}
+  .auth-mini .auth-seal{width:22px;height:22px;font-size:12px}
+  .auth-mini .instrument{padding:7px 10px}
+  .auth-mini .instrument-art{width:32px;height:22px;font-size:6.5px}
+  .auth-mini .instrument-name{font-size:12.5px}
+  .auth-mini .auth-actions{margin-top:14px}
+  .auth-mini .btn{min-height:44px;font-size:14.5px}
+</style>
+</head>
+<body>
+<main class="stage">
+  <div class="device">
+    <header class="statusbar">
+      <span class="num">9:41</span>
+      <span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="none" aria-hidden="true"><path d="M1 11h2M5 8v3M9 5v6M13 2v9M17 0v11" stroke="#171714" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M1 4.4A10.2 10.2 0 0 1 15 4.4M3.6 7a6.5 6.5 0 0 1 8.8 0M6.2 9.5a2.8 2.8 0 0 1 3.6 0" stroke="#171714" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="11.2" r="1" fill="#171714"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none" aria-hidden="true"><rect x=".7" y=".7" width="20" height="10.6" rx="3" stroke="#171714" stroke-width="1.2"/><rect x="2.5" y="2.5" width="13" height="7" rx="1.6" fill="#171714"/><path d="M22.8 4v4a2.2 2.2 0 0 0 0-4Z" fill="#171714"/></svg>
+      </span>
+    </header>
+
+    <div class="device-scroll">
+      <div style="padding:44px var(--gutter) 0">
+        <h1 style="font-family:var(--serif);font-weight:400;font-size:38px;line-height:1.1;color:var(--ink)">You set the limits.</h1>
+        <p class="lede" style="margin-top:14px;max-width:32ch">Varenne asks before spending, changing important details, or doing anything outside the authority you gave it.</p>
+      </div>
+
+      <!-- the ceremony, seen before anything can be spent -->
+      <div style="padding:24px var(--gutter) 0;position:relative">
+        <p class="small" style="margin-bottom:10px;color:var(--text-secondary)">This is the sheet every consequential action will use:</p>
+        <div>
+          <section class="auth auth-mini" aria-hidden="true">
+            <div class="auth-head">
+              <span class="auth-head-brand">Varenne · for your approval</span>
+              <span class="auth-seal">V</span>
+            </div>
+            <h2 class="auth-title">Authorize this grocery order</h2>
+            <p class="auth-outcome">Four balanced dinners delivered Wednesday, September 16, before 6:30 PM, from Whole Foods.</p>
+            <div class="auth-block auth-block--amount">
+              <div><p class="auth-label">Maximum total</p><p class="auth-amount num">$120</p></div>
+              <p class="auth-amount-note num">A cap, not a charge.</p>
+            </div>
+            <div class="auth-block">
+              <p class="auth-label">Payment</p>
+              <div class="instrument">
+                <span class="instrument-art num" aria-hidden="true">PLATINUM</span>
+                <span class="instrument-name">Amex Platinum ending 1005</span>
+              </div>
+            </div>
+            <div class="auth-block">
+              <p class="auth-label">Allowed without asking</p>
+              <ul class="auth-lines"><li>Equivalent produce and brand substitutions are allowed.</li></ul>
+            </div>
+            <div class="auth-block">
+              <p class="auth-label">Will ask before</p>
+              <ul class="auth-lines"><li>Approval is required before changing primary proteins or exceeding the limit.</li></ul>
+            </div>
+            <div class="auth-block">
+              <p class="auth-label">Duration</p>
+              <p class="auth-line">One-time authorization. Expires tonight.</p>
+            </div>
+            <div class="auth-block">
+              <p class="auth-label">Protection</p>
+              <p class="auth-line">Protected purchase — covered up to the authorized total <em class="pending">[pending partner/legal]</em></p>
+            </div>
+            <div class="auth-actions">
+              <span class="btn btn--secondary" style="opacity:.55">Edit</span>
+              <span class="btn btn--primary" style="opacity:.55">Delegate</span>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <div style="padding:26px var(--gutter) 30px">
+        <div class="progress-dots" style="display:flex;gap:6px;justify-content:center;margin-bottom:20px" aria-hidden="true">
+          <span style="width:6px;height:6px;border-radius:50%;background:var(--ink-40)"></span>
+          <span style="width:6px;height:6px;border-radius:50%;background:var(--ink-40)"></span>
+          <span style="width:18px;height:6px;border-radius:3px;background:var(--ink)"></span>
+          <span style="width:6px;height:6px;border-radius:50%;background:var(--ink-40)"></span>
+          <span style="width:6px;height:6px;border-radius:50%;background:var(--ink-40)"></span>
+        </div>
+        <button class="btn btn--primary" style="width:100%">Continue</button>
+      </div>
+    </div>
+    <span class="home-indicator" aria-hidden="true"></span>
+  </div>
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

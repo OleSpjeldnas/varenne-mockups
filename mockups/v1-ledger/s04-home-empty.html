@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-04 — Home, new member</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="folio-date">Tuesday, September 15</span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r"></span>
+      </div>
+      <div class="dbl"></div>
+    </header>
+    <nav class="nav">
+      <a class="on" href="s04-home-empty.html">Home</a>
+      <a href="s12-activity.html">Activity</a>
+      <a href="s14-wallet.html">Wallet</a>
+    </nav>
+
+    <main class="sheet" style="padding-top:24px">
+
+      <section>
+        <p class="lbl">Tuesday, September 15 · New York</p>
+        <h1 class="doc-title" style="margin-top:10px">Good evening,<br>Alex.</h1>
+        <p class="lede lede--mut" style="margin-top:14px">Start with one small thing.</p>
+      </section>
+
+      <!-- the four starter tiles, as a contents page (C-19 home empty) -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">Where should we begin?</span></div>
+        <button class="act"><span>Plan this week's groceries<span class="sub">A routine worth handing over first</span></span><span class="chev">›</span></button>
+        <button class="act"><span>Review my subscriptions<span class="sub">See what renews, and what to cancel</span></span><span class="chev">›</span></button>
+        <button class="act"><span>Arrange a trip<span class="sub">Flights, fares, and disruption watch</span></span><span class="chev">›</span></button>
+        <button class="act"><span>Take care of a bill<span class="sub">Pay, or resolve a charge that looks wrong</span></span><span class="chev">›</span></button>
+      </section>
+
+      <!-- what exists already: only the truth -->
+      <section class="sec">
+        <div class="sec-head sec-head--soft"><span class="t">Your ledger so far</span></div>
+        <div class="kv kv--mut"><span class="k">Requests handled</span><span class="dots"></span><span class="v">0</span></div>
+        <div class="kv kv--mut"><span class="k">Connections</span><span class="dots"></span><span class="v">American Express</span></div>
+        <div class="kv kv--mut"><span class="k">Payment credential</span><span class="dots"></span><span class="v">Amex •1005</span></div>
+        <p class="note">No other history to show. Nothing is spent until you sign an authorization.</p>
+      </section>
+
+    </main>
+
+    <div class="dock">
+      <div class="dock-in">
+        <div class="inputline"><span class="txt" style="color:var(--graphite)">Buy groceries for four healthy dinners this week…</span></div>
+        <button class="iconbtn" aria-label="Speak a request"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></button>
+      </div>
+    </div>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

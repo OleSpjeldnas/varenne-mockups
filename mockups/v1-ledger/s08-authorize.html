@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-08 — Authorization</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <!-- running head, flow variant -->
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"><button class="side-link" style="padding:0;min-height:44px;background:none;border:0;display:inline-flex;align-items:center;gap:4px;font:inherit;color:var(--graphite)">‹ Plan</button></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r">Sep 15</span>
+      </div>
+      <div class="dbl"></div>
+    </header>
+
+    <main class="sheet sheet--white" style="padding-top:4px">
+
+      <!-- ============ C-05 · THE AUTHORIZATION INSTRUMENT ============
+           Nine blocks, in PRD §7.5 order, structurally identical
+           at every reuse in this collection (travel §17b, subscriptions
+           §17c, bills §17d, grant ceremony S-15, edge states X-3/X-5/X-6). -->
+
+      <!-- 1 · title -->
+      <h1 class="auth-title">Authorize this grocery order</h1>
+
+      <!-- 2 · outcome -->
+      <p class="auth-outcome">Four balanced dinners from Whole Foods, delivered Wednesday, September 16, 5:00–6:00 PM.</p>
+
+      <!-- 3 · total exposure -->
+      <div class="auth-total">
+        <span class="cap-lbl">Maximum<br>total</span>
+        <span class="amt">$120</span>
+      </div>
+      <p class="small" style="padding-top:8px">A cap, not a charge. Anything above this amount comes back to you first.</p>
+
+      <!-- 4 · payment -->
+      <div class="blk" style="margin-top:12px">
+        <div class="bl"><span class="lbl">Payment</span></div>
+        <div class="bv">
+          <div class="payline">
+            <span class="cardart" aria-hidden="true"></span>
+            <span>
+              <span class="pt">Amex Platinum ending 1005</span><br>
+              <span class="ps">Tokenized · Varenne never holds the card password</span>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 · allowed without asking -->
+      <div class="blk">
+        <div class="bl"><span class="lbl">Allowed<br>without asking</span></div>
+        <div class="bv">
+          <ul class="lines" style="--x:0">
+            <li>Equivalent produce and brand substitutions</li>
+            <li>Sale prices and equivalent cuts within the plan</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 6 · will ask before — visibly separated from block 5 -->
+      <div class="auth-sep"></div>
+      <div class="blk" style="border-top:0">
+        <div class="bl"><span class="lbl">Will ask<br>before</span></div>
+        <div class="bv">
+          <ul class="lines">
+            <li>Changing primary proteins</li>
+            <li>Exceeding the <span class="n">$120</span> limit</li>
+            <li>Adding items outside the four dinners</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 7 · duration -->
+      <div class="blk">
+        <div class="bl"><span class="lbl">Duration</span></div>
+        <div class="bv"><p class="val">One-time authorization. <b>Expires tonight</b>, 11:59 PM.</p></div>
+      </div>
+
+      <!-- 8 · protection -->
+      <div class="blk">
+        <div class="bl"><span class="lbl">Protection</span></div>
+        <div class="bv">
+          <p class="val">Protected purchase — covered up to the authorized total
+            <span class="legal-mark">[pending partner/legal]</span></p>
+          <p class="small" style="padding-top:6px">Read protection and recourse ›</p>
+        </div>
+      </div>
+
+      <!-- 9 · actions -->
+      <div class="auth-actions">
+        <button class="btn btn--sec" style="flex:1">Edit</button>
+        <button class="btn btn--pri" style="flex:1.8" aria-label="Delegate: authorize up to one hundred twenty dollars, expires tonight">Delegate</button>
+      </div>
+      <p class="auth-note">Delegate confirms with Face ID. Every approval is signed, timed, and logged to Activity. Ref. <span class="n">G-0915</span>.</p>
+
+    </main>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

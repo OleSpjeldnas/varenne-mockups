@@ -1,0 +1,296 @@
+/* ============================================================
+   Varenne — mockup collection v3-poster "The Poster"
+   Hero-first editorial · Jacquemus × museum signage
+   Source colors: BB §7.5 only. Derived tints: color-mix()
+   with Porcelain / White / Ink exclusively. No gradients.
+   Type: Instrument Sans (primary) + Instrument Serif (editorial).
+   ============================================================ */
+
+:root{
+  /* --- source palette (BB §7.5) --- */
+  --porcelain:#F7F5F0;
+  --parchment:#ECE7DE;
+  --ink:#171714;
+  --graphite:#4B4A45;
+  --stone:#CFC8BC;
+  --grove:#263A31;
+  --moss:#3E5B49;
+  --oxblood:#6A4038;
+  --amber:#9A681F;
+  --brick:#863D35;
+  --white:#FFFFFF;
+
+  /* --- semantic aliases (PRD §13) --- */
+  --bg:var(--porcelain);
+  --surface:var(--white);
+  --surface-warm:var(--parchment);
+  --transactional-surface:var(--white);
+  --text-primary:var(--ink);
+  --text-secondary:var(--graphite);
+  --border:color-mix(in srgb, var(--stone) 58%, var(--porcelain));
+  --border-strong:color-mix(in srgb, var(--stone) 60%, var(--ink) 12%);
+  --rule-strong:color-mix(in srgb, var(--ink) 26%, var(--porcelain));
+  --action:var(--grove);
+  --success:var(--moss);
+  --warning:var(--amber);
+  --danger:var(--brick);
+  --accent:var(--oxblood);
+
+  /* --- contrast-safe state text + washes (derived) --- */
+  --amber-text:color-mix(in srgb, var(--amber) 62%, var(--ink));
+  --moss-text:color-mix(in srgb, var(--moss) 76%, var(--ink));
+  --brick-text:color-mix(in srgb, var(--brick) 76%, var(--ink));
+  --grove-line:color-mix(in srgb, var(--grove) 45%, var(--white));
+  --moss-line:color-mix(in srgb, var(--moss) 45%, var(--white));
+  --amber-line:color-mix(in srgb, var(--amber) 48%, var(--white));
+  --brick-line:color-mix(in srgb, var(--brick) 48%, var(--white));
+  --graphite-line:color-mix(in srgb, var(--graphite) 42%, var(--white));
+  --amber-wash:color-mix(in srgb, var(--amber) 9%, var(--white));
+  --brick-wash:color-mix(in srgb, var(--brick) 7%, var(--white));
+  --grove-wash:color-mix(in srgb, var(--grove) 5%, var(--white));
+  --stone-wash:color-mix(in srgb, var(--stone) 32%, var(--white));
+  --dim:color-mix(in srgb, var(--ink) 38%, transparent);
+  --shadow-modal:0 -24px 64px color-mix(in srgb, var(--ink) 30%, transparent);
+}
+
+*{box-sizing:border-box}
+/* typographic margin reset — UA block margins are never used for rhythm; spacing is set
+   by the utility classes (row-s, h-s, lg-chip, tl-text …) so every screen measures to the
+   852-pt canvas at rest */
+p,h1,h2,h3,h4,ul,ol{margin:0}
+html,body{margin:0;padding:0}
+body{
+  background:color-mix(in srgb, var(--parchment) 48%, var(--white));
+  font-family:'Instrument Sans',-apple-system,'SF Pro Text','Helvetica Neue',Arial,sans-serif;
+  color:var(--ink);
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+
+/* ---------- page scaffolding ---------- */
+.stack{display:flex;flex-wrap:wrap;gap:44px;justify-content:center;align-items:flex-start;padding:44px 20px}
+.frame{display:flex;flex-direction:column;align-items:center}
+.frame-label{width:393px;text-align:center;color:var(--graphite);font-size:12px;margin-top:12px;letter-spacing:.02em}
+
+.phone{
+  position:relative;width:393px;height:852px;flex:none;
+  background:var(--bg);border:1px solid var(--rule-strong);
+  overflow:hidden;display:flex;flex-direction:column;
+}
+.phone.on-white{background:var(--transactional-surface)}
+
+/* ---------- chrome ---------- */
+.notch{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:118px;height:33px;border-radius:999px;background:var(--ink);z-index:90}
+.statusbar{flex:none;height:54px;display:flex;justify-content:space-between;align-items:flex-end;padding:0 28px 4px;color:var(--ink);position:relative;z-index:70}
+.statusbar.on-dark{color:var(--white)}
+.sb-time{font-size:15px;font-weight:600;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.sb-icons{display:flex;align-items:center;gap:6px}
+.sb-icons svg{display:block}
+
+.masthead{flex:none;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 24px 12px;border-bottom:1px solid var(--border);position:relative;z-index:60}
+.wordmark{font-size:17px;font-weight:600;letter-spacing:.01em;color:var(--ink);text-decoration:none;white-space:nowrap}
+.wordmark b{color:var(--oxblood);font-weight:600}
+.wordmark.on-dark{color:var(--white)}
+.navlinks{display:flex;align-items:baseline;gap:15px}
+.navlink{font-size:11px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--graphite);text-decoration:none;padding-bottom:6px;border-bottom:2px solid transparent;white-space:nowrap}
+.navlink.active{color:var(--ink);border-bottom-color:var(--oxblood)}
+.nav-ask{flex:none;width:38px;height:38px;border:1px solid var(--ink);display:flex;align-items:center;justify-content:center;color:var(--ink);background:var(--white)}
+.nav-ask .glyph{width:18px;height:18px}
+
+/* ---------- poster field (hero) ---------- */
+.hero{flex:none;padding:24px 24px 8px;position:relative;z-index:40}
+.hero-title{font-family:'Instrument Serif',Georgia,'Times New Roman',serif;font-weight:400;color:var(--ink);line-height:.98;margin:0;letter-spacing:-0.012em}
+.hero-title .accent{color:var(--oxblood)}
+.hero-meta{margin-top:12px;font-size:13px;color:var(--graphite);letter-spacing:.02em}
+.hero-meta b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+
+/* ---------- catalog sections ---------- */
+.section{flex:none;padding:0 24px;margin-top:24px}
+.marker{width:30px;height:3px;background:var(--oxblood);margin-bottom:8px}
+.section-h{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:2px;gap:12px}
+.section-t{font-size:13px;font-weight:600;color:var(--graphite);letter-spacing:.01em}
+.section-link{font-size:13px;font-weight:600;color:var(--oxblood);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+
+.spacer{flex:1 1 auto;min-height:12px}
+
+/* ---------- plates (matted surfaces, sharp corners) ---------- */
+.plate{background:var(--surface);border:1px solid var(--border-strong);padding:16px 20px}
+.plate-warm{background:var(--surface-warm);border:1px solid var(--border-strong)}
+.plate-tight{padding:12px 16px}
+
+/* ---------- rows ---------- */
+.row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--border)}
+.row:last-child{border-bottom:1px solid var(--border)}
+.row-main{flex:1;min-width:0}
+.row-t{font-size:15px;font-weight:600;color:var(--ink);line-height:1.25}
+.row-s{font-size:12.5px;color:var(--graphite);margin-top:4px;line-height:1.35}
+.row-r{flex:none;text-align:right}
+.amount{font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink)}
+.date{font-size:12px;color:var(--graphite);font-variant-numeric:tabular-nums;margin-top:2px}
+
+/* ---------- glyphs / icons (single line family) ---------- */
+.glyph{width:24px;height:24px;flex:none;color:var(--ink);display:inline-flex}
+.glyph svg{width:100%;height:100%;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;display:block}
+.glyph.sm{width:19px;height:19px}
+.glyph.xs{width:16px;height:16px}
+.glyph.moss{color:var(--moss-text)}
+.glyph.graphite{color:var(--graphite)}
+.glyph.oxblood{color:var(--oxblood)}
+.glyph.white{color:var(--white)}
+.glyph.amber{color:var(--amber-text)}
+.glyph.brick{color:var(--brick-text)}
+
+/* ---------- status chips (C-15) label + color, never color alone ---------- */
+.chip{display:inline-flex;align-items:center;gap:6px;height:25px;padding:0 10px;border-radius:999px;border:1px solid;font-size:11px;font-weight:600;white-space:nowrap;line-height:1}
+.chip .dot{width:6px;height:6px;border-radius:50%;flex:none}
+.chip-clarifying{color:var(--ink);border-color:var(--rule-strong)}.chip-clarifying .dot{background:var(--ink)}
+.chip-prepared{color:var(--grove);border-color:var(--grove-line)}.chip-prepared .dot{background:var(--grove)}
+.chip-handling{color:var(--graphite);border-color:var(--graphite-line)}.chip-handling .dot{background:var(--graphite)}
+.chip-exception{color:var(--amber-text);border-color:var(--amber-line)}.chip-exception .dot{background:var(--amber)}
+.chip-completed{color:var(--moss-text);border-color:var(--moss-line)}.chip-completed .dot{background:var(--moss)}
+.chip-verified{color:var(--moss-text);border-color:var(--moss-line)}.chip-verified .dot{background:var(--moss)}
+.chip-attention{color:var(--brick-text);border-color:var(--brick-line)}.chip-attention .dot{background:var(--brick)}
+.chip-cancelled{color:var(--graphite);border-color:var(--graphite-line)}.chip-cancelled .dot{background:var(--graphite)}
+.chip-expired{color:var(--graphite);border-color:var(--stone)}.chip-expired .dot{background:var(--stone)}
+
+/* ---------- buttons ---------- */
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 20px;font-family:inherit;font-size:16px;font-weight:600;border:1px solid transparent;text-decoration:none;letter-spacing:.01em}
+.btn-primary{background:var(--grove);color:var(--white)}
+.btn-secondary{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn-on-dark{background:var(--white);color:var(--ink)}
+.btn-link{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-family:inherit;font-size:15px;font-weight:600;color:var(--oxblood);text-decoration:underline;text-underline-offset:3px;background:none;border:0;padding:0}
+.btn-link.graphite{color:var(--graphite)}
+
+/* ---------- concierge dock (C-01 idle) ---------- */
+.dock{flex:none;margin-top:auto;background:var(--oxblood);color:var(--white);padding:12px 20px 28px;display:flex;gap:12px;align-items:center;position:relative;z-index:50}
+.dock-field{flex:1;display:flex;align-items:center;height:48px;padding:0 16px;border:1px solid color-mix(in srgb, var(--white) 44%, var(--oxblood));font-size:15px;color:color-mix(in srgb, var(--white) 82%, var(--oxblood));overflow-wrap:anywhere}
+.dock-mic{flex:none;width:48px;height:48px;border:1px solid color-mix(in srgb, var(--white) 44%, var(--oxblood));display:flex;align-items:center;justify-content:center;color:var(--white)}
+.dock-label{flex:none;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:color-mix(in srgb, var(--white) 72%, var(--oxblood));margin-bottom:8px}
+
+/* ---------- modal layers (only place shadows exist) ---------- */
+.scrim{position:absolute;inset:0;background:var(--dim);z-index:55}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:var(--transactional-surface);border-top:1px solid var(--rule-strong);box-shadow:var(--shadow-modal);z-index:60}
+.grabber{width:36px;height:4px;border-radius:999px;background:var(--stone);margin:8px auto 0}
+
+/* ---------- C-05 authorization sheet: nine blocks, fixed order ----------
+   Structurally identical at every reuse. Slot semantics:
+   1 title · 2 outcome · 3 exposure · 4 instrument · 5 allowed
+   6 will-ask (separated) · 7 duration · 8 protection · 9 actions   */
+.authsheet{padding:8px 24px 28px}
+.as-title{margin:8px 0 0;font-size:22px;font-weight:600;letter-spacing:-.012em;color:var(--ink);line-height:1.15}
+.as-outcome{margin:8px 0 0;font-size:15px;line-height:1.45;color:var(--graphite)}
+.as-cap{margin-top:12px;padding:12px 0 12px;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.as-cap-label{display:block;font-size:13px;font-weight:600;color:var(--graphite)}
+.as-cap-amount{display:block;font-size:62px;font-weight:600;letter-spacing:-.022em;line-height:1.04;color:var(--ink);font-variant-numeric:tabular-nums;margin-top:2px}
+.as-pay{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--border)}
+.cardart{width:46px;height:30px;background:var(--grove);color:var(--white);display:flex;align-items:center;justify-content:center;flex:none}
+.cardart span{font-size:10px;font-weight:700;letter-spacing:.06em}
+.as-pay-name{font-size:15px;font-weight:600;margin:0}
+.as-pay-note{font-size:12px;color:var(--graphite);margin:2px 0 0}
+.as-block{padding:12px 0;border-bottom:1px solid var(--border)}
+.as-label{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.as-label .glyph{width:18px;height:18px;color:var(--graphite)}
+.as-text{margin:0;font-size:14.5px;line-height:1.5;color:var(--graphite)}
+.as-sep-note{margin:12px 0 0;font-size:12.5px;color:var(--graphite)}
+.as-duration{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--graphite);padding:12px 0;border-bottom:1px solid var(--border)}
+.as-duration .glyph{width:17px;height:17px;color:var(--graphite)}
+.as-protection{display:flex;align-items:center;gap:8px;width:100%;background:none;border:0;padding:12px 0;border-bottom:1px solid var(--border);font-family:inherit;font-size:14px;font-weight:600;color:var(--ink);text-align:left}
+.as-protection .glyph{width:17px;height:17px;color:var(--graphite)}
+.as-protection .chev{margin-left:auto;color:var(--graphite);display:inline-flex}
+.as-legal{font-size:11px;font-weight:500;color:var(--graphite);letter-spacing:.02em;white-space:nowrap}
+.as-actions{display:flex;gap:12px;margin-top:16px}
+.as-actions .btn{flex:1;min-height:54px}
+.as-notice{margin:0 0 4px;padding-top:10px;border-top:2px solid var(--amber);font-size:13.5px;font-weight:600;color:var(--amber-text);line-height:1.4}
+.as-confirmed{margin:12px 0 0;padding:12px 16px;background:var(--grove-wash);border:1px solid var(--moss-line);display:flex;gap:10px;align-items:center;font-size:13.5px;font-weight:600;color:var(--moss-text)}
+
+/* ---------- C-07 exception sheet ---------- */
+.exc-sheet{padding:8px 24px 28px}
+.exc-title{margin:8px 0 0;font-size:24px;font-weight:600;letter-spacing:-.012em;line-height:1.15}
+.exc-what{margin:12px 0 0;font-size:17px;font-weight:600;color:var(--ink)}
+.exc-what-sub{margin:4px 0 0;font-size:13.5px;color:var(--graphite)}
+.exc-opts{margin-top:12px;border-top:1px solid var(--border)}
+.exc-opt{display:flex;align-items:center;gap:12px;width:100%;min-height:58px;padding:8px 0;border:0;border-bottom:1px solid var(--border);background:none;font-family:inherit;text-align:left;color:var(--ink)}
+.exc-opt-name{font-size:16px;font-weight:600}
+.exc-opt-delta{margin-left:auto;font-size:13px;color:var(--graphite);font-variant-numeric:tabular-nums;white-space:nowrap}
+.exc-opt.primary{background:var(--grove);color:var(--white);padding:10px 16px;margin-top:8px}
+.exc-opt.primary .exc-opt-name{color:var(--white)}
+.exc-opt.primary .exc-opt-delta{color:color-mix(in srgb, var(--white) 78%, var(--grove))}
+.exc-reco{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:600;color:var(--white)}
+.exc-reco.on-light{color:var(--moss-text)}
+.exc-mandate{margin:12px 0 0;font-size:13.5px;color:var(--graphite)}
+.exc-escape{margin:12px 0 0}
+
+/* ---------- C-06 status card ---------- */
+.statuscard{display:block;text-decoration:none;color:inherit}
+.sc-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sc-title{margin:10px 0 0;font-size:17px;font-weight:600;line-height:1.3}
+.sc-meta{margin-top:8px;font-size:13px;color:var(--graphite);font-variant-numeric:tabular-nums;line-height:1.4}
+.sc-meta b{color:var(--ink);font-weight:600}
+
+/* ---------- C-08 completion ---------- */
+.outcome-word{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:88px;line-height:.95;letter-spacing:-.015em;margin:0;color:var(--moss-text)}
+.compliance{display:flex;gap:10px;align-items:flex-start;font-size:17px;font-weight:600;color:var(--ink);line-height:1.4}
+
+/* ---------- ledger (C-09) ---------- */
+.ledger-row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--border)}
+.ledger-main{flex:1;min-width:0}
+.ledger-t{font-size:15px;font-weight:600;line-height:1.25;color:var(--ink)}
+.ledger-chiprow{margin-top:4px}
+.ledger-r{flex:none;text-align:right}
+
+/* ---------- filters / pills ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.pill{display:inline-flex;align-items:center;height:32px;padding:0 12px;border:1px solid var(--border-strong);border-radius:999px;font-size:12.5px;font-weight:600;color:var(--graphite);text-decoration:none;white-space:nowrap}
+.pill.active{background:var(--ink);border-color:var(--ink);color:var(--porcelain)}
+.pill.warn{color:var(--amber-text);border-color:var(--amber-line)}
+
+/* ---------- search ---------- */
+.search{display:flex;align-items:center;gap:10px;height:44px;border:1px solid var(--border-strong);background:var(--white);padding:0 16px;font-size:15px;color:var(--graphite)}
+
+/* ---------- timeline (C-10) ---------- */
+.tl{margin:0;padding:0;list-style:none}
+.tl li{position:relative;padding:0 0 12px 16px;border-left:1px solid var(--border-strong);margin-left:4px}
+.tl li:last-child{padding-bottom:2px}
+.tl-time{font-size:11.5px;color:var(--graphite);font-variant-numeric:tabular-nums;letter-spacing:.03em}
+.tl-text{font-size:13.5px;color:var(--ink);margin-top:2px;line-height:1.4}
+.tl-text b{font-weight:600}
+
+/* ---------- notifications ---------- */
+.banner{display:flex;gap:12px;background:var(--white);border:1px solid var(--border-strong);padding:12px 16px}
+.banner-app{width:38px;height:38px;background:var(--oxblood);color:var(--white);display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600;flex:none}
+.banner-t{font-size:14px;font-weight:600}
+.banner-s{font-size:11px;color:var(--graphite);margin-top:1px;letter-spacing:.02em}
+.banner-b{font-size:13.5px;color:var(--graphite);margin-top:4px;line-height:1.4}
+.banner-b b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+
+/* ---------- Live Activity plates ---------- */
+.la{background:var(--white);border:1px solid var(--border-strong);padding:16px 16px}
+.la-top{display:flex;align-items:center;gap:10px}
+.la-status{font-size:13px;font-weight:600}
+.la-next{font-size:15px;font-weight:600;margin-top:8px;line-height:1.35}
+.la-cap{font-size:12px;color:var(--graphite);margin-top:3px;font-variant-numeric:tabular-nums}
+.la.exception{border-color:var(--amber-line);background:var(--amber-wash)}
+.la.done{border-color:var(--moss-line);background:var(--grove-wash)}
+
+/* ---------- tonal photography plate (placeholder treatment) ---------- */
+.photo-field{position:absolute;inset:0;z-index:1}
+.photo-field.oxblood{background:var(--oxblood)}
+.photo-field.grove{background:var(--grove)}
+.photo-field.parchment{background:var(--parchment)}
+.photo-field.inkwash{background:color-mix(in srgb, var(--ink) 88%, var(--porcelain))}
+.photo-mat{position:absolute;inset:16px;border:1px solid color-mix(in srgb, var(--white) 42%, transparent);pointer-events:none}
+.photo-caption{position:absolute;left:24px;right:24px;font-size:11.5px;line-height:1.45;color:color-mix(in srgb, var(--white) 84%, var(--oxblood));letter-spacing:.01em}
+.photo-caption.on-porcelain{color:var(--graphite)}
+
+/* ---------- misc ---------- */
+.tnum{font-variant-numeric:tabular-nums}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+.kv{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--border);font-size:13.5px}
+.kv:last-child{border-bottom:0}
+.kv-k{color:var(--graphite);flex:none}
+.kv-v{font-weight:600;text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+.statement{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:34px;line-height:1.16;letter-spacing:-.01em;margin:0;color:var(--ink)}
+.quote-mark{font-family:'Instrument Serif',Georgia,serif;font-size:120px;line-height:.6;color:var(--oxblood);display:block;height:52px}
+.captionline{font-size:11.5px;color:var(--graphite);letter-spacing:.02em;line-height:1.45}
+.divider{height:1px;background:var(--border-strong);border:0;margin:0}
+.safebar{flex:none;height:20px}

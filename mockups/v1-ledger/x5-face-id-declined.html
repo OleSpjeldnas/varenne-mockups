@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>X-5 — Face ID declined</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"><button class="side-link" style="padding:0;min-height:44px;background:none;border:0;font:inherit;color:var(--graphite)">‹ Plan</button></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r">Sep 15</span>
+      </div>
+      <div class="dbl"></div>
+    </header>
+
+    <main class="sheet sheet--white" style="padding-top:6px">
+
+      <h1 class="auth-title">Authorize this grocery order</h1>
+      <p class="auth-outcome">Four balanced dinners from Whole Foods, delivered Wednesday, September 16, 5:00–6:00 PM.</p>
+
+      <div class="auth-total">
+        <span class="cap-lbl">Maximum<br>total</span>
+        <span class="amt">$120</span>
+      </div>
+
+      <div class="blk" style="margin-top:12px">
+        <div class="bl"><span class="lbl">Payment</span></div>
+        <div class="bv"><div class="payline"><span class="cardart" aria-hidden="true"></span><span><span class="pt">Amex Platinum ending 1005</span><br><span class="ps">Tokenized · Varenne never holds the card password</span></span></div></div>
+      </div>
+
+      <div class="blk">
+        <div class="bl"><span class="lbl">Allowed<br>without asking</span></div>
+        <div class="bv"><ul class="lines"><li>Equivalent produce and brand substitutions</li></ul></div>
+      </div>
+
+      <div class="auth-sep"></div>
+      <div class="blk" style="border-top:0">
+        <div class="bl"><span class="lbl">Will ask<br>before</span></div>
+        <div class="bv"><ul class="lines"><li>Changing primary proteins</li><li>Exceeding the <span class="n">$120</span> limit</li></ul></div>
+      </div>
+
+      <div class="blk">
+        <div class="bl"><span class="lbl">Duration</span></div>
+        <div class="bv"><p class="val">One-time authorization. <b>Expires tonight</b>, 11:59 PM.</p></div>
+      </div>
+
+      <div class="blk">
+        <div class="bl"><span class="lbl">Protection</span></div>
+        <div class="bv"><p class="val">Protected purchase — covered up to the authorized total <span class="legal-mark">[pending partner/legal]</span></p></div>
+      </div>
+
+      <!-- the sheet remains; neutral copy; no urgency theater -->
+      <div style="border-top:1px solid var(--border-strong);border-bottom:1px solid var(--border-strong);padding:14px 0;margin-top:14px">
+        <div style="display:flex;align-items:center;gap:12px">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--graphite)"><path d="M4 8V5a1 1 0 0 1 1-1h3M20 8V5a1 1 0 0 0-1-1h-3M4 16v3a1 1 0 0 0 1 1h3M20 16v3a1 1 0 0 1-1 1h-3"/><path d="M9 10v1M15 10v1"/><path d="M9.5 15c.8.7 1.7 1 2.5 1s1.7-.3 2.5-1"/></svg>
+          <div>
+            <p style="font-size:14px;font-weight:600">Face ID did not match.</p>
+            <p class="small">Nothing was spent. The sheet stays exactly as it was.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="auth-actions">
+        <button class="btn btn--sec" style="flex:1">Cancel</button>
+        <button class="btn btn--pri" style="flex:1.8" aria-label="Try Delegate again: authorize up to one hundred twenty dollars, expires tonight">Try Delegate again</button>
+      </div>
+      <p class="auth-note">You can also confirm with your passcode. Either way, the mandate begins only when authentication succeeds.</p>
+
+    </main>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

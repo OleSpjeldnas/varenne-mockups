@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varenne — S-14 · Wallet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .conn{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--border);text-decoration:none;color:var(--ink)}
+  .conn-name{font-size:15px;font-weight:600}
+  .conn-cap{font-size:12px;color:var(--graphite);margin-top:2px}
+</style>
+</head>
+<body>
+<main class="stack">
+
+<!-- 1 of 2 · §7.10 sections 1–3 -->
+<div class="frame">
+<div class="phone">
+  <div class="statusbar"><span class="sb-time">9:41</span><span class="sb-icons"><svg width="17" height="12" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="0.5"/><rect x="4.5" y="5" width="3" height="7" rx="0.5"/><rect x="9" y="2.5" width="3" height="9.5" rx="0.5"/><rect x="13.5" y="0" width="3" height="12" rx="0.5"/></svg><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 13 0"/><path d="M4 6.8a6.2 6.2 0 0 1 8 0"/><path d="M6.6 9.3a2.6 2.6 0 0 1 2.8 0"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none" stroke="currentColor" stroke-width="1"><rect x="0.5" y="0.5" width="21" height="11" rx="3"/><rect x="2.5" y="2.5" width="14" height="7" rx="1.5" fill="currentColor" stroke="none"/><path d="M23.5 4v4"/></svg></span></div>
+  <div class="notch"></div>
+
+  <div class="masthead">
+    <a class="wordmark" href="#">Varenne<b>.</b></a>
+    <div style="display:flex;align-items:center;gap:12px">
+      <nav class="navlinks"><a class="navlink" href="#">Home</a><a class="navlink" href="#">Activity</a><a class="navlink active" href="#">Wallet</a></nav>
+      <a class="nav-ask" href="#" aria-label="Ask the concierge"><span class="glyph"><svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3Z"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18.5V21"/></svg></span></a>
+    </div>
+  </div>
+
+  <div class="hero" style="padding-top:16px;padding-bottom:0">
+    <h1 class="hero-title" style="font-size:47px">Wallet</h1>
+    <p class="hero-meta" style="margin-top:8px">Permissions, not passwords.</p>
+  </div>
+
+  <!-- 1 · payment -->
+  <div class="section" style="margin-top:16px">
+    <div class="marker"></div>
+    <p class="section-t">Payment</p>
+    <div class="plate plate-tight" style="margin-top:8px">
+      <div style="display:flex;align-items:center;gap:12px">
+        <div class="cardart" style="width:52px;height:34px"><span>AX</span></div>
+        <div style="min-width:0;flex:1">
+          <p style="margin:0;font-size:15px;font-weight:600">Amex Platinum ending 1005</p>
+          <p style="margin:2px 0 0;font-size:12px;color:var(--graphite)">Tokenized · added at onboarding</p>
+        </div>
+        <span class="chip chip-completed" style="border-color:var(--grove-line);color:var(--grove)"><span class="dot" style="background:var(--grove)"></span>Active</span>
+      </div>
+      <div style="margin-top:8px;border-top:1px solid var(--border);padding-top:8px">
+        <p style="margin:0;font-size:12.5px;color:var(--graphite);line-height:1.5">Can use selected card for approved purchases<br>Cannot access your password<br>Payment authority follows the limits you set</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2 · identity -->
+  <div class="section" style="margin-top:12px">
+    <div class="marker"></div>
+    <p class="section-t">Identity &amp; addresses</p>
+    <div class="row" style="padding-top:8px">
+      <span class="glyph"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0"/></svg></span>
+      <div class="row-main"><p class="row-t">Alex Morgan</p><p class="row-s">Verified via American Express</p></div>
+      <span class="glyph moss sm"><svg viewBox="0 0 24 24"><path d="m4 12.5 5.5 5.5L20 6.5"/></svg></span>
+    </div>
+    <div class="row">
+      <span class="glyph graphite"><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-5.4-6.5-10a6.5 6.5 0 0 1 13 0c0 4.6-6.5 10-6.5 10Z"/><circle cx="12" cy="10.5" r="2.2"/></svg></span>
+      <div class="row-main"><p class="row-t" style="font-weight:500">247 Grand Street, Apt 4B, New York</p><p class="row-s">Confirmed at onboarding</p></div>
+    </div>
+  </div>
+
+  <!-- 3 · connections -->
+  <div class="section" style="margin-top:12px;margin-bottom:12px">
+    <div class="marker"></div>
+    <p class="section-t">Connections</p>
+    <div style="margin-top:2px">
+      <a class="conn" href="#">
+        <span class="glyph"><svg viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="12" rx="1.5"/><path d="M3.5 10h17"/></svg></span>
+        <div style="flex:1;min-width:0"><p class="conn-name">American Express</p><p class="conn-cap">Can use selected card · cannot access your password · last used today</p></div>
+        <span class="glyph graphite sm"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></span>
+      </a>
+      <a class="conn" href="#" style="border-bottom:1px solid var(--border)">
+        <span class="glyph"><svg viewBox="0 0 24 24"><path d="M4 9.5h16l-1.4 9.5a2 2 0 0 1-2 1.7H7.4a2 2 0 0 1-2-1.7L4 9.5Z"/><path d="M8.5 9.5a3.5 3.5 0 0 1 7 0"/></svg></span>
+        <div style="flex:1;min-width:0"><p class="conn-name">Whole Foods</p><p class="conn-cap">Can place grocery orders under $150 · must ask before premium substitutions · last used today</p></div>
+        <span class="glyph graphite sm"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></span>
+      </a>
+    </div>
+  </div>
+
+  <div class="spacer"></div>
+  <div class="safebar"></div>
+
+</div>
+<p class="frame-label">S-14 · 1 of 2 · Wallet — §7.10 sections 1–3: payment, identity &amp; addresses, connections · exact Amex trust copy (BB §10.7) · permissions, not passwords</p>
+</div>
+
+<!-- 2 of 2 · §7.10 sections 4–6 -->
+<div class="frame">
+<div class="phone">
+  <div class="statusbar"><span class="sb-time">9:41</span><span class="sb-icons"><svg width="17" height="12" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="0.5"/><rect x="4.5" y="5" width="3" height="7" rx="0.5"/><rect x="9" y="2.5" width="3" height="9.5" rx="0.5"/><rect x="13.5" y="0" width="3" height="12" rx="0.5"/></svg><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 13 0"/><path d="M4 6.8a6.2 6.2 0 0 1 8 0"/><path d="M6.6 9.3a2.6 2.6 0 0 1 2.8 0"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none" stroke="currentColor" stroke-width="1"><rect x="0.5" y="0.5" width="21" height="11" rx="3"/><rect x="2.5" y="2.5" width="14" height="7" rx="1.5" fill="currentColor" stroke="none"/><path d="M23.5 4v4"/></svg></span></div>
+  <div class="notch"></div>
+
+  <div class="masthead">
+    <a class="wordmark" href="#">Varenne<b>.</b></a>
+    <div style="display:flex;align-items:center;gap:12px">
+      <nav class="navlinks"><a class="navlink" href="#">Home</a><a class="navlink" href="#">Activity</a><a class="navlink active" href="#">Wallet</a></nav>
+      <a class="nav-ask" href="#" aria-label="Ask the concierge"><span class="glyph"><svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3Z"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18.5V21"/></svg></span></a>
+    </div>
+  </div>
+
+  <!-- continuation panel · the thesis is the field -->
+  <div class="hero" style="padding-top:16px;padding-bottom:0">
+    <h1 class="hero-title" style="font-size:36px">Permissions,<br>not passwords.</h1>
+    <p class="hero-meta" style="margin-top:8px">Limits, household, and what Varenne remembers.</p>
+  </div>
+
+  <!-- 4 · limits -->
+  <div class="section" style="margin-top:16px">
+    <div class="marker"></div>
+    <div class="section-h"><p class="section-t">Limits &amp; approvals</p><a class="section-link" href="#">Adjust</a></div>
+    <div class="row" style="padding-top:6px">
+      <div class="row-main"><p class="row-t">Groceries · Travel · Subscriptions · Bills</p><p class="row-s">Level 2 · one-time authorization per domain · caps set per domain</p></div>
+      <span class="glyph graphite sm"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></span>
+    </div>
+  </div>
+
+  <!-- 5 · household -->
+  <div class="section" style="margin-top:12px">
+    <div class="marker"></div>
+    <p class="section-t">Household</p>
+    <div class="row" style="padding-top:8px">
+      <span class="glyph graphite"><svg viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19.5a5.5 5.5 0 0 1 11 0"/><circle cx="16.5" cy="9.5" r="2.4"/><path d="M15 15.6a4.6 4.6 0 0 1 5.5 3.9"/></svg></span>
+      <div class="row-main"><p class="row-t">Alex Morgan (you) · Jamie Morgan</p><p class="row-s">Approval rights: both, for this household · display-only in the demo</p></div>
+    </div>
+  </div>
+
+  <!-- 6 · privacy & memory -->
+  <div class="section" style="margin-top:12px;margin-bottom:12px">
+    <div class="marker"></div>
+    <p class="section-t">Privacy &amp; memory</p>
+    <div class="row" style="padding-top:6px;padding-bottom:6px">
+      <div class="row-main"><p class="row-t" style="font-weight:500">Prefers balanced meals</p></div>
+      <a class="btn-link graphite" href="#" style="min-height:36px;font-size:13px">Remove</a>
+    </div>
+    <div class="row" style="padding-top:6px;padding-bottom:6px">
+      <div class="row-main"><p class="row-t" style="font-weight:500">Prefers nonstop flights</p></div>
+      <a class="btn-link graphite" href="#" style="min-height:36px;font-size:13px">Remove</a>
+    </div>
+    <div class="row" style="padding-top:6px;padding-bottom:6px">
+      <div class="row-main"><p class="row-t" style="font-weight:500">Avoids the brand returned in July</p></div>
+      <a class="btn-link graphite" href="#" style="min-height:36px;font-size:13px">Remove</a>
+    </div>
+    <p class="captionline" style="margin-top:8px">3 remembered preferences, visible and editable · memory is used quietly, never recited.</p>
+  </div>
+
+  <div class="spacer"></div>
+  <div class="safebar"></div>
+
+</div>
+<p class="frame-label">S-14 · 2 of 2 · Wallet, continued — §7.10 sections 4–6: limits &amp; approvals, household, privacy &amp; memory · remaining seed preferences (Wednesday delivery, aisle seat) surface in context, not recited</p>
+</div>
+
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

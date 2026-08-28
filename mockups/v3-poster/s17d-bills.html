@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varenne — S-17d · Bills</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<main class="stack">
+<div class="frame">
+<div class="phone">
+  <div class="statusbar"><span class="sb-time">9:41</span><span class="sb-icons"><svg width="17" height="12" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="0.5"/><rect x="4.5" y="5" width="3" height="7" rx="0.5"/><rect x="9" y="2.5" width="3" height="9.5" rx="0.5"/><rect x="13.5" y="0" width="3" height="12" rx="0.5"/></svg><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 13 0"/><path d="M4 6.8a6.2 6.2 0 0 1 8 0"/><path d="M6.6 9.3a2.6 2.6 0 0 1 2.8 0"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none" stroke="currentColor" stroke-width="1"><rect x="0.5" y="0.5" width="21" height="11" rx="3"/><rect x="2.5" y="2.5" width="14" height="7" rx="1.5" fill="currentColor" stroke="none"/><path d="M23.5 4v4"/></svg></span></div>
+  <div class="notch"></div>
+
+  <div class="masthead">
+    <a class="wordmark" href="#" style="display:flex;align-items:center;gap:8px"><span class="glyph sm"><svg viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></span>Varenne<b>.</b></a>
+    <span class="chip chip-prepared"><span class="dot"></span>Level 2 · One-time authorization</span>
+  </div>
+
+  <div class="hero" style="padding-top:12px;padding-bottom:4px">
+    <h1 class="hero-title" style="font-size:42px">Bills</h1>
+    <p class="hero-meta" style="margin-top:4px">Amounts, due dates, autopay, variance · proofs in Activity</p>
+  </div>
+
+  <!-- due list -->
+  <div class="section" style="margin-top:8px">
+    <div class="marker"></div>
+    <p class="section-t">Due</p>
+    <div class="row" style="padding-top:6px;padding-bottom:6px">
+      <span class="glyph"><svg viewBox="0 0 24 24"><path d="M6 4h12v17l-2-1.4L14 21l-2-1.4L10 21l-2-1.4L6 21V4Z"/><path d="M9.5 8.5h5M9.5 12h5"/></svg></span>
+      <div class="row-main"><p class="row-t">Mobile</p><p class="row-s">Due October 8 · autopay on Amex ••1005</p></div>
+      <div class="row-r"><p class="amount">$84.00</p></div>
+    </div>
+    <div class="row" style="padding-top:6px;padding-bottom:6px">
+      <span class="glyph"><svg viewBox="0 0 24 24"><path d="M6 4h12v17l-2-1.4L14 21l-2-1.4L10 21l-2-1.4L6 21V4Z"/><path d="M9.5 8.5h5M9.5 12h5"/></svg></span>
+      <div class="row-main"><p class="row-t">Internet</p><p class="row-s" style="color:var(--amber-text)">Due September 24 · $12 above your recent average</p></div>
+      <div class="row-r"><p class="amount">$91.99</p></div>
+    </div>
+  </div>
+
+  <!-- variance flag + resolution path (scenario D) -->
+  <div class="section" style="margin-top:8px">
+    <div class="marker" style="background:var(--amber)"></div>
+    <p class="section-t">Resolved variance</p>
+    <div class="plate" style="margin-top:6px;padding:8px 16px">
+      <p class="row-t">Electricity · $96 adjustment removed</p>
+      <p class="row-s" style="margin-top:2px">Resolved September 3 · revised bill <span class="tnum">$182</span> paid from Amex ••1005</p>
+      <p style="margin:6px 0 0;font-size:12.5px;line-height:1.4;color:var(--graphite)">“The bill is <span class="tnum">$164</span> above your recent average. Most of the increase is a one-time adjustment. I can request an explanation before payment or pay it now and dispute the adjustment separately. I recommend requesting the explanation first.”</p>
+      <p style="margin:6px 0 0;font-size:13px;line-height:1.4"><b style="color:var(--moss-text)">Resolved.</b> <span style="color:var(--graphite)">The provider removed the <span class="tnum">$96</span> adjustment. Your revised bill is <span class="tnum">$182</span> and is due September 4.</span></p>
+      <p style="margin:6px 0 0;display:flex;gap:16px;align-items:center">
+        <a class="btn-link" href="#" style="min-height:32px;font-size:13px">Proof of payment</a>
+        <a class="btn-link graphite" href="#" style="min-height:32px;font-size:13px">Full record</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- proof-of-payment links -->
+  <div class="section" style="margin-top:8px;margin-bottom:0">
+    <div class="marker"></div>
+    <p class="section-t">Paid this quarter</p>
+    <div class="row" style="padding-top:6px;padding-bottom:6px">
+      <div class="row-main"><p class="row-t" style="font-weight:500">Electricity, revised</p><p class="row-s">$182.00 · Sep 3 · receipt in Activity</p></div>
+      <span class="glyph graphite sm"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></span>
+    </div>
+  </div>
+
+  <div class="spacer"></div>
+
+  <div class="dock" style="padding-bottom:20px">
+    <div class="dock-field" style="font-size:14px">Why is my electricity bill so high?</div>
+    <div class="dock-mic" aria-label="Speak a request"><span class="glyph white"><svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3Z"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18.5V21"/></svg></span></div>
+  </div>
+
+</div>
+<p class="frame-label">S-17d · Bills workspace — due list with autopay + variance flags, resolution proof (BB §11.7 copy verbatim), payment receipts · a variance never pays silently: contest first or pay and dispute separately, on the sheet</p>
+</div>
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

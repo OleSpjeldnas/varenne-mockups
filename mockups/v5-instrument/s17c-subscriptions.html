@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=393">
+<title>S-17c · Subscriptions workspace — Varenne (v5 Instrument)</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .ws{padding:8px 16px 12px;display:flex;flex-direction:column;gap:8px}
+  .wmod{border:1px solid var(--border);background:var(--surface)}
+  .wh{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:5px 12px;border-bottom:1px solid var(--hair)}
+  .srow{border-top:1px solid var(--hair)}
+  .srow:first-of-type{border-top:0}
+  .sr-h{display:flex;align-items:center;gap:10px;padding:7px 12px;min-height:42px}
+  .sr-h .st{font-size:13px;font-weight:600}
+  .sr-h .sp{font-size:12.5px;font-weight:600;margin-left:auto}
+  .sr-h .sd{font-size:11px;color:var(--graphite);width:74px;text-align:right}
+  .flag{display:flex;align-items:center;gap:6px;padding:4px 12px 6px 34px;font-size:11px;color:var(--amber);line-height:1.4}
+  .acts{display:flex;gap:6px;padding:0 12px 8px 34px}
+  .acts button{flex:1;min-height:36px;border:1px solid var(--border);background:var(--white);font-family:var(--sans);font-size:11px;font-weight:600;color:var(--ink)}
+  .usage{padding:7px 12px;font-size:11.5px;color:var(--graphite);line-height:1.5;border-top:1px solid var(--hair)}
+  .doc{border:1px solid var(--ink);background:var(--transactional-surface)}
+  .blk.x{padding:7px 16px}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="plate">V5 Instrument · S-17c · Subscriptions workspace · Wed Sep 16, 3:45 PM</div>
+  <div class="device">
+    <div class="island"></div>
+    <div class="statusbar"><span>9:41</span>
+      <div class="sicons">
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><rect x="0" y="7" width="2.5" height="4"/><rect x="4" y="5" width="2.5" height="6"/><rect x="8" y="3" width="2.5" height="8"/><rect x="12" y="1" width="2.5" height="10"/></svg>
+        <svg width="15" height="11" viewBox="0 0 15 11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"><path d="M1.5 4.4a9 9 0 0 1 12 0M4 7a5.5 5.5 0 0 1 7 0"/><rect x="6.3" y="9.1" width="2.4" height="1.9" fill="currentColor" stroke="none"/></svg>
+        <svg width="24" height="12" viewBox="0 0 24 12" fill="none" stroke="currentColor"><rect x=".5" y=".5" width="20" height="11" stroke-width="1"/><rect x="2" y="2" width="14" height="8" fill="currentColor" stroke="none"/><path d="M22 4v4" stroke-width="1.4"/></svg>
+      </div>
+    </div>
+
+    <div class="chassis">
+      <span class="id">Varenne <em>· Subscriptions</em></span>
+      <span class="datum">Sep 16 · 3:45 PM</span>
+    </div>
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 16px;border-bottom:1px solid var(--hair)">
+      <span class="chip chip-plain"><span class="led led-grove"></span>Permission level 2 · one-time</span>
+      <span class="chip chip-exception"><span class="led led-amber"></span>1 price increase pending</span>
+    </div>
+
+    <div class="content ws">
+
+      <!-- recurring-cost list -->
+      <div class="wmod">
+        <div class="wh"><span class="lg">Recurring costs</span><span class="lg"><span class="n">monthly total $68.47</span></span></div>
+
+        <div class="srow" style="border:1px solid color-mix(in srgb,var(--amber) 55%,var(--stone));border-width:1px 0 0 0">
+          <div class="sr-h">
+            <svg class="ic sm" style="color:var(--graphite)"><use href="#i-repeat"/></svg>
+            <span class="st">Paramount+</span>
+            <span class="sp">$22.99/mo</span>
+            <span class="sd">renews Sep 18</span>
+          </div>
+          <div class="flag"><i class="led led-amber"></i>Price rises to $29.99 on Sep 25 — a $7.00 increase, every month</div>
+          <div class="acts"><button>Cancel</button><button>Pause</button><button>Switch</button><button>Negotiate</button></div>
+        </div>
+
+        <div class="srow">
+          <div class="sr-h">
+            <svg class="ic sm" style="color:var(--graphite)"><use href="#i-repeat"/></svg>
+            <span class="st">NYT All Access</span>
+            <span class="sp" style="color:var(--graphite)">cancelled</span>
+            <span class="sd">ended Aug 30</span>
+          </div>
+        </div>
+        <div class="srow">
+          <div class="sr-h">
+            <svg class="ic sm" style="color:var(--graphite)"><use href="#i-repeat"/></svg>
+            <span class="st">Spotify Premium Family</span>
+            <span class="sp" style="color:var(--graphite)">cancelled</span>
+            <span class="sd">ended Aug 8</span>
+          </div>
+        </div>
+        <div class="srow">
+          <div class="sr-h">
+            <svg class="ic sm" style="color:var(--graphite)"><use href="#i-repeat"/></svg>
+            <span class="st">iCloud+ 2 TB</span>
+            <span class="sp">$9.99/mo</span>
+            <span class="sd">renews Oct 2</span>
+          </div>
+          <div class="acts"><button>Cancel</button><button>Pause</button><button>Switch</button><button>Negotiate</button></div>
+        </div>
+        <div class="srow">
+          <div class="sr-h">
+            <svg class="ic sm" style="color:var(--graphite)"><use href="#i-repeat"/></svg>
+            <span class="st">Adobe Photography</span>
+            <span class="sp">$19.99/mo</span>
+            <span class="sd">renews Oct 5</span>
+          </div>
+          <div class="acts"><button>Cancel</button><button>Pause</button><button>Switch</button><button>Negotiate</button></div>
+        </div>
+        <div class="usage">Estimated usage: Paramount+ last watched Aug 2 · iCloud+ near capacity · Adobe used weekly. Estimated-usage notes inform the recommendation, never the decision.</div>
+      </div>
+
+      <!-- inline authorization (C-05 anatomy, subscription cancellation) -->
+      <div class="doc">
+        <div class="wh" style="border-color:var(--hair)"><span class="lg">Authorization (C-05) · from the proactive card</span><span class="lg"><span class="n">no options screen</span></span></div>
+        <div class="c05-title" style="font-size:18px;padding:10px 16px 2px">Cancel Paramount+</div>
+        <div class="c05-outcome" style="padding-bottom:8px">Cancels at the end of the current billing period.</div>
+        <div class="blk x expo">
+          <div class="blk-lg">Maximum total</div>
+          <div class="blk-tx" style="font-size:15px;font-weight:700">$0 — no new spend authorized</div>
+        </div>
+        <div class="blk x">
+          <div class="blk-lg">Payment</div>
+          <div class="pay"><span class="cardart"></span><div class="pn">Amex Platinum ending 1005</div></div>
+        </div>
+        <div class="blk x">
+          <div class="blk-lg">Allowed without asking</div>
+          <div class="blk-tx"><ul><li>Nothing further without a new authorization</li></ul></div>
+        </div>
+        <div class="blk x">
+          <div class="blk-lg">Will ask before</div>
+          <div class="blk-tx"><ul><li>Any replacement subscription</li></ul></div>
+        </div>
+        <div class="blk x">
+          <div class="blk-lg">Duration</div>
+          <div class="blk-tx">One-time instruction. Stops future charges only. Access may continue through September 18. No replacement subscription will be created.</div>
+        </div>
+        <div class="blk x">
+          <div class="protect">
+            <svg class="ic sm" style="color:var(--graphite)"><use href="#i-check"/></svg>
+            <div class="tx">Protected purchase — covered up to the authorized total</div>
+            <span class="pl">[pending partner/legal]</span>
+          </div>
+        </div>
+        <div class="c05-actions" style="padding:8px 16px 12px">
+          <button class="btn btn-sec" style="flex:1">Keep it</button>
+          <button class="btn btn-pri" style="flex:1" aria-label="Cancel subscription: access continues through September 18, no further charges">Cancel subscription</button>
+        </div>
+      </div>
+
+      <div class="wmod">
+        <div class="wh"><span class="lg">Subscriptions ledger</span><span class="lg"><span class="n">filtered view of Activity</span></span></div>
+        <div class="usage" style="border-top:0">2 cancellations completed · every cancellation is verified: “Confirmed: no renewal charge posted.”</div>
+      </div>
+
+    </div>
+
+    <div class="dock">
+      <div class="cmdbar">
+        <span class="tick"></span>
+        <span class="ph">Cancel Paramount+ before it renews</span>
+        <span class="mic"><svg class="ic"><use href="#i-mic"/></svg></span>
+      </div>
+      <nav class="rail">
+        <a class="on"><svg class="ic"><use href="#i-home"/></svg><span class="rail-lb"><i class="rail-led"></i>Home</span></a>
+        <a><svg class="ic"><use href="#i-ledger"/></svg><span class="rail-lb"><i class="rail-led"></i>Activity</span></a>
+        <a><svg class="ic"><use href="#i-wallet"/></svg><span class="rail-lb"><i class="rail-led"></i>Wallet</span></a>
+      </nav>
+    </div>
+    <div class="homebar" style="bottom:6px"></div>
+  </div>
+</div>
+<svg class="defs" aria-hidden="true"><defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11.4 12 4.2l8 7.2M6.4 10.2V19.8H17.6V10.2"/></symbol>
+<symbol id="i-ledger" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h7"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3.5 7.5h17v11h-17zM15 13h5.5M3.5 7.5 15 4"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><path d="M9 4.5h6v8a3 3 0 0 1-6 0zM6 11.5a6 6 0 0 0 12 0M12 17.5V20M9 20h6"/></symbol>
+<symbol id="i-repeat" viewBox="0 0 24 24"><path d="M4.5 8h13l-3-3M19.5 16h-13l3 3"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5 9.5 17.5 19.5 6.5"/></symbol>
+</defs></svg>
+<script defer src="../../slideshow.js"></script></body>
+</html>

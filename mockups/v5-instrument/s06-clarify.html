@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=393">
+<title>S-06 · Clarification (C-02) — Varenne (v5 Instrument)</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .pref-h{display:flex;align-items:flex-start;gap:12px;padding:16px}
+  .pref-h .aw{font-size:17px;font-weight:700;line-height:1.3}
+  .pref-h .q{font-size:14px;color:var(--graphite);margin-top:4px}
+  .rawref{margin:0 16px 16px}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="plate">V5 Instrument · S-06 · Clarification (C-02 preference card) · Wed Aug 5, 2:32 PM</div>
+  <div class="device">
+    <div class="island"></div>
+    <div class="statusbar"><span>9:41</span>
+      <div class="sicons">
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><rect x="0" y="7" width="2.5" height="4"/><rect x="4" y="5" width="2.5" height="6"/><rect x="8" y="3" width="2.5" height="8"/><rect x="12" y="1" width="2.5" height="10"/></svg>
+        <svg width="15" height="11" viewBox="0 0 15 11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"><path d="M1.5 4.4a9 9 0 0 1 12 0M4 7a5.5 5.5 0 0 1 7 0"/><rect x="6.3" y="9.1" width="2.4" height="1.9" fill="currentColor" stroke="none"/></svg>
+        <svg width="24" height="12" viewBox="0 0 24 12" fill="none" stroke="currentColor"><rect x=".5" y=".5" width="20" height="11" stroke-width="1"/><rect x="2" y="2" width="14" height="8" fill="currentColor" stroke="none"/><path d="M22 4v4" stroke-width="1.4"/></svg>
+      </div>
+    </div>
+
+    <div class="chassis">
+      <span class="id">Varenne <em>· Concierge · One choice</em></span>
+      <span class="datum">Aug 5 · 2:32 PM</span>
+    </div>
+
+    <div class="content">
+      <div class="sec" style="margin-top:16px">
+        <div style="display:flex;align-items:center;gap:8px">
+          <i class="led led-ink"></i>
+          <span class="chip chip-clarify"><span class="led led-ink"></span>One choice before I continue</span>
+          <span class="lg" style="margin-left:auto"><span class="n">State 2 of 10</span></span>
+        </div>
+
+        <div class="mod" style="margin-top:12px">
+          <div class="pref-h">
+            <div style="flex:1">
+              <div class="aw">I can take care of that. Which direction feels right?</div>
+              <div class="q">This is the only question your answer changes.</div>
+            </div>
+            <svg class="ic" style="color:var(--graphite)"><use href="#i-basket"/></svg>
+          </div>
+          <div class="mod-b tight" style="border-top:1px solid var(--hair)">
+            <div class="opt-wrap">
+              <button class="opt" aria-label="Fish-forward: four dinners built around fish">
+                <span class="mark"></span>
+                <span style="flex:1"><span class="ot">Fish-forward</span><span class="os" style="display:block">Fish as the primary protein in three of four dinners</span></span>
+              </button>
+              <button class="opt sel" aria-label="Balanced: mixed proteins across the week">
+                <span class="mark"></span>
+                <span style="flex:1"><span class="ot">Balanced</span><span class="os" style="display:block">Mixed proteins — fish, chicken, one vegetarian night</span></span>
+                <span class="chip chip-prepared"><span class="led led-grove"></span>Selected</span>
+              </button>
+              <button class="opt" aria-label="Mostly vegetarian: three or more vegetarian dinners">
+                <span class="mark"></span>
+                <span style="flex:1"><span class="ot">Mostly vegetarian</span><span class="os" style="display:block">Three vegetarian nights, one fish night</span></span>
+              </button>
+            </div>
+          </div>
+          <div class="mod-b tight" style="border-top:1px solid var(--hair)">
+            <button class="btn btn-qui btn-blk" aria-label="You decide: choose for me using my known preferences">You decide — choose using my known preferences</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="sec">
+        <div class="sec-h"><span class="lg ink">Request under clarification</span></div>
+        <div class="rawref">
+          <div class="quote">“Buy groceries for four healthy dinners this week. Keep it around $120.”</div>
+          <div class="note" style="margin-top:8px">Interpreted as: four healthy dinners this week, around $120 · groceries · household of 2</div>
+        </div>
+        <div class="note" style="margin-top:8px">Selection advances immediately — no send step. Preference is remembered; this question will not be asked again for this request type.</div>
+      </div>
+    </div>
+
+    <div class="dock">
+      <div class="cmdbar">
+        <span class="tick"></span>
+        <span class="ph">Ask for anything — groceries, flights, bills, subscriptions</span>
+        <span class="mic"><svg class="ic"><use href="#i-mic"/></svg></span>
+      </div>
+      <nav class="rail">
+        <a class="on"><svg class="ic"><use href="#i-home"/></svg><span class="rail-lb"><i class="rail-led"></i>Home</span></a>
+        <a><svg class="ic"><use href="#i-ledger"/></svg><span class="rail-lb"><i class="rail-led"></i>Activity</span></a>
+        <a><svg class="ic"><use href="#i-wallet"/></svg><span class="rail-lb"><i class="rail-led"></i>Wallet</span></a>
+      </nav>
+    </div>
+    <div class="homebar" style="bottom:6px"></div>
+  </div>
+</div>
+<svg class="defs" aria-hidden="true"><defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11.4 12 4.2l8 7.2M6.4 10.2V19.8H17.6V10.2"/></symbol>
+<symbol id="i-ledger" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h7"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3.5 7.5h17v11h-17zM15 13h5.5M3.5 7.5 15 4"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><path d="M9 4.5h6v8a3 3 0 0 1-6 0zM6 11.5a6 6 0 0 0 12 0M12 17.5V20M9 20h6"/></symbol>
+<symbol id="i-basket" viewBox="0 0 24 24"><path d="M4 9h16l-2 10.5H6zM8.4 9 12 4.4 15.6 9M9.4 12.5v4M14.6 12.5v4"/></symbol>
+</defs></svg>
+<script defer src="../../slideshow.js"></script></body>
+</html>

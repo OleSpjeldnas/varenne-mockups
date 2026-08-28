@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-18 — Human handoff</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"><button class="side-link" style="padding:0;min-height:44px;background:none;border:0;font:inherit;color:var(--graphite)">‹ Record</button></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r">Handoff</span>
+      </div>
+      <div class="dbl"></div>
+    </header>
+
+    <main class="sheet" style="padding-top:18px">
+
+      <!-- the failure that opens the door: accountable, owns the next step -->
+      <section>
+        <p class="lbl" style="color:var(--brick)">Needs attention · Equinox membership</p>
+        <h1 class="doc-title" style="margin-top:10px;font-size:26px">I could not complete the cancellation.</h1>
+        <p class="lede" style="margin-top:12px;font-size:14px">The merchant requires a phone verification. I can call with you now or remind you tomorrow.</p>
+        <div class="btnrow" style="padding-top:14px">
+          <button class="btn btn--quiet" style="flex:1">Remind me tomorrow</button>
+          <button class="btn btn--pri" style="flex:1.5">Call with me now</button>
+        </div>
+      </section>
+
+      <!-- C-18, three states as sequential sections -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">The handoff</span></div>
+
+        <p class="lbl" style="padding-top:8px">I · Offered</p>
+        <div style="border-top:1px solid var(--border-strong);border-bottom:1px solid var(--border-strong);padding:14px 0;margin-top:8px">
+          <p style="font-family:var(--serif);font-size:19px;line-height:1.35;color:var(--ink)">I am bringing in a specialist. They will have the full context.</p>
+        </div>
+        <div class="kv"><span class="k">Context carried over</span><span class="dots"></span><span class="v">Request · mandate · timeline</span></div>
+        <div class="kv"><span class="k">You will retell</span><span class="dots"></span><span class="v">Nothing</span></div>
+
+        <p class="lbl" style="padding-top:16px">II · Connecting</p>
+        <div style="border:1px solid var(--border-strong);padding:14px 16px;margin-top:8px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline">
+            <p style="font-size:14px;font-weight:600">Equinox member services</p>
+            <span class="chip chip--graphite">Connecting</span>
+          </div>
+          <p class="small" style="padding-top:6px">Estimated wait under 2 minutes. You can leave this screen; the call stays connected to the record.</p>
+        </div>
+
+        <p class="lbl" style="padding-top:16px">III · Connected</p>
+        <div style="border:1px solid var(--border-strong);padding:14px 16px;margin-top:8px;background:var(--tint-moss)">
+          <div style="display:flex;justify-content:space-between;align-items:baseline">
+            <p style="font-size:14px;font-weight:600">Specialist, Equinox</p>
+            <span class="chip chip--moss">Connected</span>
+          </div>
+          <p class="small" style="padding-top:6px">They can see: your request of July 2, the attempted cancellation, and tomorrow's fallback reminder. The handoff is logged in your record.</p>
+        </div>
+      </section>
+
+      <section class="sec" style="margin-bottom:6px">
+        <p class="note">A person is a recourse, not an apology. The record — not you — carries the story across the boundary.</p>
+      </section>
+
+    </main>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

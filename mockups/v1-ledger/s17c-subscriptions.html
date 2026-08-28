@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-17c — Subscriptions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"><button class="side-link" style="padding:0;min-height:44px;background:none;border:0;font:inherit;color:var(--graphite)">‹ Home</button></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r">Section</span>
+      </div>
+      <div class="dbl"></div>
+    </header>
+
+    <main class="sheet" style="padding-top:18px">
+
+      <section>
+        <p class="lbl">Domain workspace · lens over the ledger</p>
+        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:8px">
+          <h1 class="doc-title" style="font-size:30px">Subscriptions</h1>
+          <span class="chip chip--grove">Level 2</span>
+        </div>
+      </section>
+
+      <!-- recurring-cost table with column heads -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">Recurring costs</span><span class="dt" style="font-size:11px;font-weight:500;color:var(--graphite);font-variant-numeric:tabular-nums">$61.96 / month</span></div>
+        <div class="cols" style="border-top:0;padding-top:0"><span class="c1">Service</span><span class="c2">Renews</span><span class="c3">Price</span></div>
+        <ul class="lines zebra" style="border-top:1px solid var(--border-strong)">
+          <li style="border-top:0;padding:10px 8px;display:flex;gap:10px;align-items:baseline"><span style="flex:1.6"><b>Paramount+</b><span class="sub">no use in 30 days · renews in 3 days</span></span><span style="flex:1;text-align:right;font-size:12px;color:var(--graphite)">Fri, Sep 18</span><span style="flex:.9;text-align:right;font-weight:600;font-variant-numeric:tabular-nums">$22.99</span></li>
+          <li style="padding:10px 8px;display:flex;gap:10px;align-items:baseline"><span style="flex:1.6"><b>Spotify Premium</b><span class="sub">used weekly</span></span><span style="flex:1;text-align:right;font-size:12px;color:var(--graphite)">Oct 2</span><span style="flex:.9;text-align:right;font-weight:600;font-variant-numeric:tabular-nums">$11.99</span></li>
+          <li style="padding:10px 8px;display:flex;gap:10px;align-items:baseline"><span style="flex:1.6"><b>NYT All Access</b><span class="sub">used daily</span></span><span style="flex:1;text-align:right;font-size:12px;color:var(--graphite)">Oct 1</span><span style="flex:.9;text-align:right;font-weight:600;font-variant-numeric:tabular-nums">$25.00</span></li>
+          <li style="padding:10px 8px;display:flex;gap:10px;align-items:baseline"><span style="flex:1.6"><b>iCloud+ 200 GB</b><span class="sub">storage in use</span></span><span style="flex:1;text-align:right;font-size:12px;color:var(--graphite)">Sep 28</span><span style="flex:.9;text-align:right;font-weight:600;font-variant-numeric:tabular-nums">$2.99</span></li>
+        </ul>
+        <p class="small" style="padding-top:10px">Estimated use: two of four services show no activity in 30 days. Netflix Standard was cancelled Aug 30; Audible, Jul 12 — both verified stopped.</p>
+      </section>
+
+      <!-- per-row actions, flowing into the standard grammar -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">On any line</span></div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;padding-top:2px">
+          <span class="chip chip--ink">Cancel</span>
+          <span class="chip chip--ink">Pause</span>
+          <span class="chip chip--ink">Switch plan</span>
+          <span class="chip chip--ink">Negotiate</span>
+        </div>
+        <p class="small" style="padding-top:8px">Each action ends at the same signature: one authorization, one receipt, one line in the ledger.</p>
+      </section>
+
+      <!-- the proactive origin (scenario C), and its authorization -->
+      <section class="sec">
+        <div class="sec-head sec-head--warn"><span class="t">Flagged for Friday</span></div>
+        <p class="pull" style="padding:6px 0 10px">You appear to pay $22.99 each month for Paramount+. It renews Friday. Cancel it?</p>
+      </section>
+
+      <section class="sec">
+        <p class="lbl">The signature · Cancel Paramount+</p>
+        <div style="background:var(--transactional-surface);border-top:2px solid var(--ink);margin-top:8px;padding:0 16px 14px">
+          <h1 class="auth-title" style="padding-top:14px;font-size:24px">Cancel Paramount+</h1>
+          <p class="auth-outcome">Access may continue through September 18.</p>
+          <div class="auth-total" style="padding:10px 0"><span class="cap-lbl">Maximum<br>total</span><span class="amt" style="font-size:26px">$0</span></div>
+          <p class="small" style="padding-top:8px">No new charges are authorized. Nothing is bought.</p>
+          <div class="blk" style="border-top:1px solid var(--border);margin-top:10px">
+            <div class="bl"><span class="lbl">Payment</span></div>
+            <div class="bv"><p class="val">No charge — cancellation only</p></div>
+          </div>
+          <div class="blk">
+            <div class="bl"><span class="lbl">Allowed<br>without asking</span></div>
+            <div class="bv"><ul class="lines"><li>Cancellation before Friday's renewal</li></ul></div>
+          </div>
+          <div class="auth-sep"></div>
+          <div class="blk" style="border-top:0">
+            <div class="bl"><span class="lbl">Will ask<br>before</span></div>
+            <div class="bv"><ul class="lines"><li>Any new charge, or a replacement subscription</li></ul></div>
+          </div>
+          <div class="blk">
+            <div class="bl"><span class="lbl">Duration</span></div>
+            <div class="bv"><p class="val">One-time authorization. Effective immediately.</p></div>
+          </div>
+          <div class="blk">
+            <div class="bl"><span class="lbl">Protection</span></div>
+            <div class="bv"><p class="val">Protected purchase — covered up to the authorized total <span class="legal-mark">[pending partner/legal]</span></p></div>
+          </div>
+          <div class="auth-actions" style="padding-bottom:4px">
+            <button class="btn btn--sec" style="flex:1">Keep it</button>
+            <button class="btn btn--pri" style="flex:1.8" aria-label="Cancel subscription: no new charges authorized">Cancel subscription</button>
+          </div>
+        </div>
+        <p class="small" style="padding-top:10px">Completion, once signed: <b>Cancelled.</b> Access continues through September 18. No further charges are scheduled. On the 19th, I verify no renewal charge posted.</p>
+      </section>
+
+    </main>
+
+    <div class="dock">
+      <div class="dock-in">
+        <div class="inputline"><span class="txt" style="color:var(--graphite)">Review or cancel a subscription…</span></div>
+        <button class="iconbtn" aria-label="Speak a request"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></button>
+      </div>
+    </div>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

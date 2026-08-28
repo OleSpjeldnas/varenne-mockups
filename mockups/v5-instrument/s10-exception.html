@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=393">
+<title>S-10 · Exception (C-07) — Varenne (v5 Instrument)</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .xrow{position:absolute;top:6px;right:6px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:var(--graphite)}
+  .sheet.exc{border-color:color-mix(in srgb, var(--amber) 60%, var(--ink))}
+  .exc-title{padding:12px 16px 2px;font-size:20px;font-weight:700;letter-spacing:-.01em;line-height:1.2;color:var(--ink)}
+  .exc-sub{padding:2px 16px 12px;font-size:13px;color:var(--graphite);line-height:1.5}
+  .mandate-line{display:flex;align-items:center;gap:8px;padding:10px 16px;border-top:1px solid var(--hair);background:var(--tint-moss);color:var(--moss);font-size:12px;font-weight:600}
+  .behind{opacity:.55}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="plate">V5 Instrument · S-10 · Exception sheet (C-07) · within mandate · Wed Aug 5, 3:41 PM</div>
+  <div class="device">
+    <div class="island"></div>
+    <div class="statusbar"><span>9:41</span>
+      <div class="sicons">
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><rect x="0" y="7" width="2.5" height="4"/><rect x="4" y="5" width="2.5" height="6"/><rect x="8" y="3" width="2.5" height="8"/><rect x="12" y="1" width="2.5" height="10"/></svg>
+        <svg width="15" height="11" viewBox="0 0 15 11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"><path d="M1.5 4.4a9 9 0 0 1 12 0M4 7a5.5 5.5 0 0 1 7 0"/><rect x="6.3" y="9.1" width="2.4" height="1.9" fill="currentColor" stroke="none"/></svg>
+        <svg width="24" height="12" viewBox="0 0 24 12" fill="none" stroke="currentColor"><rect x=".5" y=".5" width="20" height="11" stroke-width="1"/><rect x="2" y="2" width="14" height="8" fill="currentColor" stroke="none"/><path d="M22 4v4" stroke-width="1.4"/></svg>
+      </div>
+    </div>
+
+    <div class="modal behind" aria-hidden="true">
+      <div style="padding:20px 16px">
+        <span class="lg ink">Varenne · Home</span>
+        <div class="note" style="margin-top:12px">Grocery order in handling · exception raised at 3:41 PM · warning haptic on arrival</div>
+      </div>
+    </div>
+
+    <div class="sheet exc" role="dialog" aria-label="I need your input on one change">
+      <div class="xrow"><svg class="ic"><use href="#i-x"/></svg></div>
+      <div class="sh-grab"><span></span></div>
+
+      <div style="display:flex;align-items:center;gap:8px;padding:6px 16px 0">
+        <i class="led led-amber"></i><span class="lg" style="color:var(--amber)">Exception · needs your input</span>
+        <span class="lg" style="margin-left:auto"><span class="n">Groceries</span></span>
+      </div>
+      <div class="exc-title">I need your input on one change.</div>
+      <div class="exc-sub">Salmon is unavailable.</div>
+
+      <div style="padding:0 16px 12px">
+        <div class="opt-wrap">
+          <button class="opt recommended" aria-label="Substitute cod, same price, stays within your $120 limit">
+            <span class="mark"></span>
+            <span style="flex:1"><span class="ot">Cod, same price</span> <span class="rec-flag" style="margin-left:6px">Recommended</span><span class="os" style="display:block">Closest to your usual fish-forward preference</span></span>
+            <span class="delta">±$0</span>
+          </button>
+          <button class="opt" aria-label="Substitute chicken, saves 14 dollars, stays within your $120 limit">
+            <span class="mark"></span>
+            <span style="flex:1"><span class="ot">Chicken, save $14</span><span class="os" style="display:block">Adjusts two of four dinners</span></span>
+            <span class="delta" style="color:var(--moss)">−$14</span>
+          </button>
+          <button class="opt" aria-label="Keep looking for another option">
+            <span class="mark"></span>
+            <span style="flex:1"><span class="ot" style="font-weight:500">Choose another option</span><span class="os" style="display:block">I keep looking and come back only if something changes</span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mandate-line">
+        <svg class="ic xs"><use href="#i-check"/></svg>
+        Either choice stays within your $120 limit
+      </div>
+      <div style="padding:8px 16px 14px" class="note">Your decision resumes handling immediately. No new authorization is needed.</div>
+    </div>
+    <div class="homebar" style="opacity:.35"></div>
+  </div>
+</div>
+<svg class="defs" aria-hidden="true"><defs>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M5.5 5.5 18.5 18.5M18.5 5.5 5.5 18.5"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5 9.5 17.5 19.5 6.5"/></symbol>
+</defs></svg>
+<script defer src="../../slideshow.js"></script></body>
+</html>

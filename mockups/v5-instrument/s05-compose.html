@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=393">
+<title>S-05 · Concierge entry — Varenne (v5 Instrument)</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .compose{margin:16px;display:flex;border:1px solid var(--ink);background:var(--white)}
+  .compose .tick{width:3px;background:var(--grove);flex:none}
+  .compose .field{flex:1;padding:12px;font-size:15px;line-height:1.5;color:var(--ink)}
+  .compose .caret{display:inline-block;width:1.5px;height:18px;background:var(--ink);vertical-align:-3px;margin-left:1px}
+  .compose .mic{width:48px;display:flex;align-items:center;justify-content:center;color:var(--graphite)}
+  .seq{display:flex;align-items:center;gap:8px;padding:12px 16px 0}
+  .seq .st{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:600;color:var(--graphite)}
+  .seq .st.cur{color:var(--ink)}
+  .ack{margin:20px 16px 0;border:1px solid var(--border);background:var(--white)}
+  .ack-h{display:flex;align-items:center;gap:8px;padding:12px;border-bottom:1px solid var(--hair)}
+  .ack-h .aw{font-size:16px;font-weight:700}
+  .rot{margin-top:16px;padding:0 16px}
+  .rot .rr{display:flex;align-items:baseline;gap:8px;padding:3px 0}
+  .rot .rr .rn{font-size:11px;font-weight:700;color:var(--graphite);width:18px}
+  .rot .rr .rt{font-size:12px;color:var(--graphite)}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="plate">V5 Instrument · S-05 · Concierge entry + composition (C-01 submitted) · Wed Aug 5, 2:31 PM</div>
+  <div class="device">
+    <div class="island"></div>
+    <div class="statusbar"><span>9:41</span>
+      <div class="sicons">
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><rect x="0" y="7" width="2.5" height="4"/><rect x="4" y="5" width="2.5" height="6"/><rect x="8" y="3" width="2.5" height="8"/><rect x="12" y="1" width="2.5" height="10"/></svg>
+        <svg width="15" height="11" viewBox="0 0 15 11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"><path d="M1.5 4.4a9 9 0 0 1 12 0M4 7a5.5 5.5 0 0 1 7 0"/><rect x="6.3" y="9.1" width="2.4" height="1.9" fill="currentColor" stroke="none"/></svg>
+        <svg width="24" height="12" viewBox="0 0 24 12" fill="none" stroke="currentColor"><rect x=".5" y=".5" width="20" height="11" stroke-width="1"/><rect x="2" y="2" width="14" height="8" fill="currentColor" stroke="none"/><path d="M22 4v4" stroke-width="1.4"/></svg>
+      </div>
+    </div>
+
+    <div class="chassis">
+      <span class="id">Varenne <em>· Concierge</em></span>
+      <span class="datum">Aug 5 · 2:31 PM</span>
+    </div>
+
+    <div class="seq">
+      <span class="st"><i class="led led-grove"></i>Composing</span>
+      <svg class="ic xs" style="color:var(--stone)"><use href="#i-chev"/></svg>
+      <span class="st"><i class="led led-grove"></i>Submitted</span>
+      <svg class="ic xs" style="color:var(--stone)"><use href="#i-chev"/></svg>
+      <span class="st cur"><i class="led led-ink"></i>Understanding</span>
+      <svg class="ic xs" style="color:var(--stone)"><use href="#i-chev"/></svg>
+      <span class="st">Prepare</span>
+    </div>
+
+    <div class="content">
+      <div class="compose">
+        <span class="tick"></span>
+        <div class="field">Buy groceries for four healthy dinners this week. Keep it around $120.<span class="caret"></span></div>
+        <span class="mic"><svg class="ic"><use href="#i-mic"/></svg></span>
+      </div>
+
+      <div class="ack">
+        <div class="ack-h">
+          <i class="led led-grove"></i>
+          <span class="aw">I can take care of that.</span>
+          <span class="chip chip-prepared" style="margin-left:auto"><span class="led led-grove"></span>Ready to prepare</span>
+        </div>
+        <div class="mod-b">
+          <dl class="kv">
+            <dt>Your words</dt>
+            <dd><div class="quote">“Buy groceries for four healthy dinners this week. Keep it around $120.”</div></dd>
+            <dt>Interpreted as</dt>
+            <dd><b>Four healthy dinners this week, around $120</b></dd>
+            <dt>Domain</dt>
+            <dd>Groceries · household of 2</dd>
+            <dt>Next</dt>
+            <dd>One choice, then the plan for your approval</dd>
+          </dl>
+        </div>
+      </div>
+
+      <div class="rot">
+        <div class="lg" style="margin-bottom:6px">Placeholder rotation (C-01 idle)</div>
+        <div class="rr"><span class="rn">01</span><span class="rt">Plan groceries for four dinners this week</span></div>
+        <div class="rr"><span class="rn">02</span><span class="rt">Get me to Zurich by Friday morning</span></div>
+        <div class="rr"><span class="rn">03</span><span class="rt">Cancel Paramount+ before it renews</span></div>
+        <div class="rr"><span class="rn">04</span><span class="rt">Pay the electricity bill</span></div>
+      </div>
+    </div>
+
+    <div class="dock">
+      <div class="cmdbar focused">
+        <span class="tick"></span>
+        <span class="ph"><b>Buy groceries for four healthy dinners…</b></span>
+        <span class="mic"><svg class="ic"><use href="#i-mic"/></svg></span>
+      </div>
+      <nav class="rail">
+        <a class="on"><svg class="ic"><use href="#i-home"/></svg><span class="rail-lb"><i class="rail-led"></i>Home</span></a>
+        <a><svg class="ic"><use href="#i-ledger"/></svg><span class="rail-lb"><i class="rail-led"></i>Activity</span></a>
+        <a><svg class="ic"><use href="#i-wallet"/></svg><span class="rail-lb"><i class="rail-led"></i>Wallet</span></a>
+      </nav>
+    </div>
+    <div class="homebar" style="bottom:6px"></div>
+  </div>
+</div>
+<svg class="defs" aria-hidden="true"><defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11.4 12 4.2l8 7.2M6.4 10.2V19.8H17.6V10.2"/></symbol>
+<symbol id="i-ledger" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h7"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3.5 7.5h17v11h-17zM15 13h5.5M3.5 7.5 15 4"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><path d="M9 4.5h6v8a3 3 0 0 1-6 0zM6 11.5a6 6 0 0 0 12 0M12 17.5V20M9 20h6"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 5.5 15.5 12 9 18.5"/></symbol>
+</defs></svg>
+<script defer src="../../slideshow.js"></script></body>
+</html>

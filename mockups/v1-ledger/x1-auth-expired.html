@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>X-1 — Authorization expired</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"><button class="side-link" style="padding:0;min-height:44px;background:none;border:0;font:inherit;color:var(--graphite)">‹ Activity</button></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r">Record</span>
+      </div>
+      <div class="dbl dbl--thin"></div>
+    </header>
+
+    <main class="sheet" style="padding-top:22px">
+
+      <section>
+        <p class="lbl">Status · expired 11:59 PM, September 15</p>
+        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:10px">
+          <h1 class="doc-title" style="font-size:27px">Authorization expired.</h1>
+          <span class="chip chip--stone">Authorization expired</span>
+        </div>
+      </section>
+
+      <!-- the line that answers the money question outright -->
+      <section class="sec">
+        <div style="border-top:2px solid var(--graphite);border-bottom:1px solid var(--border-strong);padding:16px 0">
+          <p style="font-family:var(--serif);font-size:21px;line-height:1.35;color:var(--ink)">Nothing was purchased.</p>
+          <p class="lede lede--mut" style="font-size:14px;margin-top:8px">You returned after the one-time mandate had lapsed. The order was never placed, and the cap was never touched.</p>
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="sec-head"><span class="t">The mandate, closed</span></div>
+        <div class="kv" style="border-top:0"><span class="k">Requested</span><span class="dots"></span><span class="v">Four balanced dinners</span></div>
+        <div class="kv"><span class="k">Maximum total</span><span class="dots"></span><span class="v">$120 · never drawn</span></div>
+        <div class="kv"><span class="k">Signed</span><span class="dots"></span><span class="v">Sep 15, 2:18 PM, Face ID</span></div>
+        <div class="kv"><span class="k">Expired</span><span class="dots"></span><span class="v">Sep 15, 11:59 PM</span></div>
+        <div class="kv"><span class="k">Spent</span><span class="dots"></span><span class="v"><b>$0.00</b></span></div>
+      </section>
+
+      <!-- one-tap prepared next step -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">Prepared next step</span></div>
+        <p class="note">The plan is still on file. Preparing again re-renders today's prices into a fresh authorization — the old signature never returns.</p>
+        <button class="btn btn--pri btn--block">Prepare again</button>
+        <button class="btn btn--ter btn--block">Close the request</button>
+      </section>
+
+    </main>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

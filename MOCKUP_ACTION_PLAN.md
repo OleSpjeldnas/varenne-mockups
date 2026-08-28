@@ -1,6 +1,7 @@
 # Mockup production plan — [Brand] iOS app
 
-**Version:** 1.0 · **Status:** Ready to execute
+**Version:** 2.0 · **Status:** Ready to execute
+**Changelog:** 1.0 shipped five collections that converged to near-identical results — the 1.0 hard-rules block locked layout, geometry, and type weighting, and the rubric punished deviation. 2.0 replaces it with a **fixed core** (product + brand contract) and a **divergence mandate**: everything visual is free, each collection must be a distinct UX/UI approach. Round 1 remains recoverable in git history (commit 3a18abb).
 **Inputs:** `PRD_Private_Concierge_App.md` (the PRD) · `Brand_and_Positioning_Book.md` (the BB)
 **Executor:** an orchestrator agent in this repo (pi harness). The orchestrator **never authors mockups itself** — it prepares briefs, launches skilled subagents, routes review reports, and ships. All mockup authoring and all reviewing happens in subagents (§5–§7).
 
@@ -8,22 +9,22 @@
 
 ## 1. Deliverable (definition of done)
 
-Five independent collections of high-fidelity iOS mockups, each a **different variation that satisfies the brand book's hard rules**, and each containing **every screen defined by the PRD**:
+Five independent collections of high-fidelity iOS mockups, each a **genuinely different design approach** — different layout architecture, information density, hierarchy, presentation of flows, and vibe — while every one carries the full product contract. Each contains **every screen defined by the PRD**:
 
 ```
 mockups/
 ├── BRIEF.md                  # shared brief written by orchestrator (Phase 0)
 ├── ai-slop-checklist.md      # distilled from impeccable.style/designing (Phase 0)
-├── v1-modern-house/          # variation 1  (BB §13.5 Route A)
-├── v2-quiet-host/            # variation 2  (BB §13.5 Route B)
-├── v3-cultural-concierge/    # variation 3  (BB §13.5 Route C)
-├── v4-the-document/          # variation 4  (Route A identity × Route B atmosphere — BB's recommended synthesis)
-├── v5-considered-object/     # variation 5  (Route B atmosphere × Route C confidence)
+├── v1-ledger/                # variation 1 — document/broadsheet, list-first, no cards
+├── v2-atelier/               # variation 2 — soft premium object, single-focus screens
+├── v3-poster/                # variation 3 — editorial poster energy, hero-first
+├── v4-correspondence/        # variation 4 — human correspondence, note/letter metaphor
+├── v5-instrument/            # variation 5 — precision instrument, dense and tabular
 ├── reviews/                  # one review report per collection
 └── INDEX.md                  # final comparison index written by orchestrator
 ```
 
-**Format:** static HTML/CSS mockups, one file per screen artifact, each rendering a fixed 393 × 852 pt iPhone 15/16 Pro canvas (light mode only), self-contained (shared `tokens.css` per collection allowed, no JS frameworks, no external dependencies except Google Fonts `Instrument Sans` + `Instrument Serif` with system-font fallback stacks). Deterministic: copy and data fixed by the PRD/BB, no lorem ipsum, no placeholder API data. An `index.html` per collection links every artifact; a `NOTES.md` documents the variation's type/color/spacing decisions, motion and haptic intent (BB §7.14–7.15), and photography art direction.
+**Format:** static HTML/CSS mockups, one file per screen artifact, each rendering a fixed 393 × 852 pt iPhone 15/16 Pro canvas (light mode only), self-contained (shared `tokens.css` per collection allowed, no JS frameworks, no external dependencies except Google Fonts `Instrument Sans` + `Instrument Serif` with system-font fallback stacks). Deterministic: copy and data fixed by the PRD/BB, no lorem ipsum, no placeholder API data. An `index.html` per collection links every artifact; a `NOTES.md` documents the approach's UX/UI/vibe decisions (what is structurally different from a generic rendering of the PRD), motion and haptic intent (BB §7.14–7.15), and photography art direction.
 
 Every collection passes the review gate in §7 at least once before shipping. No BLOCKER/MAJOR findings may remain.
 
@@ -60,19 +61,35 @@ pi install git:github.com/vermont42/iOS-Design-Agent-Skill
 
 ---
 
-## 3. The five variations
+## 3. Fixed core and the five approaches
 
-All five share the BB §7 hard rules — palette tokens (BB §7.5), 8-pt grid, card padding 20–24, section spacing 32–48, radius 14–20, hairline borders, shadows only on modal layers, Instrument Sans primary / Instrument Serif editorial-only / SF Pro in native controls, line icons with no sparkles, transactional mode on White, completion restraint. The variations differ only in the dimensions BB §13.5 explicitly leaves open:
+### 3.1 Fixed core (product + brand contract — violations are blockers)
 
-| ID | Name | Direction (BB §13.5) | Emphasis differentiators |
-|---|---|---|---|
-| v1 | Modern house | Route A | Serif-led identity moments (masthead, section openers, onboarding), Porcelain/Ink forward, editorial still-life photography, maximum restraint, The Row alignment |
-| v2 | Quiet host | Route B | Sans-led, Deep Grove + warm neutrals dominant, intimate residential imagery, softest surface separation, Aman alignment |
-| v3 | Cultural concierge | Route C | Bolder sans scale/weight contrast, Oxblood editorial moments, more surprising composition and cropping, campaign energy, Jacquemus alignment |
-| v4 | The document | A × B synthesis (BB's recommended final direction) | Route A editorial identity + Route B product atmosphere: serif titles, sans everything else, quietest transactional surfaces, document-like authority |
-| v5 | Considered object | B × C synthesis | Route B atmosphere + Route C confidence: sans-led with one confident typographic gesture per surface, warmer photography direction, slightly larger radius end of the allowed range |
+1. **Content:** every screen carries every PRD-required element and state; PRD-specified orderings (e.g. Home §7.2 order 1–5) are product logic and stay. Copy-verbatim map in BRIEF §6 stays verbatim.
+2. **Invariants:** C-05 nine blocks (structurally identical at every reuse within a collection), one primary action per screen, no chat-transcript primary surface, no progress theater/narration, no celebration, status = label + color, lifecycle labels/colors per PRD §5.
+3. **Accessibility:** contrast pairs, 44-pt targets on C-05/C-07 actions, Dynamic Type feasibility, VoiceOver-style outcome labels.
+4. **Canvas/format:** 393 × 852 pt, light mode, static HTML/CSS, no JS, no network images, deterministic seed data.
+5. **Type system:** Instrument Sans + Instrument Serif only (plus SF Pro in native controls); tabular figures for money/dates/times; sentence case. Serif may be weighted per approach but never on dense transactional data surfaces (BB §7.7's readability intent).
+6. **Color:** BB §7.5 hexes are the only source colors; tints/shades must be derived from them via `color-mix()` with Porcelain/White/Ink. No gradients, no gold, no pure black, no glassmorphism/blur, shadows only on true modal layers.
+7. **Iconography:** line icons, single stroke family, no sparkles/AI iconography.
 
-v4 is the recommended candidate; treat it as first among equals, not as a shortcut to skip the others — the five exist to be compared.
+### 3.2 Freed (the divergence mandate — using these is required, not optional)
+
+Layout architecture and composition · information density · card usage (all-cards, no-cards/rules, mixed) · radius (0–24) · padding/spacing scale (8-pt grid remains the rhythm floor) · type scale and serif weighting within §3.1.5 · color dominance (which BB colors lead; light mode overall but tinted surfaces allowed) · navigation presentation (tab bar, dock, rail — Home/Activity/Wallet reachability per PRD §6) · sheet vs page vs inline presentation of flows including C-05 · photography placeholder treatment (tonal block, duotone shapes, swatch grid, pattern — each approach defines its own) · motion/haptic intent.
+
+**Litmus test:** if two collections' Home screens could be mistaken for each other at a glance, the round has failed.
+
+### 3.3 The five approaches
+
+| ID | Name | UX/UI approach | Vibe (alignment) |
+|---|---|---|---|---
+| v1 | `v1-ledger/` | **The Ledger** — no cards at all: hairline rules, baseline columns, dense tabular rows, serif mastheads and display numerals, flows presented inline as document sections, not sheets | Fine newspaper / annual report (The Economist × The Row) |
+| v2 | `v2-atelier/` | **The Atelier** — single-focus screens: one hero card or object per view, generous whitespace, largest radius + softest surfaces, big touch targets, progressive disclosure, fewest visible elements | Premium wellness object (Aman × Calm) |
+| v3 | `v3-poster/` | **The Poster** — hero-first editorial composition: one dominant typographic or tonal-image moment per screen, bold scale contrast, Oxblood structural accents, daring crops, static editorial spreads | Gallery campaign (Jacquemus × museum signage) |
+| v4 | `v4-correspondence/` | **The Correspondence** — note/letter metaphor: each update is a dated note from the concierge, serif salutations, generous reading measure, postmark/stamp iconography, telegraphic low density. Explicitly NOT chat: no bubbles, no transcript, no threading UI | Personal stationery / grand-hotel correspondence |
+| v5 | `v5-instrument/` | **The Instrument** — precision tool: compact dense grid, small-caps labels, hairline data tables, functional status color system, everything scannable one tap deep, tightest spacing | Swiss modernist instrument panel (Braun × Dieter Rams) |
+
+All five keep BB voice (§6) and the BB §13.5 routes as *atmospheric reference only* — no collection is "the Route A mockup"; each is its own approach.
 
 ---
 
@@ -133,11 +150,11 @@ Subagents never spawn further subagents; children receive only their lane. Workt
 ```js
 // Phase A + B + C, wave form
 const lanes = [
-  ['v1-modern-house',     'Route A "modern house": serif-led identity, Porcelain/Ink forward, editorial still-life, maximum restraint'],
-  ['v2-quiet-host',       'Route B "quiet host": sans-led, Deep Grove + warm neutrals, intimate residential imagery, softest surfaces'],
-  ['v3-cultural-concierge','Route C "cultural concierge": bolder sans contrast, Oxblood editorial moments, surprising composition, campaign energy'],
-  ['v4-the-document',     'Route A×B synthesis: serif titles + sans body, quietest transactional surfaces, document-like authority (BB-recommended)'],
-  ['v5-considered-object','Route B×C synthesis: sans-led with one confident typographic gesture per surface, warmer photography, larger radius end'],
+  ['v1-ledger',          'The Ledger: document/broadsheet — no cards, hairline rules, dense tabular rows, serif mastheads + display numerals, flows inline as document sections (fine newspaper / annual report)'],
+  ['v2-atelier',         'The Atelier: soft premium object — single-focus screens, one hero card per view, generous whitespace, largest radius + softest surfaces, progressive disclosure (Aman × Calm)'],
+  ['v3-poster',          'The Poster: hero-first editorial — one dominant typographic or tonal-image moment per screen, bold scale contrast, Oxblood structural accents, daring crops, editorial spreads (Jacquemus × museum signage)'],
+  ['v4-correspondence',  'The Correspondence: note/letter metaphor — dated notes from the concierge, serif salutations, generous reading measure, postmark/stamp iconography, telegraphic low density; NOT chat, no bubbles/transcript (personal stationery / grand-hotel correspondence)'],
+  ['v5-instrument',      'The Instrument: precision tool — compact dense grid, small-caps labels, hairline data tables, functional status colors, everything scannable one tap deep (Swiss modernist / Braun)'],
 ];
 const design = await runs.all(lanes.map(([dir, variation]) => ({
   key: `design-${dir}`, agent: 'worker', context: 'fresh',
@@ -171,37 +188,46 @@ Read first, completely, before designing anything:
 4. mockups/ai-slop-checklist.md — read it and design against it.
 5. The iOS design skill (already loaded) — apply it for iOS platform craft.
 
-Your variation: {{VARIATION}}
+Your approach: {{VARIATION}}
 Your output directory: mockups/{{DIR}}/ — write ONLY there.
+
+This is round 2. Round 1 shipped five near-identical collections because designers treated the
+brand rules as a template. They are not a template. Everything visual is yours to decide
+(plan §3.2); the fixed core (plan §3.1) is the only contract. Commit to your approach on every
+screen — if your Home could be mistaken for another collection's Home, you have failed.
+
+Fixed core (violations are review blockers):
+- Content: every PRD-required element/state per screen; PRD-specified orderings stay (Home §7.2
+  order 1–5 etc.); copy-verbatim map in BRIEF §6 stays verbatim.
+- Invariants: authorization sheet (S-08) carries PRD §7.5's nine blocks, structurally identical
+  at every reuse within your collection (travel/subscriptions/bills sheets, C-17); one primary
+  action per screen; no chat-transcript primary surface; no progress bars or narration in
+  Handling; no celebration/confetti/sparkles; status is label + color, never color alone;
+  lifecycle labels/colors per PRD §5.
+- Accessibility (PRD §12): 44-pt targets on all C-05/C-07 actions, contrast pairs, Dynamic Type
+  at large sizes must not truncate or clip (overflow:hidden on required content is a blocker).
+- Format: 393 × 852 pt canvas, light mode, static HTML/CSS, no JS, no network images;
+  deterministic demo seed (PRD §9.1) — Alex Morgan, Amex Platinum ending 1005.
+- Type: Instrument Sans + Instrument Serif only; tabular figures for money/dates/times;
+  sentence case; serif never on dense transactional data surfaces.
+- Color: BB §7.5 hexes only as source colors; derived tints via color-mix() with Porcelain/
+  White/Ink allowed; no gradients, no gold, no pure black, no glassmorphism/blur; shadows only
+  on true modal layers.
+- Icons: line icons, one stroke family; photography placeholders per your own art direction.
+
+Freed — decide these from your approach, not from habit: layout architecture, density, card
+usage (including none), radius, spacing scale (8-pt grid as rhythm floor), type scale, serif
+weighting, color dominance, navigation presentation, sheet vs page vs inline for C-05 and all
+flows, photography placeholder treatment, motion/haptic intent.
 
 Produce every artifact in the BRIEF.md inventory table (S-01a…X-6, components.html,
 index.html, NOTES.md), following the canonical file names. 36 design artifacts, no fewer.
+Document your approach's UX/UI/vibe decisions in NOTES.md: what is structurally different
+from a generic rendering of the PRD, per §3.2 dimension.
 
-Hard rules (violations are review blockers):
-- Palette: only BB §7.5 hex values via tokens; no gradients, no gold, no pure black, no
-  glassmorphism/blur, shadows only on true modal layers (the C-05 sheet is one).
-- Type: Instrument Sans primary; Instrument Serif ONLY where BB §7.7 permits editorial
-  serif (onboarding screen 1 masthead and equivalent editorial identity moments your
-  variation defines in NOTES.md — never on transactional surfaces); tabular figures for
-  all money/dates/times; sentence case everywhere.
-- Geometry: 8-pt grid, card padding 20–24, section spacing 32–48, radius 14–20,
-  hairline borders.
-- The authorization sheet (S-08) follows PRD §7.5's nine blocks exactly, on White, full
-  mandate readable without scrolling, and is structurally identical wherever C-05 is
-  reused (travel/subscriptions/bills sheets inside those flows, grant ceremony C-17).
-- One primary action per screen; no progress bars or narration in Handling; no
-  celebration/confetti/sparkles anywhere; status is label + color, never color alone.
-- Copy: use PRD/BB quoted copy verbatim where quoted; write any remaining copy in BB §6
-  voice. Keep the [pending partner/legal] marker on protection lines.
-- Accessibility (PRD §12): 44-pt targets on all C-05/C-07 actions, contrast pairs meet
-  standards, every status chip pairs label + color, Dynamic Type at large sizes must not
-  truncate authorization blocks 3/5/6/7.
-- Data: deterministic, from the demo seed (PRD §9.1) — Alex Morgan, Amex Platinum
-  ending 1005, the seeded history and connections.
-
-Workflow: build in PRD §14.3's order — tokens + type + C-05 sheet first, then lifecycle
+Workflow: build in PRD §14.3's order — tokens + type + C-05 presentation first, then lifecycle
 states, then Activity/Wallet, then domains, notifications, edge states, components sheet.
-Self-check against BRIEF.md's inventory, the slop checklist, and the hard rules above
+Self-check against BRIEF.md's inventory, the slop checklist, and the fixed core above
 before finishing; fix what you find. Complete MANIFEST.md with every row checked.
 
 You have no subagents and no budgets; when you run out of room, stop cleanly after the
@@ -220,9 +246,12 @@ You do NOT modify any file. Your only output is a report at mockups/reviews/{{DI
 Review basis, in this order of authority:
 1. PRD — screen inventory (§6.2), per-screen specs (§7), components + states (§8),
    lifecycle colors/labels (§5), edge states (§11), accessibility (§12).
-2. Brand book — visual identity (§7), voice (§6), Amex presentation (§10), guardrails
-   (§12: decision filter, scorecard, failure modes).
-3. mockups/ai-slop-checklist.md.
+2. Plan §3 — fixed core (§3.1) is binding; the freed dimensions (§3.2) are NOT reviewable
+   findings. Do not flag layout, density, radius, spacing, sheet-vs-page, navigation
+   presentation, or color dominance choices as violations — they are the point of round 2.
+3. Brand book — voice (§6), Amex presentation (§10), guardrails (§12: decision filter,
+   scorecard, failure modes).
+4. mockups/ai-slop-checklist.md.
 
 Apply the rubric below row by row. For every finding: severity (BLOCKER = wrong/missing
 screen, broken invariant, brand-prohibited element; MAJOR = missing required state,
@@ -234,14 +263,15 @@ plus the BB §12.3 scorecard scored 1–5 on all eight dimensions with the avera
 | # | Rubric row | Check |
 |---|---|---|
 | R1 | Completeness | Every inventory row in §4/BRIEF exists with canonical name; MANIFEST matches reality |
-| R2 | PRD conformance | Every screen checked against its §7 spec: content order, required elements, states, flows (incl. scenario beats A–F rendered in the relevant screens) |
-| R3 | C-05 structural identity | Authorization sheet anatomy identical across every surface that reuses it (S-08, domain flows, C-17) — overlay-compare the nine blocks |
-| R4 | BB §7 hard rules | Hex audit (only BB §7.5 tokens), type roles, 8-pt rhythm, radius range, hairline borders, shadows only modals, line icons, photography only where allowed, transactional mode on White |
+| R2 | Content conformance | Every screen carries every PRD-required element, state, and flow beat (incl. scenarios A–F) and PRD-specified orderings; visual presentation is free — judge content, not layout |
+| R3 | C-05 structural identity | Nine §7.5 blocks present and structurally identical at every reuse within the collection (S-08, domain flows, C-17) — presentation (sheet/page/inline) is free, anatomy is not |
+| R4 | Fixed-core audit | Hex audit: only BB §7.5 source hexes + color-mix derivatives; Instrument Sans/Serif only; serif never on dense transactional data; tabular figures; no gradients/gold/pure black/glass/shadows-on-non-modals; single line-icon family; slop-prohibited effects |
 | R5 | Voice & copy | Quoted copy verbatim; all other member-facing copy in BB §6 voice; sentence case; numerals for money/dates/times; no prohibited phrases |
 | R6 | Prohibitions audit | PRD §14.2.5: no chat-transcript primary surface, no progress narration, no celebration theater, no sparkles/AI iconography, no raw password entry, no co-brand/protection copy outside approved patterns (marker retained) |
-| R7 | Accessibility | PRD §12: contrast, label+color status, 44-pt targets, VoiceOver-style outcome labels on C-05/C-07 actions, Dynamic Type feasibility |
+| R7 | Accessibility | PRD §12: contrast, label+color status, 44-pt targets, VoiceOver-style outcome labels on C-05/C-07 actions, Dynamic Type feasibility; no clipped/overflow-hidden required content |
 | R8 | Anti-slop | Every item on ai-slop-checklist.md, judged per screen |
 | R9 | Brand judgment | BB §12.2 decision filter (flag if >2 "no" answers) and §12.3 scorecard average ≥ 4; check BB §12.4 failure modes (esp. beige-minimalism drift, ChatGPT-with-checkout, Amex overwhelm) |
+| R10 | Approach commitment | The collection visibly commits to its approach (plan §3.3) on every screen — distinct layout architecture, density, hierarchy, vibe. A collection that reads as a generic PRD rendering FAILS this row (MAJOR), even if fully conformant otherwise |
 
 ---
 
@@ -253,7 +283,7 @@ Mechanical checks before shipping:
 2. Every `mockups/reviews/*-review.md` ends in PASS (or carries the "known findings open" note from Phase C round 2).
 3. Spot-check: each collection's S-08 renders the nine §7.5 blocks; grep across all collections for `#7c3aed|glass|backdrop-filter|sparkle|confetti` returns nothing (slop hexes/effects quick-audit).
 4. `[pending partner/legal]` markers present on all protection lines.
-5. Write `mockups/INDEX.md`: table of the five collections with their variation direction, scorecard averages, and links; recommend v4 per §3 unless review evidence says otherwise.
+5. Write `mockups/INDEX.md`: table of the five collections with their approach, scorecard averages, and links; include the round-2 divergence check (pairwise comparison of Home/Compose/Activity across collections — flag any two that read as siblings). No default recommendation in round 2: present the approaches for decision.
 
 Then:
 

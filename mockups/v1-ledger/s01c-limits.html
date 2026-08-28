@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-01c — You set the limits.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r">Onboarding</span>
+      </div>
+      <div class="dbl"></div>
+    </header>
+
+    <main class="sheet">
+      <section style="margin-top:20px">
+        <p class="lbl" style="padding-bottom:12px">3 of 5</p>
+        <h1 class="doc-title">You set the limits.</h1>
+        <p class="lede" style="margin-top:14px">Varenne asks before spending, changing important details, or doing anything outside the authority you gave it.</p>
+      </section>
+
+      <!-- miniature, non-interactive preview of the C-05 instrument, ~70% scale.
+           The member sees the ceremony before they ever spend (PRD §7.1). -->
+      <section class="sec" style="margin-top:24px">
+        <div class="sec-head"><span class="t">Every consequential action looks like this</span></div>
+        <div style="border:1px solid var(--border-strong);background:var(--transactional-surface);padding:14px 16px">
+          <p class="lbl" style="font-size:11px">Authorization · one-time</p>
+          <p style="font-family:var(--serif);font-size:21px;line-height:1.15;margin-top:8px">Authorize this grocery order</p>
+          <p style="font-size:12.5px;line-height:1.5;color:var(--ink);margin-top:6px">Four balanced dinners delivered Wednesday, 5:00–6:00 PM.</p>
+          <div style="border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);padding:10px 0;display:flex;justify-content:space-between;align-items:baseline;margin-top:12px">
+            <span class="lbl">Maximum total</span>
+            <span style="font-size:27px;font-weight:600;font-variant-numeric:tabular-nums">$120</span>
+          </div>
+          <div style="display:flex;border-top:1px solid var(--border);margin-top:12px;padding:9px 0">
+            <span class="lbl" style="width:88px;flex:none">Allowed<br>without asking</span>
+            <span style="flex:1;border-left:1px solid var(--border);padding-left:12px;font-size:12.5px;line-height:1.5">Equivalent produce and brand substitutions</span>
+          </div>
+          <div style="display:flex;border-top:1px solid var(--ink);padding:9px 0">
+            <span class="lbl" style="width:88px;flex:none">Will ask<br>before</span>
+            <span style="flex:1;border-left:1px solid var(--border);padding-left:12px;font-size:12.5px;line-height:1.5">Changing primary proteins or exceeding the limit</span>
+          </div>
+          <div style="display:flex;border-top:1px solid var(--border);padding:9px 0">
+            <span class="lbl" style="width:88px;flex:none">Duration</span>
+            <span style="flex:1;border-left:1px solid var(--border);padding-left:12px;font-size:12.5px;line-height:1.5">Expires tonight</span>
+          </div>
+          <p class="small" style="padding-top:8px">Preview only — nothing can be spent from this page.</p>
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="kv"><span class="k">What Varenne may do</span><span class="dots"></span><span class="v">Only what you sign</span></div>
+        <div class="kv kv--mut"><span class="k">What it costs to reverse</span><span class="dots"></span><span class="v">One tap to stop</span></div>
+      </section>
+    </main>
+
+    <div class="footerline" style="border-top:0;background:var(--bg);padding-bottom:20px;padding-top:0">
+      <button class="btn btn--pri btn--block">Continue</button>
+    </div>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

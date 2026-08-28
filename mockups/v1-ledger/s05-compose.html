@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-05 — Request</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"><button class="side-link" style="padding:0;min-height:44px;background:none;border:0;font:inherit;color:var(--graphite)">‹ Home</button></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r">Request</span>
+      </div>
+      <div class="dbl"></div>
+    </header>
+
+    <main class="sheet" style="padding-top:16px">
+
+      <!-- the composed request, verbatim, as the document's opening line -->
+      <section>
+        <p class="lbl">Your request · Tuesday, September 15, 2:04 PM</p>
+        <div style="border-top:2px solid var(--ink);margin-top:10px"></div>
+        <p class="pull" style="padding:14px 0 10px;font-size:23px">Buy groceries for four healthy dinners this week. Keep it around $120.</p>
+
+        <!-- the responsibility-transfer ritual (BB §9.5) -->
+        <div style="border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:14px 0">
+          <p style="font-family:var(--serif);font-size:19px;line-height:1.3;color:var(--ink)">I can take care of that.</p>
+        </div>
+
+        <!-- structured interpretation, together with the acknowledgment -->
+        <div class="blk" style="border-top:0">
+          <div class="bl"><span class="lbl">Interpreted<br>as</span></div>
+          <div class="bv"><p class="val">Four healthy dinners this week, around <b class="n">$120</b>.</p></div>
+        </div>
+        <div class="blk">
+          <div class="bl"><span class="lbl">Record</span></div>
+          <div class="bv"><p class="val val--mut">Opened in your ledger · <span class="n">G-0915</span></p></div>
+        </div>
+      </section>
+
+      <!-- what happens next, stated once, without theater -->
+      <section class="sec">
+        <div class="sec-head sec-head--soft"><span class="t">Next</span></div>
+        <div class="kv kv--mut"><span class="k">One choice</span><span class="dots"></span><span class="v">Direction of the menu</span></div>
+        <div class="kv kv--mut"><span class="k">Then</span><span class="dots"></span><span class="v">The plan, for your signature</span></div>
+        <div class="kv kv--mut"><span class="k">Never without</span><span class="dots"></span><span class="v">Your authorization</span></div>
+      </section>
+
+    </main>
+
+    <!-- submitted state of the entry -->
+    <div class="dock">
+      <div class="dock-in">
+        <div class="inputline"><span class="txt">Buy groceries for four healthy dinners this week. Keep it around $120.</span></div>
+        <button class="iconbtn" aria-label="Speak a request"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></button>
+      </div>
+    </div>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

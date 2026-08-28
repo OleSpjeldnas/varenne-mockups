@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=393">
+<title>S-18 · Human handoff — Varenne (v5 Instrument)</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .ws{padding:10px 16px 14px;display:flex;flex-direction:column;gap:10px}
+  .wmod{border:1px solid var(--border);background:var(--surface)}
+  .wh{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 12px;border-bottom:1px solid var(--hair)}
+  .att{border-color:color-mix(in srgb, var(--brick) 55%, var(--stone))}
+  .att-t{font-size:15px;font-weight:700;padding:12px 12px 4px;line-height:1.35}
+  .att-s{font-size:12.5px;color:var(--graphite);padding:0 12px 10px;line-height:1.5}
+  .seqtag{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--graphite);border:1px solid var(--stone);background:var(--tint-parch);padding:2px 6px}
+  .h18{display:flex;gap:12px;padding:12px}
+  .h18 .hw{font-size:14.5px;font-weight:600;line-height:1.45}
+  .ctx{display:flex;align-items:center;gap:8px;padding:8px 12px;border-top:1px solid var(--hair);background:var(--tint-parch)}
+  .ctx .ct{font-size:11px;color:var(--graphite)}
+  .recnote{display:flex;align-items:center;gap:10px;min-height:36px;padding:4px 12px;border-top:1px solid var(--hair);font-size:12px;color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="plate">V5 Instrument · S-18 · Human handoff (C-18) · Tue Sep 15, 6:12 PM</div>
+  <div class="device">
+    <div class="island"></div>
+    <div class="statusbar"><span>9:41</span>
+      <div class="sicons">
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><rect x="0" y="7" width="2.5" height="4"/><rect x="4" y="5" width="2.5" height="6"/><rect x="8" y="3" width="2.5" height="8"/><rect x="12" y="1" width="2.5" height="10"/></svg>
+        <svg width="15" height="11" viewBox="0 0 15 11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"><path d="M1.5 4.4a9 9 0 0 1 12 0M4 7a5.5 5.5 0 0 1 7 0"/><rect x="6.3" y="9.1" width="2.4" height="1.9" fill="currentColor" stroke="none"/></svg>
+        <svg width="24" height="12" viewBox="0 0 24 12" fill="none" stroke="currentColor"><rect x=".5" y=".5" width="20" height="11" stroke-width="1"/><rect x="2" y="2" width="14" height="8" fill="currentColor" stroke="none"/><path d="M22 4v4" stroke-width="1.4"/></svg>
+      </div>
+    </div>
+
+    <div class="chassis">
+      <span class="id">Varenne <em>· Request · Gym membership</em></span>
+      <span class="datum">Sep 15 · 6:12 PM</span>
+    </div>
+
+    <div class="content ws">
+
+      <!-- needs attention (state 8) -->
+      <div class="wmod att">
+        <div class="wh"><span class="lg" style="color:var(--brick)">Needs attention</span><span class="lg"><span class="n">state 8 of 10</span></span></div>
+        <div class="att-t">I could not complete the cancellation because the merchant requires a phone verification.</div>
+        <div class="att-s">I can call with you now or remind you tomorrow.</div>
+        <div style="display:flex;gap:8px;padding:0 12px 12px">
+          <button class="btn btn-pri" style="flex:1" aria-label="Call with me now: bring in a specialist with the full context">Call with me now</button>
+          <button class="btn btn-sec" style="flex:1">Remind me tomorrow</button>
+        </div>
+      </div>
+
+      <!-- C-18 states -->
+      <div class="wmod">
+        <div class="wh"><span class="lg">Handoff (C-18)</span><span class="lg"><span class="n">3 states</span></span></div>
+        <div style="padding:8px 12px 12px;display:flex;flex-direction:column;gap:10px">
+
+          <div class="seqtag">State A · Offered</div>
+          <div style="border:1px solid var(--border);background:var(--white)">
+            <div class="h18">
+              <svg class="ic" style="color:var(--graphite)"><use href="#i-person"/></svg>
+              <div style="flex:1">
+                <div class="hw">I am bringing in a specialist. They will have the full context.</div>
+                <div class="note" style="margin-top:6px">You will not need to retell anything.</div>
+              </div>
+              <span class="chip chip-plain">Offered</span>
+            </div>
+            <div class="ctx"><svg class="ic xs"><use href="#i-check"/></svg><span class="ct">Context preserved — request, mandate, attempts, merchant replies</span></div>
+          </div>
+
+          <div class="seqtag">State B · Connecting</div>
+          <div style="border:1px solid var(--border);background:var(--white)">
+            <div class="h18">
+              <svg class="ic" style="color:var(--graphite)"><use href="#i-phone"/></svg>
+              <div style="flex:1">
+                <div class="hw">Connecting you now.</div>
+                <div class="note" style="margin-top:6px">Specialist joins with the record already open.</div>
+              </div>
+              <span class="chip chip-handling"><span class="led led-graphite"></span>Connecting</span>
+            </div>
+            <div class="ctx"><svg class="ic xs"><use href="#i-check"/></svg><span class="ct">Context preserved indicator — verified before the call starts</span></div>
+          </div>
+
+          <div class="seqtag">State C · Connected</div>
+          <div style="border:1px solid color-mix(in srgb,var(--moss) 45%,var(--stone));background:var(--tint-moss)">
+            <div class="h18">
+              <svg class="ic" style="color:var(--moss)"><use href="#i-person"/></svg>
+              <div style="flex:1">
+                <div class="hw" style="color:var(--moss)">Connected. The specialist has the full context.</div>
+                <div class="note" style="margin-top:6px;color:var(--moss)">The record stays open — I follow through after the call.</div>
+              </div>
+              <span class="chip chip-verified"><span class="led led-moss"></span>Connected</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- record note -->
+      <div class="wmod">
+        <div class="wh"><span class="lg">Record</span><span class="lg"><span class="n">logged</span></span></div>
+        <div class="recnote"><svg class="ic sm" style="color:var(--graphite)"><use href="#i-ledger"/></svg>Handoff logged in the record — 6:13 PM · context attached<span style="margin-left:auto;font-size:11px;color:var(--graphite)">view</span></div>
+      </div>
+
+    </div>
+
+    <div class="dock">
+      <div class="cmdbar">
+        <span class="tick"></span>
+        <span class="ph">Ask for anything — groceries, flights, bills, subscriptions</span>
+        <span class="mic"><svg class="ic"><use href="#i-mic"/></svg></span>
+      </div>
+      <nav class="rail">
+        <a class="on"><svg class="ic"><use href="#i-home"/></svg><span class="rail-lb"><i class="rail-led"></i>Home</span></a>
+        <a><svg class="ic"><use href="#i-ledger"/></svg><span class="rail-lb"><i class="rail-led"></i>Activity</span></a>
+        <a><svg class="ic"><use href="#i-wallet"/></svg><span class="rail-lb"><i class="rail-led"></i>Wallet</span></a>
+      </nav>
+    </div>
+    <div class="homebar" style="bottom:6px"></div>
+  </div>
+</div>
+<svg class="defs" aria-hidden="true"><defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11.4 12 4.2l8 7.2M6.4 10.2V19.8H17.6V10.2"/></symbol>
+<symbol id="i-ledger" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h7"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3.5 7.5h17v11h-17zM15 13h5.5M3.5 7.5 15 4"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><path d="M9 4.5h6v8a3 3 0 0 1-6 0zM6 11.5a6 6 0 0 0 12 0M12 17.5V20M9 20h6"/></symbol>
+<symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20c.5-4 3.5-5.8 7.5-5.8s7 1.8 7.5 5.8"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M7 4c-1.4 0-2.5 1.1-2.4 2.5C5.2 14 10 18.8 17.5 19.4c1.4.1 2.5-1 2.5-2.4v-2.4l-4-1-1.6 1.6a12.5 12.5 0 0 1-4.6-4.6L11.4 9 10.4 5z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5 9.5 17.5 19.5 6.5"/></symbol>
+</defs></svg>
+<script defer src="../../slideshow.js"></script></body>
+</html>

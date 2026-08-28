@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=393">
+<title>S-17d · Bills workspace — Varenne (v5 Instrument)</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .ws{padding:8px 16px 12px;display:flex;flex-direction:column;gap:8px}
+  .wmod{border:1px solid var(--border);background:var(--surface)}
+  .wh{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:5px 12px;border-bottom:1px solid var(--hair)}
+  .brow{display:flex;align-items:center;gap:10px;padding:8px 12px;border-top:1px solid var(--hair);min-height:44px}
+  .brow:first-of-type{border-top:0}
+  .brow .bt{font-size:13px;font-weight:600}
+  .brow .bs{font-size:11px;color:var(--graphite);margin-top:2px;line-height:1.35}
+  .brow .ba{margin-left:auto;text-align:right;flex:none}
+  .brow .ba .a1{font-size:13px;font-weight:700}
+  .brow .ba .a2{font-size:11px;color:var(--graphite)}
+  .varf{display:flex;gap:8px;align-items:flex-start;padding:8px 12px;border-top:1px solid var(--hair);background:var(--tint-amber)}
+  .res{display:flex;gap:8px;align-items:flex-start;padding:8px 12px;border-top:1px solid var(--hair);background:var(--tint-moss)}
+  .proofrow{display:flex;align-items:center;gap:10px;padding:6px 12px;border-top:1px solid var(--hair);min-height:38px;font-size:12.5px}
+  .kv2{display:grid;grid-template-columns:104px 1fr;column-gap:10px;row-gap:4px;align-items:baseline;padding:8px 12px}
+  .kv2>dt{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--graphite)}
+  .kv2>dd{font-size:12px;color:var(--ink);line-height:1.4}
+  .kv2>dd b{font-weight:600}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="plate">V5 Instrument · S-17d · Bills workspace · Wed Sep 16, 3:45 PM</div>
+  <div class="device">
+    <div class="island"></div>
+    <div class="statusbar"><span>9:41</span>
+      <div class="sicons">
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><rect x="0" y="7" width="2.5" height="4"/><rect x="4" y="5" width="2.5" height="6"/><rect x="8" y="3" width="2.5" height="8"/><rect x="12" y="1" width="2.5" height="10"/></svg>
+        <svg width="15" height="11" viewBox="0 0 15 11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"><path d="M1.5 4.4a9 9 0 0 1 12 0M4 7a5.5 5.5 0 0 1 7 0"/><rect x="6.3" y="9.1" width="2.4" height="1.9" fill="currentColor" stroke="none"/></svg>
+        <svg width="24" height="12" viewBox="0 0 24 12" fill="none" stroke="currentColor"><rect x=".5" y=".5" width="20" height="11" stroke-width="1"/><rect x="2" y="2" width="14" height="8" fill="currentColor" stroke="none"/><path d="M22 4v4" stroke-width="1.4"/></svg>
+      </div>
+    </div>
+
+    <div class="chassis">
+      <span class="id">Varenne <em>· Bills</em></span>
+      <span class="datum">Sep 16 · 3:45 PM</span>
+    </div>
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 16px;border-bottom:1px solid var(--hair)">
+      <span class="chip chip-plain"><span class="led led-grove"></span>Permission level 2 · one-time</span>
+      <span class="chip chip-plain">Variance watch on</span>
+    </div>
+
+    <div class="content ws">
+
+      <!-- due list -->
+      <div class="wmod">
+        <div class="wh"><span class="lg">Due list</span><span class="lg"><span class="n">next 30 days</span></span></div>
+        <div class="brow">
+          <svg class="ic sm" style="color:var(--graphite)"><use href="#i-bill"/></svg>
+          <div style="flex:1"><div class="bt">Verizon Fios</div><div class="bs">Due Oct 3 · autopay off · pay from Amex ending 1005</div></div>
+          <div class="ba"><div class="a1">$84.50</div><div class="a2">within average</div></div>
+        </div>
+        <div class="brow">
+          <svg class="ic sm" style="color:var(--graphite)"><use href="#i-bill"/></svg>
+          <div style="flex:1"><div class="bt">Con Edison · electricity</div><div class="bs">Est. Oct 1 · watching for a repeat adjustment</div></div>
+          <div class="ba"><div class="a1">~$180</div><div class="a2">estimate</div></div>
+        </div>
+        <div class="varf">
+          <i class="led led-amber"></i>
+          <div style="font-size:12px;color:var(--amber);line-height:1.45">Variance flags compare each bill with your recent average before anything is paid. September's flag: <b>$164 above your recent average</b> — resolved below.</div>
+        </div>
+      </div>
+
+      <!-- resolved variance + chained authorization -->
+      <div class="wmod">
+        <div class="wh"><span class="lg">September electricity — resolved</span><span class="chip chip-complete" style="padding:2px 6px"><span class="led led-moss"></span>Resolved · paid</span></div>
+        <div class="res">
+          <i class="led led-moss"></i>
+          <div style="font-size:12px;color:var(--moss);line-height:1.5">Resolved. The provider removed the $96 adjustment. Your revised bill is $182 and is due September 4.</div>
+        </div>
+        <dl class="kv2">
+          <dt>Request</dt><dd>“Why is my electricity bill so high this month?”</dd>
+          <dt>Path</dt><dd>Explanation requested before payment — <b>no spend authorized</b> for the review</dd>
+          <dt>Chained step</dt><dd>“Pay $182 to Con Edison on September 4?” — a separate authorization, then <b>Paid</b></dd>
+          <dt>Proof</dt><dd>Adjustment removed · revised bill · payment receipt</dd>
+        </dl>
+        <div class="proofrow"><svg class="ic sm" style="color:var(--graphite)"><use href="#i-receipt"/></svg>Proof of payment — Con Edison, Sep 4, $182.00<span style="margin-left:auto;font-size:11px;color:var(--graphite)">receipt</span></div>
+        <div class="proofrow"><svg class="ic sm" style="color:var(--graphite)"><use href="#i-receipt"/></svg>Proof of payment — Verizon, Aug 8, $84.50<span style="margin-left:auto;font-size:11px;color:var(--graphite)">receipt</span></div>
+      </div>
+
+      <div class="wmod">
+        <div class="wh"><span class="lg">Bills ledger</span><span class="lg"><span class="n">4 paid · filtered view of Activity</span></span></div>
+        <div class="proofrow" style="font-weight:500;color:var(--graphite)">Every bill payment: amount, source, authorization on file, receipt<span style="margin-left:auto;font-size:11px">see Activity</span></div>
+      </div>
+
+    </div>
+
+    <div class="dock">
+      <div class="cmdbar">
+        <span class="tick"></span>
+        <span class="ph">Pay the electricity bill</span>
+        <span class="mic"><svg class="ic"><use href="#i-mic"/></svg></span>
+      </div>
+      <nav class="rail">
+        <a class="on"><svg class="ic"><use href="#i-home"/></svg><span class="rail-lb"><i class="rail-led"></i>Home</span></a>
+        <a><svg class="ic"><use href="#i-ledger"/></svg><span class="rail-lb"><i class="rail-led"></i>Activity</span></a>
+        <a><svg class="ic"><use href="#i-wallet"/></svg><span class="rail-lb"><i class="rail-led"></i>Wallet</span></a>
+      </nav>
+    </div>
+    <div class="homebar" style="bottom:6px"></div>
+  </div>
+</div>
+<svg class="defs" aria-hidden="true"><defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11.4 12 4.2l8 7.2M6.4 10.2V19.8H17.6V10.2"/></symbol>
+<symbol id="i-ledger" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h7"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3.5 7.5h17v11h-17zM15 13h5.5M3.5 7.5 15 4"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><path d="M9 4.5h6v8a3 3 0 0 1-6 0zM6 11.5a6 6 0 0 0 12 0M12 17.5V20M9 20h6"/></symbol>
+<symbol id="i-bill" viewBox="0 0 24 24"><path d="M6 4.5h12v15H6zM9 9h6M9 12.5h6M9 16h3.5"/></symbol>
+<symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6.5 4h11v16l-2.5-1.6-2.5 1.6-2.5-1.6L7.5 20l-1-.7zM9.5 9h5M9.5 12.5h5"/></symbol>
+</defs></svg>
+<script defer src="../../slideshow.js"></script></body>
+</html>

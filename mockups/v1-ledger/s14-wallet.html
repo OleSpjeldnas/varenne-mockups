@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-14 — Wallet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="folio-date">Tuesday, September 15</span>
+        <span class="wordmark">Varenne</span>
+        <button class="side-link side r" style="letter-spacing:.08em;text-transform:uppercase;font-size:11px;font-weight:500">Ask</button>
+      </div>
+      <div class="dbl"></div>
+    </header>
+    <nav class="nav">
+      <a href="s03-home.html">Home</a>
+      <a href="s12-activity.html">Activity</a>
+      <a class="on" href="s14-wallet.html">Wallet</a>
+    </nav>
+
+    <main class="sheet" style="padding-top:18px">
+
+      <section><h1 class="doc-title" style="font-size:26px">Wallet</h1>
+        <p class="small" style="padding-top:6px">Permissions, not passwords. What Varenne may do, and where the line sits.</p>
+      </section>
+
+      <!-- 1 · payment -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">I · Payment</span></div>
+        <div class="blk" style="border-top:0">
+          <div class="bl"><span class="cardart cardart--lg" aria-hidden="true"></span></div>
+          <div class="bv">
+            <p class="val"><b>Amex Platinum ending 1005</b></p>
+            <p class="val val--mut" style="font-size:12px;margin-top:2px">Tokenized credential · added at onboarding</p>
+          </div>
+        </div>
+        <div class="blk">
+          <div class="bl"><span class="lbl">Exactly</span></div>
+          <div class="bv">
+            <ul class="lines">
+              <li>Can use selected card for approved purchases</li>
+              <li>Cannot access your password</li>
+              <li>Payment authority follows the limits you set</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2 · identity and addresses -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">II · Identity and addresses</span></div>
+        <div class="kv"><span class="k">Member</span><span class="dots"></span><span class="v">Alex Morgan</span></div>
+        <div class="kv"><span class="k">Verified via</span><span class="dots"></span><span class="v">American Express ✓</span></div>
+        <div class="kv"><span class="k">Home</span><span class="dots"></span><span class="v">247 W 87th St, New York</span></div>
+        <div class="kv kv--mut"><span class="k">Household</span><span class="dots"></span><span class="v">2 members</span></div>
+      </section>
+
+      <!-- 3 · connections -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">III · Connections</span><span class="more">Detail</span></div>
+        <button class="act" style="border-top:0">
+          <span>American Express<span class="sub">Payment authority follows the limits you set · last used today</span></span>
+          <span class="chip chip--moss">Active</span>
+        </button>
+        <button class="act">
+          <span>Whole Foods<span class="sub">Grocery orders under $150 · asks before premium substitutions · last used today</span></span>
+          <span class="chip chip--moss">Active</span>
+        </button>
+        <button class="act">
+          <span>United<span class="sub">Offered while booking Zurich · you chose not now</span></span>
+          <span class="chip chip--stone">Not connected</span>
+        </button>
+      </section>
+
+      <!-- 4 · limits and approvals -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">IV · Limits and approvals</span><span class="more">Adjust</span></div>
+        <div class="kv"><span class="k">Groceries</span><span class="dots"></span><span class="v">Level 2 · up to $150</span></div>
+        <div class="kv"><span class="k">Travel</span><span class="dots"></span><span class="v">Level 2</span></div>
+        <div class="kv"><span class="k">Subscriptions</span><span class="dots"></span><span class="v">Level 2</span></div>
+        <div class="kv"><span class="k">Bills</span><span class="dots"></span><span class="v">Level 2</span></div>
+        <p class="small" style="padding-top:6px">Raising a level or a cap always opens a new authorization.</p>
+      </section>
+
+      <!-- 5 · household -->
+      <section class="sec">
+        <div class="sec-head"><span class="t">V · Household</span></div>
+        <div class="kv"><span class="k">Alex Morgan</span><span class="dots"></span><span class="v">Member · full authority</span></div>
+        <div class="kv"><span class="k">Jordan Morgan</span><span class="dots"></span><span class="v">Member · view only</span></div>
+      </section>
+
+      <!-- 6 · privacy and memory -->
+      <section class="sec" style="margin-bottom:6px">
+        <div class="sec-head"><span class="t">VI · Privacy and memory</span></div>
+        <p class="small" style="padding:4px 0 8px">What the concierge remembers, as plain statements. Remove any line; it is not rebuilt in secret.</p>
+        <div class="act" style="border-top:0;display:flex;justify-content:space-between;align-items:center">
+          <span>Prefers balanced meals</span>
+          <button class="btn btn--ter" style="min-height:44px;padding:0 0 0 12px">Remove</button>
+        </div>
+        <div class="act" style="display:flex;justify-content:space-between;align-items:center">
+          <span>Wednesday delivery, 5–6 PM</span>
+          <button class="btn btn--ter" style="min-height:44px;padding:0 0 0 12px">Remove</button>
+        </div>
+        <div class="act" style="display:flex;justify-content:space-between;align-items:center">
+          <span>Prefers nonstop flights</span>
+          <button class="btn btn--ter" style="min-height:44px;padding:0 0 0 12px">Remove</button>
+        </div>
+        <div class="act" style="display:flex;justify-content:space-between;align-items:center">
+          <span>Aisle seat preference</span>
+          <button class="btn btn--ter" style="min-height:44px;padding:0 0 0 12px">Remove</button>
+        </div>
+        <div class="act" style="display:flex;justify-content:space-between;align-items:center">
+          <span>Avoids the brand returned in July</span>
+          <button class="btn btn--ter" style="min-height:44px;padding:0 0 0 12px">Remove</button>
+        </div>
+      </section>
+
+    </main>
+
+    <div class="footerline">
+      <span class="f">Varenne · Wallet</span>
+      <span class="f">Trust and authority</span>
+    </div>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

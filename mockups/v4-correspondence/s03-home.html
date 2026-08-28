@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-03 · Home — Varenne, The Correspondence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .postcard{display:grid;grid-template-columns:132px 1fr;gap:14px;align-items:stretch}
+  .postcard .plate{min-height:128px;border-radius:2px}
+  .handled-row{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--rule)}
+  .handled-row:last-child{border-bottom:none}
+  .hr-dot{width:7px;height:7px;border-radius:50%;background:var(--moss);flex:none}
+</style>
+</head>
+<body>
+<main class="stage">
+  <div class="device">
+    <header class="statusbar">
+      <span class="num">9:41</span>
+      <span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="none" aria-hidden="true"><path d="M1 11h2M5 8v3M9 5v6M13 2v9M17 0v11" stroke="#171714" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M1 4.4A10.2 10.2 0 0 1 15 4.4M3.6 7a6.5 6.5 0 0 1 8.8 0M6.2 9.5a2.8 2.8 0 0 1 3.6 0" stroke="#171714" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="11.2" r="1" fill="#171714"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none" aria-hidden="true"><rect x=".7" y=".7" width="20" height="10.6" rx="3" stroke="#171714" stroke-width="1.2"/><rect x="2.5" y="2.5" width="13" height="7" rx="1.6" fill="#171714"/><path d="M22.8 4v4a2.2 2.2 0 0 0 0-4Z" fill="#171714"/></svg>
+      </span>
+    </header>
+
+    <header class="letterhead">
+      <div class="lh-top">
+        <p class="lh-mark">Varenne</p>
+        <p class="lh-meta num">For Alex Morgan<br>Wednesday, September 16 · 9:41 AM</p>
+      </div>
+      <div class="lh-rules"></div>
+    </header>
+
+    <div class="device-scroll" style="padding-bottom:16px">
+
+      <!-- 1 · Needs your attention — the only Amber on Home -->
+      <section style="padding:16px var(--gutter) 0">
+        <p class="desk-label"><span>Needs your attention</span></p>
+        <section class="sheet note sheet--white" style="padding:18px var(--gutter) 18px">
+          <div class="note-dateline" style="margin-bottom:10px">
+            <span class="who" style="color:var(--amber-ink);font-weight:500">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 14h12L8 2 2 14ZM8 6.6v3M8 11.6v.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Travel</span>
+            </span>
+            <span class="pill pill--exception">Needs your input</span>
+          </div>
+          <p class="salutation" style="font-size:21px">I need your input on one change.</p>
+          <p class="lede" style="margin-top:8px;max-width:32ch">Swiss moved your outbound to 7:05 PM tomorrow. Approve it, or keep the earlier connection?</p>
+          <div style="height:12px"></div>
+          <button class="ink-link" aria-label="Open the note about your Zurich flight">
+            Open the note
+            <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true"><path d="m4.5 2.5 6 4-6 4v-8Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+          </button>
+        </section>
+      </section>
+
+      <!-- 2 · Being handled -->
+      <section style="padding:24px var(--gutter) 0">
+        <p class="desk-label"><span>Being handled</span></p>
+        <section class="sheet note" style="padding:16px var(--gutter) 14px">
+          <div class="row" style="padding:2px 0 12px;border-bottom:1px solid var(--rule)">
+            <span class="row-glyph" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 16 16" fill="none"><path d="M4 5.2h8l-.8 8.4H4.8L4 5.2ZM6.2 5.2V4a1.8 1.8 0 0 1 3.6 0v1.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="row-main">
+              <span class="row-title">Weekly groceries for four dinners</span>
+              <span class="row-sub num">Up to $120 · delivery today 5:00–6:00 PM</span>
+            </span>
+            <span class="row-side"><span class="pill pill--handling">Being handled</span></span>
+          </div>
+          <button class="ink-link" style="margin-top:2px;min-height:44px">
+            Read the carbon copy
+            <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true"><path d="m4.5 2.5 6 4-6 4v-8Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+          </button>
+        </section>
+      </section>
+
+      <!-- 3 · Coming up -->
+      <section style="padding:24px var(--gutter) 0">
+        <p class="desk-label"><span>Coming up</span></p>
+        <section class="sheet" style="padding:6px var(--gutter)">
+          <div class="dated-row"><span class="dated-when num">Thu, Sep 17</span><span class="dated-what">Zurich · depart 6:10 PM, Swiss Business</span></div>
+          <div class="dated-row"><span class="dated-when num">Fri, Sep 18</span><span class="dated-what">Paramount+ renews · $22.99</span></div>
+          <div class="dated-row"><span class="dated-when num">Wed, Sep 23</span><span class="dated-what">Weekly groceries, routine</span></div>
+        </section>
+      </section>
+
+      <!-- 4 · One suggestion — a postcard, at most one -->
+      <section style="padding:24px var(--gutter) 0">
+        <p class="desk-label"><span>One suggestion</span></p>
+        <section class="sheet" style="padding:16px var(--gutter) 16px;position:relative">
+          <button class="dismiss" style="position:absolute;top:4px;right:4px" aria-label="Set the suggestion aside">
+            <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true"><path d="m3.5 3.5 8 8m0-8-8 8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </button>
+          <div class="postcard">
+            <div>
+              <div class="plate" role="img" aria-label="Photograph placeholder">
+                <span class="corner corner--tl"></span><span class="corner corner--tr"></span>
+                <span class="corner corner--bl"></span><span class="corner corner--br"></span>
+              </div>
+              <p class="plate-caption">Quiet hotel corridor, late light.</p>
+            </div>
+            <div>
+              <p class="serif-i" style="font-size:18.5px;line-height:1.5;color:var(--ink)">The hotel rate for your booking dropped by $180 and remains refundable. Rebook?</p>
+              <div style="height:14px"></div>
+              <button class="ink-link ink-link--under" aria-label="Rebook the hotel at the lower rate, subject to authorization">Rebook</button>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- 5 · Recently handled -->
+      <section style="padding:24px var(--gutter) 0">
+        <p class="desk-label"><span>Recently handled</span></p>
+        <section class="sheet" style="padding:4px var(--gutter) 10px">
+          <div class="handled-row"><span class="hr-dot" aria-hidden="true"></span><span style="flex:1"><span class="row-title">Groceries, four dinners</span> <span class="small num">· Sep 9</span></span><span class="amount num">$118.40</span></div>
+          <div class="handled-row"><span class="hr-dot" aria-hidden="true"></span><span style="flex:1"><span class="row-title">Lisbon flights</span> <span class="small num">· Aug 28</span></span><span class="amount num">$2,314.00</span></div>
+          <div class="handled-row"><span class="hr-dot" aria-hidden="true"></span><span style="flex:1"><span class="row-title">Phone bill paid</span> <span class="small num">· Sep 1</span></span><span class="amount num">$84.00</span></div>
+          <button class="ink-link" style="min-height:44px">See all in Activity</button>
+        </section>
+      </section>
+    </div>
+
+    <!-- the pen line: conversation stays the front door -->
+    <div style="padding:10px var(--gutter) 8px;flex:none">
+      <div class="penline">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2 16h14M3.8 12.6 13.4 3l1.6 1.6-9.6 9.6-2.4.8.8-2.4Z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="penline-word">Plan groceries for four dinners this week</span>
+        <span class="penline-mic" role="img" aria-label="Microphone">
+          <svg width="17" height="17" viewBox="0 0 17 17" fill="none" aria-hidden="true"><rect x="5.6" y="1.6" width="5.8" height="9.6" rx="2.9" stroke="currentColor" stroke-width="1.4"/><path d="M3.2 8.2a5.3 5.3 0 0 0 10.6 0M8.5 13.5V16" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </span>
+      </div>
+    </div>
+
+    <!-- the file rail -->
+    <nav class="rail" aria-label="Home, Activity, Wallet">
+      <a href="s03-home.html" class="is-active" aria-current="page">
+        <svg width="21" height="21" viewBox="0 0 21 21" fill="none" aria-hidden="true"><rect x="2.2" y="4.6" width="16.6" height="11.8" rx="1.4" stroke="currentColor" stroke-width="1.5"/><path d="m2.8 5.6 7.7 6 7.7-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="rail-word">Home</span>
+      </a>
+      <a href="s12-activity.html">
+        <svg width="21" height="21" viewBox="0 0 21 21" fill="none" aria-hidden="true"><path d="M3.2 10.6h3.3l1.6 2.8h4.8l1.6-2.8h3.3M3.2 10.6 5.6 4h9.8l2.4 6.6M3.2 10.6V17h14.6v-6.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="rail-word">Activity</span>
+      </a>
+      <a href="s14-wallet.html">
+        <svg width="21" height="21" viewBox="0 0 21 21" fill="none" aria-hidden="true"><rect x="2.4" y="5.4" width="16.2" height="10.8" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M2.4 8.8h16.2" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span class="rail-word">Wallet</span>
+      </a>
+    </nav>
+    <span class="home-indicator" aria-hidden="true"></span>
+  </div>
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

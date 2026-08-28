@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varenne — S-17c · Subscriptions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .sub{padding:12px 0;border-bottom:1px solid var(--border)}
+  .sub-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+  .sub-name{font-size:15.5px;font-weight:600}
+  .sub-price{font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}
+  .sub-meta{font-size:12.5px;color:var(--graphite);margin-top:3px}
+  .sub-actions{display:flex;gap:16px;margin-top:8px}
+  .sub-actions a{font-size:13px;font-weight:600;color:var(--oxblood);text-decoration:underline;text-underline-offset:3px;min-height:32px;display:inline-flex;align-items:center}
+</style>
+</head>
+<body>
+<main class="stack">
+<div class="frame">
+<div class="phone">
+  <div class="statusbar"><span class="sb-time">9:41</span><span class="sb-icons"><svg width="17" height="12" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="0.5"/><rect x="4.5" y="5" width="3" height="7" rx="0.5"/><rect x="9" y="2.5" width="3" height="9.5" rx="0.5"/><rect x="13.5" y="0" width="3" height="12" rx="0.5"/></svg><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 13 0"/><path d="M4 6.8a6.2 6.2 0 0 1 8 0"/><path d="M6.6 9.3a2.6 2.6 0 0 1 2.8 0"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none" stroke="currentColor" stroke-width="1"><rect x="0.5" y="0.5" width="21" height="11" rx="3"/><rect x="2.5" y="2.5" width="14" height="7" rx="1.5" fill="currentColor" stroke="none"/><path d="M23.5 4v4"/></svg></span></div>
+  <div class="notch"></div>
+
+  <div class="masthead">
+    <a class="wordmark" href="#" style="display:flex;align-items:center;gap:8px"><span class="glyph sm"><svg viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></span>Varenne<b>.</b></a>
+    <span class="chip chip-prepared"><span class="dot"></span>Level 2 · One-time authorization</span>
+  </div>
+
+  <div class="hero" style="padding-top:16px;padding-bottom:4px">
+    <h1 class="hero-title" style="font-size:47px">Subscriptions</h1>
+    <p class="hero-meta" style="margin-top:8px">Recurring cost, renewal dates, price changes · <span class="tnum">$95.97</span> per month active</p>
+  </div>
+
+  <!-- recurring-cost list with price-change flag -->
+  <div class="section" style="margin-top:12px">
+    <div class="marker"></div>
+    <p class="section-t">Recurring</p>
+
+    <div class="sub" style="padding-top:6px;padding-bottom:6px">
+      <div class="sub-top"><span class="sub-name">NYT All Access</span><span class="sub-price">$25.00 / month</span></div>
+      <p class="sub-meta">Renews October 4 · estimated use: high</p>
+      <div class="sub-actions"><a href="#">Cancel</a><a href="#">Pause</a><a href="#">Switch</a><a href="#">Negotiate</a></div>
+    </div>
+
+    <div class="sub">
+      <div class="sub-top"><span class="sub-name">Spotify Premium</span><span class="sub-price">$10.99 / month</span></div>
+      <p class="sub-meta">Renews October 1 · estimated use: high</p>
+      <div class="sub-actions"><a href="#">Cancel</a><a href="#">Pause</a><a href="#">Switch</a><a href="#">Negotiate</a></div>
+    </div>
+
+    <div class="sub">
+      <div class="sub-top"><span class="sub-name">Creative Cloud</span><span class="sub-price" style="color:var(--amber-text)">$59.99 &rarr; $69.99</span></div>
+      <p class="sub-meta" style="color:var(--amber-text)">Rises November 1 · price-change flag</p>
+      <div class="sub-actions"><a href="#">Cancel before it rises</a><a href="#">Negotiate</a></div>
+    </div>
+
+    <div class="sub" style="padding-top:6px;padding-bottom:6px">
+      <div class="sub-top"><span class="sub-name">Paramount+</span><span class="sub-price" style="color:var(--graphite)">Cancelled.</span></div>
+      <p class="sub-meta">Access continues through September 18. No further charges are scheduled.</p>
+    </div>
+  </div>
+
+  <div class="section" style="margin-top:12px;margin-bottom:12px">
+    <div class="marker"></div>
+    <p class="section-t">Cancelled this year</p>
+    <div class="row" style="padding-top:6px;padding-bottom:6px">
+      <span class="glyph moss"><svg viewBox="0 0 24 24"><path d="M18.4 7A7 7 0 1 0 19 12"/><path d="M19 3.5v4.2h-4.2"/></svg></span>
+      <div class="row-main"><p class="row-t" style="font-weight:500">Streaming plan · Paramount+</p><p class="row-s">$22.99 / month stopped · verified no renewal charge</p></div>
+      <div class="row-r"><p class="date">Sep 11</p></div>
+    </div>
+  </div>
+
+  <div class="spacer"></div>
+
+  <div class="dock">
+    <div class="dock-field" style="font-size:14px">Cancel anything renewing over $30</div>
+    <div class="dock-mic" aria-label="Speak a request"><span class="glyph white"><svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3Z"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18.5V21"/></svg></span></div>
+  </div>
+
+</div>
+<p class="frame-label">S-17c · Subscriptions workspace — recurring list, usage notes, price-change flag (Amber), per-row cancel · pause · switch · negotiate · BB §11.6 completion copy verbatim</p>
+</div>
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

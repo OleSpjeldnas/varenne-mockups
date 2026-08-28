@@ -1,0 +1,365 @@
+/* ============================================================
+   V5 — THE INSTRUMENT · shared tokens + component framework
+   Approach: Swiss modernist instrument panel (Braun × Rams)
+   All colors are BB §7.5 source hexes or color-mix() derivatives
+   of a BB hex with Porcelain / White / Ink. No gradients, no blur.
+   ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif&display=swap');
+
+:root{
+  /* BB §7.5 source palette — the only literal colors in this collection */
+  --porcelain:#F7F5F0; --parchment:#ECE7DE; --ink:#171714; --graphite:#4B4A45;
+  --stone:#CFC8BC; --grove:#263A31; --moss:#3E5B49; --oxblood:#6A4038;
+  --amber:#9A681F; --brick:#863D35; --white:#FFFFFF;
+
+  /* semantic aliases (PRD §13) */
+  --bg:var(--porcelain);
+  --surface:var(--white);
+  --surface-2:var(--parchment);
+  --transactional-surface:var(--white);
+  --text-primary:var(--ink);
+  --text-secondary:var(--graphite);
+  --border:var(--stone);
+  --action:var(--grove);
+  --success:var(--moss);
+  --warning:var(--amber);
+  --danger:var(--brick);
+
+  /* derived tints — color-mix() with Porcelain / White / Ink only */
+  --hair:color-mix(in srgb, var(--stone) 55%, var(--porcelain));
+  --tint-grove:color-mix(in srgb, var(--grove) 7%, var(--white));
+  --tint-moss:color-mix(in srgb, var(--moss) 8%, var(--white));
+  --tint-amber:color-mix(in srgb, var(--amber) 9%, var(--white));
+  --tint-brick:color-mix(in srgb, var(--brick) 8%, var(--white));
+  --tint-graphite:color-mix(in srgb, var(--graphite) 8%, var(--white));
+  --tint-ink:color-mix(in srgb, var(--ink) 5%, var(--white));
+  --tint-parch:color-mix(in srgb, var(--parchment) 60%, var(--white));
+  --sensor:color-mix(in srgb, var(--grove) 68%, var(--ink));   /* photo placeholder tone */
+  --page-bg:color-mix(in srgb, var(--ink) 9%, var(--porcelain));
+  --frame:color-mix(in srgb, var(--ink) 40%, var(--porcelain));
+  --scrim:color-mix(in srgb, var(--ink) 32%, var(--porcelain));
+
+  /* type */
+  --sans:"Instrument Sans",-apple-system,"SF Pro Text","Helvetica Neue",Arial,sans-serif;
+  --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
+
+  /* spacing — 8-pt floor, tightest rhythm of the five collections */
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px;
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--sans);
+  font-variant-numeric:tabular-nums;
+  font-feature-settings:"tnum" 1;
+  color:var(--text-primary);
+  background:var(--page-bg);
+  font-size:13px; line-height:1.45;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ---------- page / device housing ---------- */
+.page{display:flex;flex-direction:column;align-items:center;gap:12px;padding:28px 16px 48px}
+.plate{
+  font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  color:color-mix(in srgb, var(--porcelain) 72%, var(--ink));
+}
+.device{
+  position:relative;width:393px;height:852px;flex:none;
+  background:var(--bg);
+  border:1px solid var(--frame);
+  border-radius:0;               /* machined housing — square slab */
+  display:flex;flex-direction:column;
+}
+.caption{max-width:393px;font-size:12px;color:color-mix(in srgb, var(--porcelain) 55%, var(--ink));line-height:1.5}
+.caption b{font-weight:600}
+
+/* ---------- iOS status bar + island ---------- */
+.statusbar{
+  height:44px;flex:none;display:flex;align-items:flex-end;justify-content:space-between;
+  padding:0 22px 6px;font-size:15px;font-weight:600;
+}
+.statusbar .sicons{display:flex;align-items:center;gap:6px}
+.island{
+  position:absolute;top:11px;left:50%;transform:translateX(-50%);
+  width:118px;height:32px;background:var(--ink);border-radius:16px;
+}
+.homebar{
+  position:absolute;bottom:8px;left:50%;transform:translateX(-50%);
+  width:132px;height:5px;background:var(--ink);opacity:.85;border-radius:2px;
+}
+
+/* ---------- chassis (persistent panel legend) ---------- */
+.chassis{
+  flex:none;min-height:40px;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:6px 16px 10px;border-bottom:1px solid var(--ink);
+}
+.chassis .id{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+.chassis .id em{font-style:normal;font-weight:600;color:var(--graphite)}
+.chassis .datum{font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--graphite)}
+
+/* ---------- content column ---------- */
+.content{flex:1;display:flex;flex-direction:column;min-height:0;padding-top:12px}
+.sec{margin-top:var(--s6);padding:0 16px}
+.sec:first-child{margin-top:4px}
+.sec-h{display:flex;align-items:center;gap:8px;padding-bottom:8px}
+.sec-h .more{
+  margin-left:auto;font-size:11px;font-weight:600;color:var(--graphite);
+  min-height:32px;display:inline-flex;align-items:center;gap:2px;
+}
+.sec-note{font-size:11px;color:var(--text-secondary);padding:0 16px;margin-top:var(--s2)}
+
+/* ---------- modules (square, hairline, flat) ---------- */
+.mod{border:1px solid var(--border);background:var(--surface)}
+.mod.amber{border-color:color-mix(in srgb, var(--amber) 55%, var(--stone))}
+.mod-h{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:8px 12px;border-bottom:1px solid var(--hair);
+}
+.mod-b{padding:12px}
+.mod-b.tight{padding:8px 12px}
+.mod.parch{background:var(--surface-2);border-color:color-mix(in srgb, var(--stone) 70%, var(--parchment))}
+
+/* legends — instrument field labels (never stacked above display headings) */
+.lg{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--graphite);line-height:1.3}
+.lg.ink{color:var(--ink)}
+.lg .n{font-weight:500;color:color-mix(in srgb, var(--graphite) 70%, var(--porcelain))}
+
+/* spec key/value pairs */
+.kv{display:grid;grid-template-columns:128px 1fr;column-gap:12px;row-gap:7px;align-items:baseline}
+.kv>dt{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--graphite)}
+.kv>dd{font-size:13px;color:var(--ink)}
+.kv>dd b{font-weight:600}
+
+/* table rows */
+.rows{display:flex;flex-direction:column}
+.trow{
+  display:flex;align-items:center;gap:12px;min-height:44px;padding:8px 12px;
+  border-top:1px solid var(--hair);
+}
+.trow:first-child{border-top:0}
+.trow .glyph{width:20px;height:20px;flex:none;color:var(--graphite)}
+.trow .glyph.led{width:8px;height:8px}
+.trow .tx{flex:1;min-width:0}
+.trow .t{font-size:13px;font-weight:600;color:var(--ink);line-height:1.3}
+.trow .s{font-size:11px;color:var(--text-secondary);line-height:1.35;margin-top:1px}
+.trow .end{flex:none;text-align:right}
+.trow .amt{font-size:13px;font-weight:600;color:var(--ink)}
+.trow .dt{font-size:11px;color:var(--text-secondary)}
+.trow.press{cursor:default}
+.trow .chev{width:16px;height:16px;color:var(--stone);flex:none}
+
+/* date group headers inside ledgers */
+.dg{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--graphite);padding:14px 16px 6px}
+
+/* ---------- status LEDs + chips (label + color, never color alone) ---------- */
+.led{display:inline-block;width:8px;height:8px;flex:none}
+.led-grove{background:var(--grove)} .led-moss{background:var(--moss)}
+.led-amber{background:var(--amber)} .led-brick{background:var(--brick)}
+.led-ink{background:var(--ink)}     .led-graphite{background:var(--graphite)}
+.led-stone{background:var(--stone)}
+
+.chip{
+  display:inline-flex;align-items:center;gap:6px;padding:3px 8px;
+  border:1px solid var(--border);background:var(--tint-graphite);
+  font-size:11px;font-weight:600;color:var(--graphite);line-height:1.25;white-space:nowrap;
+}
+.chip-clarify{background:var(--tint-ink);border-color:color-mix(in srgb,var(--ink) 30%,var(--stone));color:var(--ink)}
+.chip-prepared{background:var(--tint-grove);border-color:color-mix(in srgb,var(--grove) 35%,var(--stone));color:var(--grove)}
+.chip-handling{background:var(--tint-graphite);border-color:color-mix(in srgb,var(--graphite) 35%,var(--stone));color:var(--graphite)}
+.chip-exception{background:var(--tint-amber);border-color:color-mix(in srgb,var(--amber) 45%,var(--stone));color:var(--amber)}
+.chip-attention{background:var(--tint-brick);border-color:color-mix(in srgb,var(--brick) 45%,var(--stone));color:var(--brick)}
+.chip-complete,.chip-verified{background:var(--tint-moss);border-color:color-mix(in srgb,var(--moss) 40%,var(--stone));color:var(--moss)}
+.chip-cancelled{background:var(--tint-graphite);border-color:color-mix(in srgb,var(--graphite) 35%,var(--stone));color:var(--graphite)}
+.chip-expired{background:var(--tint-parch);border-color:var(--stone);color:var(--graphite)}
+.chip-plain{background:var(--tint-parch);border-color:var(--stone);color:var(--graphite)}
+
+/* ---------- buttons (44-pt targets; square, machined) ---------- */
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  min-height:44px;padding:10px 16px;border:1px solid transparent;
+  font-family:var(--sans);font-size:14px;font-weight:600;line-height:1.2;
+  background:none;color:var(--ink);text-align:center;
+}
+.btn-pri{background:var(--grove);color:var(--white)}
+.btn-sec{background:var(--white);color:var(--ink);border-color:var(--ink)}
+.btn-qui{background:none;color:var(--graphite);min-height:44px}
+.btn-danger{background:var(--white);color:var(--brick);border-color:color-mix(in srgb,var(--brick) 55%,var(--stone))}
+.btn-row{display:flex;gap:8px}
+.btn-row .btn{flex:1}
+.btn-blk{width:100%}
+.btn .ic{width:16px;height:16px}
+
+/* option rows (C-02 / C-03 / C-07 choices) */
+.opt{
+  display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:10px 12px;
+  border:1px solid var(--border);background:var(--white);text-align:left;
+  font-family:var(--sans);color:var(--ink);
+}
+.opt .mark{width:14px;height:14px;flex:none;border:1px solid var(--graphite)}
+.opt .ot{font-size:14px;font-weight:600;line-height:1.3}
+.opt .os{font-size:11px;color:var(--text-secondary);margin-top:1px;line-height:1.35}
+.opt .delta{margin-left:auto;flex:none;font-size:13px;font-weight:600;color:var(--ink);text-align:right}
+.opt.recommended{border-color:var(--ink)}
+.opt.rec-mark::before{content:"";width:6px;height:100%;min-height:52px;flex:none}
+.opt.sel{background:var(--tint-grove);border-color:var(--grove)}
+.opt.sel .mark{background:var(--grove);border-color:var(--grove)}
+.opt.unavail{color:var(--graphite)}
+.opt.unavail .ot{color:var(--graphite);text-decoration:line-through}
+.opt-wrap{display:flex;flex-direction:column;gap:8px}
+.rec-flag{
+  font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--grove);
+}
+
+/* ---------- command bar (C-01) + rail ---------- */
+.dock{flex:none;margin-top:auto}
+.cmdbar{
+  display:flex;align-items:center;gap:10px;height:52px;margin:10px 16px 8px;
+  border:1px solid var(--border);background:var(--white);padding:0 4px 0 12px;
+}
+.cmdbar .tick{width:3px;height:20px;background:var(--grove);flex:none}
+.cmdbar .ph{flex:1;font-size:13px;color:var(--graphite);white-space:nowrap;overflow:visible}
+.cmdbar .mic{width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:var(--graphite);flex:none}
+.cmdbar.focused{border-color:var(--ink)}
+.cmdbar.focused .ph{color:var(--ink)}
+.cmdbar.listening{border-color:var(--grove)}
+.cmdbar .ph b{color:var(--ink);font-weight:500}
+
+.rail{
+  display:flex;border-top:1px solid var(--ink);background:var(--porcelain);
+  height:60px;
+}
+.rail a{
+  flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  color:var(--graphite);text-decoration:none;
+  font-size:11px;font-weight:600;
+}
+.rail a .ic{width:20px;height:20px}
+.rail a.on{color:var(--ink)}
+.rail a .rail-led{width:8px;height:8px;background:var(--stone)}
+.rail a.on .rail-led{background:var(--grove)}
+.rail .rail-lb{display:flex;align-items:center;gap:5px}
+
+/* ---------- modal sheet (true modal layers only get shadow) ---------- */
+.modal{position:absolute;inset:0;background:var(--scrim)}
+.sheet{
+  position:absolute;left:8px;right:8px;bottom:8px;
+  background:var(--transactional-surface);
+  border:1px solid var(--ink);
+  box-shadow:0 24px 64px color-mix(in srgb, var(--ink) 38%, transparent);
+}
+.sh-grab{display:flex;justify-content:center;padding:10px 0 2px}
+.sh-grab span{width:36px;height:4px;background:var(--stone)}
+
+/* ---------- C-05 authorization document ---------- */
+.c05-title{padding:12px 16px 2px;font-size:20px;font-weight:700;letter-spacing:-.01em;color:var(--ink);line-height:1.2}
+.c05-outcome{padding:2px 16px 12px;font-size:13px;color:var(--graphite);line-height:1.5}
+.blk{border-top:1px solid var(--hair);padding:10px 16px}
+.blk .blk-lg{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--graphite);margin-bottom:5px}
+.blk .blk-tx{font-size:13px;color:var(--ink);line-height:1.5}
+.blk .blk-tx li{list-style:none;padding:2px 0;display:flex;gap:8px;align-items:baseline}
+.blk .blk-tx li::before{content:"";width:4px;height:4px;background:var(--stone);flex:none;transform:translateY(-2px)}
+.blk.expo{background:var(--tint-parch)}
+.blk .cap{font-size:34px;font-weight:700;letter-spacing:-.01em;color:var(--ink);line-height:1.05}
+.blk .cap small{font-size:20px;font-weight:600}
+.pay{display:flex;align-items:center;gap:10px}
+.cardart{
+  width:44px;height:28px;flex:none;background:var(--grove);
+  border:1px solid color-mix(in srgb, var(--grove) 70%, var(--ink));
+  position:relative;
+}
+.cardart::after{content:"";position:absolute;inset:3px;border:1px solid color-mix(in srgb, var(--porcelain) 55%, var(--grove))}
+.pay .pn{font-size:13px;font-weight:600;color:var(--ink)}
+.pay .ps{font-size:11px;color:var(--text-secondary)}
+.protect{display:flex;align-items:center;gap:8px}
+.protect .tx{flex:1;font-size:12px;color:var(--ink);line-height:1.45}
+.protect .pl{font-size:10px;font-weight:600;letter-spacing:.04em;color:var(--graphite);white-space:nowrap}
+.c05-actions{display:flex;gap:8px;padding:12px 16px 16px}
+.faceid-note{display:flex;align-items:center;gap:6px;justify-content:center;font-size:11px;color:var(--graphite);padding:0 16px 12px}
+
+/* ---------- photography placeholder (sensor block) ---------- */
+.sensor{
+  position:relative;background:var(--sensor);
+}
+.sensor .reg{position:absolute;width:14px;height:14px;color:color-mix(in srgb, var(--porcelain) 45%, var(--sensor))}
+.sensor .reg::before,.sensor .reg::after{content:"";position:absolute;background:currentColor}
+.sensor .reg::before{left:50%;top:0;bottom:0;width:1px;transform:translateX(-.5px)}
+.sensor .reg::after{top:50%;left:0;right:0;height:1px;transform:translateY(-.5px)}
+.sensor .cap-plate{
+  position:absolute;left:12px;right:12px;bottom:12px;display:flex;gap:8px;align-items:flex-end;
+  color:color-mix(in srgb, var(--porcelain) 88%, var(--sensor));
+}
+.sensor .cap-plate .fig{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.sensor .cap-plate .dir{font-size:11px;line-height:1.4;color:color-mix(in srgb, var(--porcelain) 70%, var(--sensor))}
+.sensor .frame-in{position:absolute;inset:8px;border:1px solid color-mix(in srgb, var(--porcelain) 30%, var(--sensor))}
+
+/* ---------- misc ---------- */
+.ic{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:square;stroke-linejoin:miter;display:block;flex:none}
+.ic.sm{width:16px;height:16px}
+.ic.xs{width:12px;height:12px}
+.defs{position:absolute;width:0;height:0}
+.hr{height:1px;background:var(--hair);border:0}
+.note{font-size:11px;color:var(--text-secondary);line-height:1.5}
+.quote{
+  border-left:2px solid var(--stone);padding:2px 0 2px 12px;
+  font-size:14px;color:var(--ink);line-height:1.5;
+}
+.bigword{font-size:34px;font-weight:700;letter-spacing:-.015em;line-height:1.05}
+.searchbar{
+  display:flex;align-items:center;gap:8px;height:40px;margin:0 16px;
+  border:1px solid var(--border);background:var(--white);padding:0 12px;color:var(--graphite);
+  font-size:13px;
+}
+.filters{display:flex;gap:8px;padding:10px 16px 2px;flex-wrap:nowrap}
+.fchip{
+  flex:none;display:inline-flex;align-items:center;min-height:32px;padding:4px 12px;
+  border:1px solid var(--border);background:var(--white);
+  font-size:12px;font-weight:600;color:var(--graphite);
+}
+.fchip.on{background:var(--ink);border-color:var(--ink);color:var(--white)}
+
+/* iOS notification plate (S-19a) */
+.notif{
+  border:1px solid var(--border);background:var(--white);padding:12px 14px;
+  display:flex;gap:10px;align-items:flex-start;
+}
+.notif .nic{width:20px;height:20px;flex:none;color:var(--ink)}
+.notif .nt{font-size:13px;font-weight:600;line-height:1.3}
+.notif .nb{font-size:13px;color:var(--graphite);line-height:1.45;margin-top:2px}
+.notif .nwhen{font-size:11px;color:var(--graphite);margin-left:auto;flex:none}
+
+/* Live Activity surfaces (S-19b–d) */
+.la{border:1px solid var(--ink);background:var(--white);padding:12px 14px}
+.la-ex{border-color:color-mix(in srgb, var(--amber) 60%, var(--ink));background:var(--tint-amber)}
+
+/* stepper (C-14) */
+.steps{display:flex;flex-direction:column}
+.step{display:flex;gap:10px;padding:10px 12px;border-top:1px solid var(--hair);align-items:flex-start}
+.step:first-child{border-top:0}
+.step .lv{width:22px;flex:none;font-size:13px;font-weight:700;color:var(--graphite);text-align:center}
+.step .st{font-size:13px;font-weight:600;color:var(--ink)}
+.step .sd{font-size:11px;color:var(--text-secondary);line-height:1.4;margin-top:2px}
+.step.cur{background:var(--tint-grove)}
+.step.cur .lv{color:var(--grove)}
+
+/* timeline (C-10) */
+.tl{display:flex;flex-direction:column}
+.tl-e{display:flex;gap:12px;padding:7px 0;border-top:1px solid var(--hair)}
+.tl-e:first-child{border-top:0}
+.tl-e .tt{width:64px;flex:none;font-size:11px;color:var(--graphite);padding-top:2px}
+.tl-e .td{font-size:12px;color:var(--ink);line-height:1.45}
+.tl-e .td b{font-weight:600}
+.tl-e.hot .td{color:var(--amber)} .tl-e.bad .td{color:var(--brick)} .tl-e.ok .td{color:var(--moss)}
+
+/* onboarding */
+.ob-cta{padding:0 16px 20px;display:flex;flex-direction:column;gap:8px}
+.masthead{font-family:var(--serif);font-weight:400;color:var(--ink);letter-spacing:-.01em}
+.tile{
+  display:flex;align-items:center;gap:12px;min-height:56px;padding:8px 14px;
+  border:1px solid var(--border);background:var(--white);width:100%;text-align:left;
+  font-family:var(--sans);color:var(--ink);
+}
+.tile .ic{color:var(--graphite)}
+.tile .tt{font-size:14px;font-weight:600}
+.tile .chev{margin-left:auto;color:var(--stone)}

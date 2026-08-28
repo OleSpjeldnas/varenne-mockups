@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=393">
+<title>S-04 · Home — new member — Varenne (v5 Instrument)</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .greet{padding:16px}
+  .greet .g1{font-size:20px;font-weight:700;letter-spacing:-.01em}
+  .greet .g2{font-size:13px;color:var(--graphite);margin-top:4px;line-height:1.5}
+  .tiles{display:flex;flex-direction:column;gap:8px;padding:0 16px}
+  .tiles .tile .dm{margin-left:auto;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--graphite)}
+  .reassure{display:flex;align-items:center;gap:10px;margin:20px 16px 0;border:1px solid var(--hair);background:var(--tint-parch);padding:12px}
+  .zero{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 16px;margin-top:16px}
+  .zero .z{border:1px solid var(--hair);padding:10px}
+  .zero .z .z1{font-size:22px;font-weight:700;line-height:1}
+  .zero .z .z2{font-size:11px;color:var(--graphite);margin-top:4px}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="plate">V5 Instrument · S-04 · Home — new member (empty state) · Wed Aug 5, 9:52 AM</div>
+  <div class="device">
+    <div class="island"></div>
+    <div class="statusbar"><span>9:41</span>
+      <div class="sicons">
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><rect x="0" y="7" width="2.5" height="4"/><rect x="4" y="5" width="2.5" height="6"/><rect x="8" y="3" width="2.5" height="8"/><rect x="12" y="1" width="2.5" height="10"/></svg>
+        <svg width="15" height="11" viewBox="0 0 15 11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"><path d="M1.5 4.4a9 9 0 0 1 12 0M4 7a5.5 5.5 0 0 1 7 0"/><rect x="6.3" y="9.1" width="2.4" height="1.9" fill="currentColor" stroke="none"/></svg>
+        <svg width="24" height="12" viewBox="0 0 24 12" fill="none" stroke="currentColor"><rect x=".5" y=".5" width="20" height="11" stroke-width="1"/><rect x="2" y="2" width="14" height="8" fill="currentColor" stroke="none"/><path d="M22 4v4" stroke-width="1.4"/></svg>
+      </div>
+    </div>
+
+    <div class="chassis">
+      <span class="id">Varenne <em>· Home · Overview</em></span>
+      <span class="datum">Aug 5 · 9:52 AM</span>
+    </div>
+
+    <div class="content">
+      <div class="greet">
+        <div class="g1">Good morning, Alex.</div>
+        <div class="g2">Nothing is being handled yet. Start with one small thing.</div>
+      </div>
+
+      <div class="tiles">
+        <button class="tile"><svg class="ic"><use href="#i-basket"/></svg><span class="tt">Plan this week's groceries</span><span class="dm">Groceries</span></button>
+        <button class="tile"><svg class="ic"><use href="#i-repeat"/></svg><span class="tt">Review my subscriptions</span><span class="dm">Subscriptions</span></button>
+        <button class="tile"><svg class="ic"><use href="#i-plane"/></svg><span class="tt">Arrange a trip</span><span class="dm">Travel</span></button>
+        <button class="tile"><svg class="ic"><use href="#i-bill"/></svg><span class="tt">Take care of a bill</span><span class="dm">Bills</span></button>
+      </div>
+
+      <div class="reassure">
+        <svg class="ic" style="color:var(--grove)"><use href="#i-check"/></svg>
+        <div class="note" style="color:var(--text-primary)">Every request becomes a record you can review, change, or stop. Nothing spends money without your approval.</div>
+      </div>
+
+      <div class="zero">
+        <div class="z"><div class="z1">0</div><div class="z2">requests being handled</div></div>
+        <div class="z"><div class="z1">1</div><div class="z2">card connected · Amex ending 1005</div></div>
+      </div>
+    </div>
+
+    <div class="dock">
+      <div class="cmdbar">
+        <span class="tick"></span>
+        <span class="ph">Ask for anything — groceries, flights, bills, subscriptions</span>
+        <span class="mic"><svg class="ic"><use href="#i-mic"/></svg></span>
+      </div>
+      <nav class="rail">
+        <a class="on"><svg class="ic"><use href="#i-home"/></svg><span class="rail-lb"><i class="rail-led"></i>Home</span></a>
+        <a><svg class="ic"><use href="#i-ledger"/></svg><span class="rail-lb"><i class="rail-led"></i>Activity</span></a>
+        <a><svg class="ic"><use href="#i-wallet"/></svg><span class="rail-lb"><i class="rail-led"></i>Wallet</span></a>
+      </nav>
+    </div>
+    <div class="homebar" style="bottom:6px"></div>
+  </div>
+</div>
+<svg class="defs" aria-hidden="true"><defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11.4 12 4.2l8 7.2M6.4 10.2V19.8H17.6V10.2"/></symbol>
+<symbol id="i-ledger" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h7"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3.5 7.5h17v11h-17zM15 13h5.5M3.5 7.5 15 4"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><path d="M9 4.5h6v8a3 3 0 0 1-6 0zM6 11.5a6 6 0 0 0 12 0M12 17.5V20M9 20h6"/></symbol>
+<symbol id="i-basket" viewBox="0 0 24 24"><path d="M4 9h16l-2 10.5H6zM8.4 9 12 4.4 15.6 9M9.4 12.5v4M14.6 12.5v4"/></symbol>
+<symbol id="i-plane" viewBox="0 0 24 24"><path d="M3.5 19.5 20.5 4.5M14 4.5h6.5V11"/></symbol>
+<symbol id="i-repeat" viewBox="0 0 24 24"><path d="M4.5 8h13l-3-3M19.5 16h-13l3 3"/></symbol>
+<symbol id="i-bill" viewBox="0 0 24 24"><path d="M6 4.5h12v15H6zM9 9h6M9 12.5h6M9 16h3.5"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5 9.5 17.5 19.5 6.5"/></symbol>
+</defs></svg>
+<script defer src="../../slideshow.js"></script></body>
+</html>

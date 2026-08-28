@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varenne — S-06 · Clarification</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .pref-opt{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;padding:8px 16px;border:1px solid var(--ink);background:var(--white);font-family:inherit;font-size:17px;font-weight:600;color:var(--ink);text-align:left;margin-top:12px}
+  .pref-opt.selected{background:var(--grove);border-color:var(--grove);color:var(--white)}
+  .pref-opt .glyph{color:var(--graphite)}
+  .pref-opt.selected .glyph{color:var(--white)}
+</style>
+</head>
+<body>
+<main class="stack">
+<div class="frame">
+<div class="phone">
+  <div class="statusbar"><span class="sb-time">9:41</span><span class="sb-icons"><svg width="17" height="12" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="0.5"/><rect x="4.5" y="5" width="3" height="7" rx="0.5"/><rect x="9" y="2.5" width="3" height="9.5" rx="0.5"/><rect x="13.5" y="0" width="3" height="12" rx="0.5"/></svg><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 13 0"/><path d="M4 6.8a6.2 6.2 0 0 1 8 0"/><path d="M6.6 9.3a2.6 2.6 0 0 1 2.8 0"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none" stroke="currentColor" stroke-width="1"><rect x="0.5" y="0.5" width="21" height="11" rx="3"/><rect x="2.5" y="2.5" width="14" height="7" rx="1.5" fill="currentColor" stroke="none"/><path d="M23.5 4v4"/></svg></span></div>
+  <div class="notch"></div>
+
+  <div class="masthead">
+    <a class="wordmark" href="#">Varenne<b>.</b></a>
+    <a class="nav-ask" href="#" aria-label="Close"><span class="glyph"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></span></a>
+  </div>
+
+  <div class="hero" style="padding-top:28px">
+    <span class="chip chip-clarifying"><span class="dot"></span>One choice before I continue</span>
+    <h1 class="hero-title" style="font-size:47px;margin-top:16px">Which direction<br>feels right?</h1>
+    <p class="hero-meta">One question, because the answer is unknown and it changes the basket. Everything else is already decided.</p>
+  </div>
+
+  <div class="section" style="margin-top:30px">
+    <div class="marker"></div>
+    <p class="section-t">Preference card</p>
+
+    <button class="pref-opt" aria-label="Fish-forward">
+      <span class="glyph"><svg viewBox="0 0 24 24"><path d="M3 12c3-4.5 7.5-6.5 12-6 2 .2 3.6 1 4.5 2L17 12l2.5 4c-.9 1-2.5 1.8-4.5 2-4.5.5-9-1.5-12-6Z"/><path d="M7 9.5v5"/></svg></span>
+      Fish-forward
+    </button>
+
+    <button class="pref-opt selected" aria-label="Balanced, selected">
+      <span class="glyph"><svg viewBox="0 0 24 24"><path d="m4 12.5 5.5 5.5L20 6.5"/></svg></span>
+      Balanced
+      <span class="exc-reco" style="margin-left:auto">Selected</span>
+    </button>
+
+    <button class="pref-opt" aria-label="Mostly vegetarian">
+      <span class="glyph"><svg viewBox="0 0 24 24"><path d="M12 20V9"/><path d="M12 9c0-4 3-6 7-6 0 4-3 6-7 6Z"/><path d="M12 13c0-3-2.5-4.8-6-4.8 0 3.4 2.5 4.8 6 4.8Z"/></svg></span>
+      Mostly vegetarian
+    </button>
+
+    <p style="margin:16px 0 0">
+      <a class="btn-link" href="#">You decide</a>
+    </p>
+    <p class="captionline" style="margin-top:6px">The concierge chooses using known preferences. Once learned, this screen never appears again for this request.</p>
+  </div>
+
+  <div class="spacer"></div>
+  <div class="safebar"></div>
+
+</div>
+<p class="frame-label">S-06 · Clarification — one question, 2–4 options, “You decide” escape · selection advances immediately</p>
+</div>
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varenne — X-5 · Face ID declined</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<main class="stack">
+<div class="frame">
+<div class="phone">
+
+  <!-- the sheet remains, dimmed beneath the Face ID prompt -->
+  <div style="position:absolute;inset:0;z-index:50">
+    <div class="statusbar"><span class="sb-time">9:41</span><span class="sb-icons"><svg width="17" height="12" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="0.5"/><rect x="4.5" y="5" width="3" height="7" rx="0.5"/><rect x="9" y="2.5" width="3" height="9.5" rx="0.5"/><rect x="13.5" y="0" width="3" height="12" rx="0.5"/></svg><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 13 0"/><path d="M4 6.8a6.2 6.2 0 0 1 8 0"/><path d="M6.6 9.3a2.6 2.6 0 0 1 2.8 0"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none" stroke="currentColor" stroke-width="1"><rect x="0.5" y="0.5" width="21" height="11" rx="3"/><rect x="2.5" y="2.5" width="14" height="7" rx="1.5" fill="currentColor" stroke="none"/><path d="M23.5 4v4"/></svg></span></div>
+    <div class="masthead"><a class="wordmark" href="#">Varenne<b>.</b></a><nav class="navlinks"><a class="navlink active" href="#">Home</a><a class="navlink" href="#">Activity</a><a class="navlink" href="#">Wallet</a></nav></div>
+    <div class="hero" style="padding-top:24px"><h1 class="hero-title" style="font-size:44px">Ready for your<br>approval.</h1></div>
+  </div>
+  <div class="scrim"></div>
+  <div class="notch"></div>
+
+  <!-- C-05 remains on screen under the prompt: the sheet does not dismiss on failure -->
+  <section class="sheet authsheet" style="top:150px;position:absolute" role="dialog" aria-label="Authorization sheet: authorize up to $120, expires tonight. Face ID not recognized.">
+    <div class="grabber"></div>
+
+    <h2 class="as-title">Authorize this grocery order</h2>
+    <p class="as-outcome">Four balanced dinners, delivered Wednesday before 6:30 PM.</p>
+
+    <div class="as-cap">
+      <span class="as-cap-label">Maximum total</span>
+      <span class="as-cap-amount">$120</span>
+    </div>
+
+    <div class="as-pay">
+      <div class="cardart"><span>AX</span></div>
+      <div style="min-width:0">
+        <p class="as-pay-name">Amex Platinum ending 1005</p>
+        <p class="as-pay-note">Tokenized credential · Varenne never receives your password</p>
+      </div>
+    </div>
+
+    <div class="as-block">
+      <div class="as-label"><span class="glyph"><svg viewBox="0 0 24 24"><path d="m4 12.5 5.5 5.5L20 6.5"/></svg></span>Allowed without asking</div>
+      <p class="as-text">Equivalent produce and brand substitutions are allowed.</p>
+    </div>
+
+    <div class="as-block">
+      <div class="as-label"><span class="glyph"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.7 9.4a2.4 2.4 0 1 1 3.3 2.2c-.7.3-1 .8-1 1.5v.3"/><path d="M12 16.4v.1"/></svg></span>Will ask before</div>
+      <p class="as-text">Approval is required before changing primary proteins or exceeding the limit.</p>
+    </div>
+
+    <p class="as-duration"><span class="glyph"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>One-time authorization. Expires tonight.</p>
+
+    <button class="as-protection">
+      <span class="glyph"><svg viewBox="0 0 24 24"><rect x="5.5" y="10.5" width="13" height="9" rx="1.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg></span>
+      Protected purchase — covered up to the authorized total
+      <span class="as-legal">[pending partner/legal]</span>
+      <span class="chev glyph"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></span>
+    </button>
+
+    <div class="as-actions">
+      <button class="btn btn-secondary">Edit</button>
+      <button class="btn btn-primary" aria-label="Try Face ID again for Delegate: authorize up to $120">Delegate</button>
+    </div>
+  </section>
+
+  <!-- Face ID prompt, declined state: neutral, no urgency -->
+  <div style="position:absolute;inset:0;z-index:70;display:flex;align-items:center;justify-content:center">
+    <div class="plate" style="width:300px;padding:24px;text-align:center;box-shadow:var(--shadow-modal)">
+      <span class="glyph graphite" style="width:56px;height:56px;margin:0 auto"><svg viewBox="0 0 24 24"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M9 9.2v1.6M15 9.2v1.6M9.4 15a4 4 0 0 0 5.2 0"/></svg></span>
+      <p style="margin:12px 0 0;font-size:17px;font-weight:600">Face ID not recognized</p>
+      <p style="margin:8px 0 0;font-size:13.5px;color:var(--graphite);line-height:1.5">The sheet stays exactly as it was. Try Face ID again, or cancel and return later — nothing changes either way.</p>
+      <div style="display:flex;gap:10px;margin-top:16px">
+        <button class="btn btn-secondary" style="min-height:44px;font-size:14px">Cancel</button>
+        <button class="btn btn-primary" style="min-height:44px;font-size:14px" aria-label="Try Face ID again">Try again</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+<p class="frame-label">X-5 · Face ID declined — sheet remains, neutral copy, no urgency theater, 44-pt actions</p>
+</div>
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

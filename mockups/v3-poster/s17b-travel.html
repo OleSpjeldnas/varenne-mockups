@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varenne — S-17b · Travel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  /* C-03 option cards */
+  .plate-tight{padding:4px 16px}
+  .marker{margin-bottom:4px}
+  .row{padding:8px 0}
+  .row-t{font-size:14px}
+  .row-s{font-size:12px;margin-top:2px}
+  .kv{padding:4px 0;font-size:12.5px}
+  .ledger-t{font-size:14px}
+  .amount{font-size:14px}
+  .ledger-chiprow{margin-top:2px}
+  .ledger-chiprow .chip{height:22px}
+  .dock-field,.dock-mic{height:44px}
+  .masthead{padding:8px 12px}
+  .masthead .chip{height:22px}
+  .opt{border:1px solid var(--border-strong);background:var(--white);padding:6px 16px;margin-top:4px}
+  .opt.rec{border-color:var(--grove)}
+  .opt-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+  .opt-times{font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}
+  .opt-price{font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}
+  .opt-attr{font-size:12.5px;color:var(--graphite);margin-top:2px;line-height:1.35}
+  .opt-reason{margin-top:4px;padding-top:2px;border-top:1px solid var(--border);font-size:13px;font-weight:600;color:var(--grove)}
+</style>
+</head>
+<body>
+<main class="stack">
+<div class="frame">
+<div class="phone">
+  <div class="statusbar"><span class="sb-time">9:41</span><span class="sb-icons"><svg width="17" height="12" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="0.5"/><rect x="4.5" y="5" width="3" height="7" rx="0.5"/><rect x="9" y="2.5" width="3" height="9.5" rx="0.5"/><rect x="13.5" y="0" width="3" height="12" rx="0.5"/></svg><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 13 0"/><path d="M4 6.8a6.2 6.2 0 0 1 8 0"/><path d="M6.6 9.3a2.6 2.6 0 0 1 2.8 0"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none" stroke="currentColor" stroke-width="1"><rect x="0.5" y="0.5" width="21" height="11" rx="3"/><rect x="2.5" y="2.5" width="14" height="7" rx="1.5" fill="currentColor" stroke="none"/><path d="M23.5 4v4"/></svg></span></div>
+  <div class="notch"></div>
+
+  <div class="masthead">
+    <a class="wordmark" href="#" style="display:flex;align-items:center;gap:8px"><span class="glyph sm"><svg viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></span>Varenne<b>.</b></a>
+    <span class="chip chip-prepared"><span class="dot"></span>Level 2 · One-time authorization</span>
+  </div>
+
+  <div class="hero" style="padding-top:4px;padding-bottom:0">
+    <h1 class="hero-title" style="font-size:38px">Travel</h1>
+    <p class="hero-meta" style="margin-top:2px">Zurich · Thursday to Sunday · disruption watch on</p>
+  </div>
+
+  <!-- itinerary + traveler profile -->
+  <div class="section" style="margin-top:8px">
+    <div class="marker"></div>
+    <p class="section-t">Upcoming trip</p>
+    <div class="plate plate-tight" style="margin-top:4px">
+      <p class="row-t">New York &rarr; Zurich · Swiss Business</p>
+      <p class="row-s" style="margin-top:2px">Out Sep 17, 6:10 PM · return Sep 20 · seats and fare terms in Activity</p>
+      <p class="row-s" style="margin-top:2px;color:var(--moss-text)">I will watch for schedule changes.</p>
+      <div class="kv" style="margin-top:2px"><span class="kv-k">Traveler</span><span class="kv-v">Alex Morgan · aisle seat · nonstop preferred</span></div>
+    </div>
+  </div>
+
+  <!-- the recommendation that was booked (C-03), recommended first -->
+  <div class="section" style="margin-top:8px">
+    <div class="marker"></div>
+    <p class="section-t">Three nonstops, no endless grid</p>
+
+    <div class="opt rec">
+      <div class="opt-top"><span class="opt-times">6:10 PM</span><span class="opt-price">$4,418</span></div>
+      <p class="opt-attr">Swiss Business · nonstop JFK–ZRH · arrives 8:20 AM · fully changeable, refundable</p>
+      <p class="opt-reason">Best schedule, remains changeable — recommended and booked</p>
+    </div>
+
+    <p class="captionline" style="margin-top:2px">Two further nonstops (9:45 PM, 5:55 PM) were prepared and declined.</p>
+  </div>
+
+  <!-- loyalty + watch -->
+  <div class="section" style="margin-top:8px">
+    <div class="marker"></div>
+    <p class="section-t">Loyalty &amp; watches</p>
+    <div class="row" style="padding-top:4px">
+      <span class="glyph"><svg viewBox="0 0 24 24"><path d="M21 4 3.5 10.5l6 2.5 2.5 6L21 4Z"/></svg></span>
+      <div class="row-main"><p class="row-t">United MileagePlus</p><p class="row-s">Not connected · apply status to the return leg?</p></div>
+      <a class="btn-link" href="#" style="min-height:40px;font-size:13px">Connect</a>
+    </div>
+    <div class="row" style="padding-top:4px;padding-bottom:4px">
+      <span class="glyph graphite"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+      <div class="row-main"><p class="row-t">Fare watch</p><p class="row-s">Zurich Sep 17 · alerting only on refundable drops</p></div>
+    </div>
+  </div>
+
+  <!-- filtered ledger of this domain's records -->
+  <div class="section" style="margin-top:8px;margin-bottom:0">
+    <div class="marker"></div>
+    <div class="section-h"><p class="section-t">Travel records</p><a class="section-link" href="#">All travel</a></div>
+    <div class="ledger-row" style="padding:4px 0 8px">
+      <span class="glyph"><svg viewBox="0 0 24 24"><path d="M21 4 3.5 10.5l6 2.5 2.5 6L21 4Z"/></svg></span>
+      <div class="ledger-main"><p class="ledger-t">Zurich, Thursday to Sunday</p><div class="ledger-chiprow"><span class="chip chip-completed"><span class="dot"></span>Booked</span></div></div>
+      <div class="ledger-r"><p class="amount">$4,418</p><p class="date">Sep 12</p></div>
+    </div>
+    <div class="ledger-row" style="padding:4px 0 8px">
+      <span class="glyph"><svg viewBox="0 0 24 24"><path d="M21 4 3.5 10.5l6 2.5 2.5 6L21 4Z"/></svg></span>
+      <div class="ledger-main"><p class="ledger-t">London, long weekend</p><div class="ledger-chiprow"><span class="chip chip-verified"><span class="dot"></span>Flew · verified</span></div></div>
+      <div class="ledger-r"><p class="amount">$2,940</p><p class="date">Feb 12</p></div>
+    </div>
+  </div>
+
+  <div class="spacer" style="min-height:4px"></div>
+
+  <div class="dock" style="padding-top:8px;padding-bottom:20px">
+    <div class="dock-field" style="font-size:14px">Move my Zurich flight a day earlier</div>
+    <div class="dock-mic" aria-label="Speak a request"><span class="glyph white"><svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3Z"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18.5V21"/></svg></span></div>
+  </div>
+
+</div>
+<p class="frame-label">S-17b · Travel workspace — itinerary card, traveler profile, loyalty, fare watch, travel records + the recommendation that was booked (C-03) · primary action is always Continue into the authorization sheet, never a direct “Book.”</p>
+</div>
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

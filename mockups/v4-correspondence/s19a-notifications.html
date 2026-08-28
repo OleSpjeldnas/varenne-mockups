@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-19a · Notifications — Varenne, The Correspondence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .type-tag{font-size:11.5px;color:var(--text-secondary);margin:0 2px 8px;display:flex;align-items:center;gap:8px}
+  .type-tag::after{content:"";flex:1;border-top:1px solid var(--rule)}
+</style>
+</head>
+<body>
+<main class="stage">
+  <div class="device" style="background:var(--porcelain)">
+    <header class="statusbar" style="color:var(--ink)">
+      <span class="num">9:41</span>
+      <span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="none" aria-hidden="true"><path d="M1 11h2M5 8v3M9 5v6M13 2v9M17 0v11" stroke="#171714" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M1 4.4A10.2 10.2 0 0 1 15 4.4M3.6 7a6.5 6.5 0 0 1 8.8 0M6.2 9.5a2.8 2.8 0 0 1 3.6 0" stroke="#171714" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="11.2" r="1" fill="#171714"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none" aria-hidden="true"><rect x=".7" y=".7" width="20" height="10.6" rx="3" stroke="#171714" stroke-width="1.2"/><rect x="2.5" y="2.5" width="13" height="7" rx="1.6" fill="#171714"/><path d="M22.8 4v4a2.2 2.2 0 0 0 0-4Z" fill="#171714"/></svg>
+      </span>
+    </header>
+
+    <div class="lockwrap">
+      <p class="lock-clock num">9:41</p>
+      <p class="lock-date num">Wednesday, September 16</p>
+
+      <!-- four notifications, and only these four kinds exist -->
+      <div style="margin-top:30px;display:flex;flex-direction:column;gap:26px">
+
+        <div>
+          <p class="type-tag">Approval</p>
+          <div class="notif">
+            <span class="notif-avatar" aria-hidden="true">V</span>
+            <div style="flex:1;min-width:0">
+              <div class="notif-head"><span class="notif-app">Varenne</span><span class="notif-time num">now</span></div>
+              <p class="notif-title">Ready for your approval</p>
+              <p class="notif-body num">Ready to book: nonstop to Zurich, $1,184.</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <p class="type-tag">Exception</p>
+          <div class="notif" style="border-color:var(--amber-line);background:color-mix(in srgb,var(--amber) 5%,var(--white))">
+            <span class="notif-avatar" aria-hidden="true">V</span>
+            <div style="flex:1;min-width:0">
+              <div class="notif-head"><span class="notif-app">Varenne</span><span class="notif-time num">2h ago</span></div>
+              <p class="notif-title">One choice before I continue</p>
+              <p class="notif-body num">The fare changed by $86. Approve or keep looking?</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <p class="type-tag">Completion</p>
+          <div class="notif">
+            <span class="notif-avatar" aria-hidden="true">V</span>
+            <div style="flex:1;min-width:0">
+              <div class="notif-head"><span class="notif-app">Varenne</span><span class="notif-time num">5:52 PM yesterday</span></div>
+              <p class="notif-title">Your request is handled</p>
+              <p class="notif-body num">Handled. Your groceries arrive 5:00–6:00 PM.</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <p class="type-tag">Proactive</p>
+          <div class="notif">
+            <span class="notif-avatar" aria-hidden="true">V</span>
+            <div style="flex:1;min-width:0">
+              <div class="notif-head"><span class="notif-app">Varenne</span><span class="notif-time num">8:02 AM</span></div>
+              <p class="notif-title">A subscription is increasing</p>
+              <p class="notif-body num">Your streaming plan rises to $29.99 next week. Cancel or keep it?</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="small" style="margin-top:auto;text-align:center;line-height:1.6">Five triggers exist in total. The fifth, a time-sensitive risk, is rare by design and looks like the exception above.</p>
+    </div>
+    <span class="home-indicator" aria-hidden="true"></span>
+  </div>
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

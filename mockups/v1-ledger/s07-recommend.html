@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-07 — The plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"><button class="side-link" style="padding:0;min-height:44px;background:none;border:0;font:inherit;color:var(--graphite)">‹ Choice</button></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r">Groceries</span>
+      </div>
+      <div class="dbl"></div>
+    </header>
+
+    <main class="sheet" style="padding-top:20px">
+
+      <!-- the prepared recommendation: a plan, not a basket (BB §11.4) -->
+      <section>
+        <p class="lbl">Prepared · 2:11 PM</p>
+        <h1 class="doc-title" style="margin-top:10px">Four balanced dinners</h1>
+      </section>
+
+      <!-- plan summary as a specification sheet: label | rule | value -->
+      <section class="sec" style="margin-top:16px">
+        <div class="sec-head"><span class="t">The plan</span></div>
+        <div class="kv"><span class="k">Prep</span><span class="dots"></span><span class="v">Standard</span></div>
+        <div class="kv"><span class="k">Delivery</span><span class="dots"></span><span class="v">Wednesday before 6:30 PM</span></div>
+        <div class="kv"><span class="k">Budget</span><span class="dots"></span><span class="v">Around $120</span></div>
+        <div class="kv"><span class="k">Merchant</span><span class="dots"></span><span class="v">Whole Foods</span></div>
+      </section>
+
+      <!-- no product grid. Item-level detail is one step away. -->
+      <section class="sec">
+        <div class="sec-head sec-head--soft"><span class="t">Under the plan</span><span class="more">Edit items</span></div>
+        <div class="kv kv--mut"><span class="k">Proteins, four kinds</span><span class="dots"></span><span class="v">4</span></div>
+        <div class="kv kv--mut"><span class="k">Produce, seasonal equivalents</span><span class="dots"></span><span class="v">11</span></div>
+        <div class="kv kv--mut"><span class="k">Pantry assumed on hand</span><span class="dots"></span><span class="v">oil, grains, spices</span></div>
+      </section>
+
+      <!-- grant moment, already concluded (T5): connected mid-task, chip form -->
+      <section class="sec">
+        <div class="sec-head sec-head--soft"><span class="t">Connection made for this task</span></div>
+        <div class="blk" style="border-top:0">
+          <div class="bl"><span class="lbl">Whole Foods</span></div>
+          <div class="bv">
+            <p class="val"><span class="chip chip--moss">Connected</span></p>
+            <ul class="lines" style="margin-top:8px">
+              <li>Can use purchase history and place grocery orders under $150</li>
+              <li>Must ask before premium substitutions</li>
+              <li>Last used today</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <p class="note">Money moves only after you sign the authorization. Nothing is committed on this page.</p>
+        <div class="btnrow">
+          <button class="btn btn--sec" style="flex:1">Edit</button>
+          <button class="btn btn--pri" style="flex:1.8">Continue</button>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>

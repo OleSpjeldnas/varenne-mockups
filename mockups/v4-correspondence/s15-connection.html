@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S-15 · Connection — Varenne, The Correspondence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .ceremony-label{font-size:11.5px;color:var(--text-secondary);letter-spacing:.02em;margin-bottom:8px}
+</style>
+</head>
+<body>
+<main class="stage">
+  <div class="device">
+    <header class="statusbar">
+      <span class="num">9:41</span>
+      <span class="sb-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="none" aria-hidden="true"><path d="M1 11h2M5 8v3M9 5v6M13 2v9M17 0v11" stroke="#171714" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M1 4.4A10.2 10.2 0 0 1 15 4.4M3.6 7a6.5 6.5 0 0 1 8.8 0M6.2 9.5a2.8 2.8 0 0 1 3.6 0" stroke="#171714" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="11.2" r="1" fill="#171714"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none" aria-hidden="true"><rect x=".7" y=".7" width="20" height="10.6" rx="3" stroke="#171714" stroke-width="1.2"/><rect x="2.5" y="2.5" width="13" height="7" rx="1.6" fill="#171714"/><path d="M22.8 4v4a2.2 2.2 0 0 0 0-4Z" fill="#171714"/></svg>
+      </span>
+    </header>
+
+    <header class="letterhead">
+      <div class="lh-top">
+        <p class="lh-mark">Varenne</p>
+        <p class="lh-meta num">Connection · United<br>Wednesday, September 16</p>
+      </div>
+      <div class="lh-rules"></div>
+    </header>
+
+    <div class="device-scroll" style="padding-bottom:24px">
+      <!-- the connection as it stands -->
+      <div style="padding:16px var(--gutter) 0">
+        <section class="sheet note sheet--white">
+          <div class="note-dateline">
+            <span class="who">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.2 8.8 13.8 2.4 10 14l-2.3-4-5.5-1.2Z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>United · MileagePlus</span>
+            </span>
+            <span class="pill pill--completed">Active</span>
+          </div>
+          <p class="lede" style="max-width:32ch">Connected while booking Zurich, September 12.</p>
+          <div style="height:14px"></div>
+          <div class="kv"><span class="kv-key">Can</span><span class="kv-val">View and manage trips</span></div>
+          <div class="kv"><span class="kv-key">Cannot</span><span class="kv-val">Redeem miles without approval</span></div>
+          <div class="kv"><span class="kv-key">Last used</span><span class="kv-val num">Yesterday · applied status to your return leg</span></div>
+          <div class="kv"><span class="kv-key">Scope</span><span class="kv-val">Trips only · expires when the trip ends</span></div>
+        </section>
+      </div>
+
+      <div style="padding:14px var(--gutter) 0">
+        <div class="btn-row">
+          <button class="btn btn--secondary">Pause</button>
+          <button class="btn btn--secondary" aria-label="Revoke the United connection, effective immediately">Revoke</button>
+        </div>
+        <p class="small" style="margin-top:10px;text-align:center">Revoking takes one confirmation and is immediate. No questions.</p>
+      </div>
+
+      <!-- the grant ceremony, as it happened: three documents -->
+      <div style="padding:26px var(--gutter) 0">
+        <p class="desk-label"><span>The grant, as it happened</span></p>
+
+        <p class="ceremony-label">1 · Proposed, mid-task</p>
+        <section class="auth" style="padding:16px 18px 18px" aria-label="Connect United, authorization anatomy">
+          <div class="auth-head">
+            <span class="auth-head-brand">Varenne · for your approval</span>
+            <span class="auth-seal" aria-hidden="true">V</span>
+          </div>
+          <h2 class="auth-title" style="font-size:17px">Connect United</h2>
+          <p class="auth-outcome" style="font-size:14px">Use your MileagePlus status and manage this trip.</p>
+          <div class="auth-block auth-block--amount" style="margin-top:12px;padding:10px 0 9px">
+            <div><p class="auth-label">Scope</p><p class="auth-amount num" style="font-size:22px">This trip only</p></div>
+          </div>
+          <div class="auth-block" style="margin-top:11px">
+            <p class="auth-label">Allowed without asking</p>
+            <ul class="auth-lines"><li>Can view and manage trips.</li></ul>
+          </div>
+          <div class="auth-block" style="margin-top:11px">
+            <p class="auth-label">Will ask before</p>
+            <ul class="auth-lines"><li>Cannot redeem miles without approval.</li></ul>
+          </div>
+          <div class="auth-block" style="margin-top:11px">
+            <p class="auth-label">Duration</p>
+            <p class="auth-line" style="font-size:14px">Until the trip ends, September 20. Revoke anytime in Wallet.</p>
+          </div>
+          <div class="auth-block" style="margin-top:11px">
+            <p class="auth-label">Protection</p>
+            <p class="auth-line" style="font-size:14px">Revoking is immediate and takes effect everywhere. <em class="pending">[pending partner/legal]</em></p>
+          </div>
+          <div class="auth-actions" style="margin-top:16px">
+            <button class="btn btn--secondary">Not now</button>
+            <button class="btn btn--primary" aria-label="Connect United for this trip, confirmed with Face ID">Connect</button>
+          </div>
+          <p class="auth-faceid">Connect is confirmed with Face ID.</p>
+        </section>
+
+        <div style="height:20px"></div>
+        <p class="ceremony-label">2 · The app-to-app hop, simulated</p>
+        <section class="sheet sheet--white note" style="padding:16px 18px">
+          <div class="note-dateline" style="margin-bottom:10px">
+            <span class="who" style="font-weight:600;color:var(--ink)">United · MileagePlus</span>
+            <span class="small num">Sep 12 · 10:02 PM</span>
+          </div>
+          <p class="lede" style="font-size:15px">United asks: allow Varenne to view and manage trips for this booking?</p>
+          <div style="height:12px"></div>
+          <div class="btn-row">
+            <button class="btn btn--paper">Deny</button>
+            <button class="btn btn--primary" aria-label="Allow, confirmed with Face ID">Allow · Face ID</button>
+          </div>
+        </section>
+
+        <div style="height:20px"></div>
+        <p class="ceremony-label">3 · Back to the task, confirmed</p>
+        <section class="sheet" style="padding:14px 18px;display:flex;align-items:center;gap:12px">
+          <span class="postmark postmark--moss" style="width:44px;height:44px" aria-hidden="true">
+            <svg viewBox="0 0 72 72" fill="none">
+              <circle cx="36" cy="36" r="33.5" stroke="currentColor" stroke-width="1.6"/>
+              <path d="m26 37 7 7 14-15" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span style="flex:1">
+            <span class="row-title">United connected</span>
+            <span class="row-sub num" style="display:block">Status applied to your return leg · Sep 12, 10:03 PM</span>
+          </span>
+        </section>
+        <p class="small" style="padding:12px 2px 0">Declining the grant never blocks the task. It only gives up the benefit.</p>
+      </div>
+    </div>
+
+    <span class="home-indicator" aria-hidden="true"></span>
+  </div>
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

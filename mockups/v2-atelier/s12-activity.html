@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varenne · S-12 Activity</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  .arow{display:flex;align-items:center;gap:11px;min-height:50px;padding:4px 0}
+  .arow+.arow{border-top:1px solid var(--line)}
+  .arow .t{font:600 13.5px/1.3 var(--sans)}
+  .arow .r{text-align:right}
+  .arow .amt2{font:600 13px/1.2 var(--sans);font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1}
+  .fchip{display:inline-flex;align-items:center;min-height:28px;padding:0 13px;border-radius:var(--r-pill);font:600 12.5px/1 var(--sans);background:var(--soft);color:var(--graphite)}
+  .fchip.on{background:var(--grove);color:var(--white)}
+</style>
+</head>
+<body>
+<main class="stage">
+  <div class="panel">
+    <p class="cap"><b>S-12 · Activity</b> — the system of record. Filters are the only categorization; one ledger, every domain, all states.</p>
+    <div class="phone">
+      <div class="island"></div>
+      <div class="sbar"><span class="tnum">4:32 PM</span>
+        <span class="sicons">
+          <svg width="18" height="12" viewBox="0 0 18 12" fill="var(--ink)"><rect x="0" y="7.5" width="3" height="4.5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2.5" width="3" height="9.5" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+          <svg width="17" height="12" viewBox="0 0 17 12" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.2a11 11 0 0 1 14 0"/><path d="M4.2 7a7 7 0 0 1 8.6 0"/><path d="M7 9.6a3.2 3.2 0 0 1 3 0"/></svg>
+          <svg width="26" height="13" viewBox="0 0 26 13" fill="none"><rect x="1" y="1" width="20" height="11" rx="3.5" stroke="var(--ink)" stroke-opacity=".4"/><rect x="3" y="3" width="13" height="7" rx="1.8" fill="var(--ink)"/><path d="M23.5 4.5v4" stroke="var(--ink)" stroke-opacity=".5" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </span>
+      </div>
+      <div class="screen">
+        <div class="content" style="padding:4px 24px 0">
+          <div class="spread">
+            <h1 class="h1" style="font-size:24px">Activity</h1>
+            <a class="iconbtn" href="s05-compose.html" aria-label="Ask the concierge">
+              <svg class="ic ic-s" viewBox="0 0 24 24"><rect x="9.25" y="3" width="5.5" height="10.5" rx="2.75"/><path d="M6 11.5a6 6 0 0 0 12 0"/><path d="M12 17.5V21"/></svg>
+            </a>
+          </div>
+
+          <div class="card card--sm rowline" style="margin-top:10px;min-height:42px;border-radius:var(--r-pill);padding:10px 16px">
+            <svg class="ic ic-s" viewBox="0 0 24 24" style="color:var(--graphite)"><circle cx="11" cy="11" r="6.2"/><path d="M15.6 15.6 20.5 20.5"/></svg>
+            <span class="micro">Search requests and merchants</span>
+          </div>
+
+          <div class="mt10" style="display:flex;gap:6px;flex-wrap:wrap">
+            <span class="fchip on">All</span><span class="fchip">Needs attention</span><span class="fchip">In progress</span><span class="fchip">Completed</span>
+            <span class="fchip">Groceries</span><span class="fchip">Travel</span><span class="fchip">Subscriptions</span><span class="fchip">Bills</span>
+          </div>
+
+          <div class="card mt12" style="padding:6px 16px">
+            <p class="micro" style="padding:8px 0 2px">Today</p>
+            <div class="arow">
+              <span class="glyph glyph--sm glyph--brick" style="width:30px;height:30px"><svg class="ic ic-xs" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.8v4.7"/><path d="M12 16.2h.01"/></svg></span>
+              <span style="flex:1"><span class="t">Gym cancellation</span><span style="display:block;margin-top:3px"><span class="chip chip-brick" style="min-height:20px;font-size:11.5px;padding:0 9px"><span class="dot" style="width:6px;height:6px"></span>Needs attention</span></span></span>
+              <span class="r"><span class="amt2">No charge</span><span class="micro tnum" style="display:block;margin-top:3px">Today</span></span>
+            </div>
+            <div class="arow">
+              <span class="glyph glyph--sm" style="width:30px;height:30px"><svg class="ic ic-xs" viewBox="0 0 24 24"><path d="M5.5 8.5h13l-1.2 11a1.8 1.8 0 0 1-1.8 1.6H8.5a1.8 1.8 0 0 1-1.8-1.6l-1.2-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg></span>
+              <span style="flex:1"><span class="t">This week’s groceries</span><span style="display:block;margin-top:3px"><span class="chip chip-handling" style="min-height:20px;font-size:11.5px;padding:0 9px"><span class="dot" style="width:6px;height:6px"></span>Being handled</span></span></span>
+              <span class="r"><span class="amt2">$120 max</span><span class="micro tnum" style="display:block;margin-top:3px">Today</span></span>
+            </div>
+
+            <p class="micro" style="padding:10px 0 2px">This week</p>
+            <div class="arow">
+              <span class="glyph glyph--sm" style="width:30px;height:30px"><svg class="ic ic-xs" viewBox="0 0 24 24"><path d="M16.5 3.5 20 7l-3.5 3.5"/><path d="M4 12V9.8A2.8 2.8 0 0 1 6.8 7H20"/><path d="M7.5 20.5 4 17l3.5-3.5"/><path d="M20 12v2.2a2.8 2.8 0 0 1-2.8 2.8H4"/></svg></span>
+              <span style="flex:1"><span class="t">Paramount+</span><span style="display:block;margin-top:3px"><span class="chip chip-moss" style="min-height:20px;font-size:11.5px;padding:0 9px"><span class="dot" style="width:6px;height:6px"></span>Cancelled</span></span></span>
+              <span class="r"><span class="amt2">$22.99/mo</span><span class="micro tnum" style="display:block;margin-top:3px">Sep 15</span></span>
+            </div>
+            <div class="arow">
+              <span class="glyph glyph--sm" style="width:30px;height:30px"><svg class="ic ic-xs" viewBox="0 0 24 24"><path d="M21 3.5 3.5 10.7l6.4 2.6"/><path d="M21 3.5l-6.9 17-3.2-7.2"/><path d="M21 3.5 9.9 13.3"/></svg></span>
+              <span style="flex:1"><span class="t">Zurich trip</span><span style="display:block;margin-top:3px"><span class="chip chip-moss" style="min-height:20px;font-size:11.5px;padding:0 9px"><span class="dot" style="width:6px;height:6px"></span>Booked</span></span></span>
+              <span class="r"><span class="amt2">$4,418</span><span class="micro tnum" style="display:block;margin-top:3px">Sep 12</span></span>
+            </div>
+            <div class="arow">
+              <span class="glyph glyph--sm" style="width:30px;height:30px"><svg class="ic ic-xs" viewBox="0 0 24 24"><path d="M5.5 8.5h13l-1.2 11a1.8 1.8 0 0 1-1.8 1.6H8.5a1.8 1.8 0 0 1-1.8-1.6l-1.2-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg></span>
+              <span style="flex:1"><span class="t">Weekly groceries</span><span style="display:block;margin-top:3px"><span class="chip chip-moss" style="min-height:20px;font-size:11.5px;padding:0 9px"><span class="dot" style="width:6px;height:6px"></span>Confirmed</span></span></span>
+              <span class="r"><span class="amt2">$114.82</span><span class="micro tnum" style="display:block;margin-top:3px">Sep 9</span></span>
+            </div>
+
+            <p class="micro" style="padding:10px 0 2px">Earlier</p>
+            <div class="arow">
+              <span class="glyph glyph--sm glyph--soft" style="width:30px;height:30px"><svg class="ic ic-xs" viewBox="0 0 24 24"><path d="M21 3.5 3.5 10.7l6.4 2.6"/><path d="M21 3.5l-6.9 17-3.2-7.2"/><path d="M21 3.5 9.9 13.3"/></svg></span>
+              <span style="flex:1"><span class="t">Flight to London</span><span style="display:block;margin-top:3px"><span class="chip chip-stone" style="min-height:20px;font-size:11.5px;padding:0 9px"><span class="dot" style="width:6px;height:6px"></span>Authorization expired</span></span></span>
+              <span class="r"><span class="amt2">$0</span><span class="micro tnum" style="display:block;margin-top:3px">Sep 8</span></span>
+            </div>
+            <div class="arow">
+              <span class="glyph glyph--sm" style="width:30px;height:30px"><svg class="ic ic-xs" viewBox="0 0 24 24"><path d="M13 3.5 5.5 13.5h5L11 20.5l7.5-10h-5L13 3.5z"/></svg></span>
+              <span style="flex:1"><span class="t">Electricity bill</span><span style="display:block;margin-top:3px"><span class="chip chip-moss" style="min-height:20px;font-size:11.5px;padding:0 9px"><span class="dot" style="width:6px;height:6px"></span>Paid</span></span></span>
+              <span class="r"><span class="amt2">$182.00</span><span class="micro tnum" style="display:block;margin-top:3px">Sep 4</span></span>
+            </div>
+            <p class="micro" style="padding:8px 0 6px;text-align:center">Full history · 16 records</p>
+          </div>
+        </div>
+
+        <nav class="dock" style="margin-top:auto">
+          <a class="dock-item" href="s03-home.html"><i class="dock-dot"></i>Home</a>
+          <span class="dock-item on"><i class="dock-dot"></i>Activity</span>
+          <a class="dock-item" href="s14-wallet.html"><i class="dock-dot"></i>Wallet</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</main>
+<script defer src="../../slideshow.js"></script></body>
+</html>

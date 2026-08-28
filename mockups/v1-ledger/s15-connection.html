@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-15 — Connection and grant ceremony</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen">
+
+    <header class="mast">
+      <div class="mast-top">
+        <span class="side"><button class="side-link" style="padding:0;min-height:44px;background:none;border:0;font:inherit;color:var(--graphite)">‹ Wallet</button></span>
+        <span class="wordmark">Varenne</span>
+        <span class="side r">Connection</span>
+      </div>
+      <div class="dbl"></div>
+    </header>
+
+    <main class="sheet" style="padding-top:18px">
+
+      <!-- Whole Foods, as it stands: full capability detail -->
+      <section>
+        <p class="lbl">Whole Foods · connected</p>
+        <div class="sec-head" style="margin-top:10px"><span class="t">Capabilities</span></div>
+        <ul class="lines">
+          <li>Can use purchase history and place grocery orders under $150</li>
+          <li>Must ask before premium substitutions</li>
+          <li>Last used today, 4:46 PM</li>
+        </ul>
+        <div class="blk">
+          <div class="bl"><span class="lbl">Provenance</span></div>
+          <div class="bv"><p class="val">Connected while placing your grocery order, Sep 15</p></div>
+        </div>
+        <div class="blk">
+          <div class="bl"><span class="lbl">Recent<br>use</span></div>
+          <div class="bv"><ul class="lines"><li>Sep 15 — order G-0915, $114.82</li><li>Sep 9 — weekly groceries, $118.06</li></ul></div>
+        </div>
+        <div class="btnrow" style="padding-top:14px">
+          <button class="btn btn--quiet" style="flex:1">Pause</button>
+          <button class="btn btn--danger" style="flex:1">Revoke</button>
+        </div>
+        <p class="small" style="padding-top:8px">Revoke is immediate. One confirmation, no forms, and nothing keeps running in the background.</p>
+      </section>
+
+      <!-- C-17 grant ceremony, shown in its three live states as
+           sequential document sections. Anatomy = C-05, identical. -->
+      <section class="sec" style="margin-top:30px">
+        <div class="sec-head"><span class="t">A new connection, requested mid-task — United</span></div>
+        <p class="note">Offered once, inside the task that needs it. Declining never blocks the task; it only forfeits the benefit.</p>
+      </section>
+
+      <!-- state 1 · proposed: C-05 anatomy -->
+      <section class="sec">
+        <p class="lbl">I · Proposed</p>
+        <div style="background:var(--transactional-surface);border-top:2px solid var(--ink);margin-top:8px;padding:0 16px 14px">
+          <h1 class="auth-title" style="padding-top:14px;font-size:24px">Connect United</h1>
+          <p class="auth-outcome">Use your MileagePlus status and manage this trip.</p>
+          <div class="auth-total" style="padding:10px 0"><span class="cap-lbl">Spending<br>authority</span><span class="amt" style="font-size:26px">None added</span></div>
+          <div class="blk" style="border-top:1px solid var(--border)">
+            <div class="bl"><span class="lbl">Can</span></div>
+            <div class="bv"><ul class="lines"><li>View and manage trips</li></ul></div>
+          </div>
+          <div class="auth-sep"></div>
+          <div class="blk" style="border-top:0">
+            <div class="bl"><span class="lbl">Cannot</span></div>
+            <div class="bv"><ul class="lines"><li>Redeem miles without approval</li></ul></div>
+          </div>
+          <div class="blk">
+            <div class="bl"><span class="lbl">Duration</span></div>
+            <div class="bv"><p class="val">Until you revoke it. Removable in Wallet at any time.</p></div>
+          </div>
+          <div class="auth-actions" style="padding-bottom:4px">
+            <button class="btn btn--ter" style="flex:1">Not now</button>
+            <button class="btn btn--pri" style="flex:1.8">Connect United</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- state 2 · merchant approval mock: the simulated app-to-app hop -->
+      <section class="sec">
+        <p class="lbl">II · United approves you back</p>
+        <div style="border:1px solid var(--border-strong);background:var(--white);padding:14px 16px;margin-top:8px">
+          <p style="font-size:14px;font-weight:700;letter-spacing:.04em;color:var(--ink)">UNITED</p>
+          <div class="rule" style="margin:10px 0"></div>
+          <p class="val">United would like to: <b>view and manage trips</b> for Varenne.</p>
+          <div style="display:flex;align-items:center;gap:12px;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:12px 0;margin-top:12px">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"><path d="M4 8V5a1 1 0 0 1 1-1h3M20 8V5a1 1 0 0 0-1-1h-3M4 16v3a1 1 0 0 0 1 1h3M20 16v3a1 1 0 0 1-1 1h-3"/><path d="M9 10v1M15 10v1"/><path d="M9.5 15c.8.7 1.7 1 2.5 1s1.7-.3 2.5-1"/></svg>
+            <p class="val">Confirm with Face ID</p>
+          </div>
+          <div style="display:flex;gap:10px;padding-top:12px">
+            <button class="btn btn--quiet" style="flex:1">Cancel</button>
+            <button class="btn btn--pri" style="flex:1.6">Approve</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- state 3 · confirmed: back in the task -->
+      <section class="sec" style="margin-bottom:6px">
+        <p class="lbl">III · Confirmed</p>
+        <div class="notice" style="border-top-color:var(--moss);background:var(--tint-moss);margin-top:8px">
+          <p class="nb" style="margin-top:0"><span class="chip chip--moss">Connected</span>&ensp;United can view and manage trips. Your status applies to the Zurich return leg.</p>
+          <p class="small" style="padding-top:8px">Recorded in Wallet: Connected while booking Zurich, Sep 12. Nothing else changed.</p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</div>
+<script defer src="../../slideshow.js"></script></body>
+</html>
